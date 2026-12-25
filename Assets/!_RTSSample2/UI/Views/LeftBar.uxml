@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/!_RTSSample2/Scripts/LgTyLib/UIToolkit/UIDocumentBinder/ui-bindings.uss?fileID=7433441132597879392&amp;guid=2c76a7cf9ea7dba45b090c3459f8ded4&amp;type=3#ui-bindings" />
+    <ui:VisualElement style="flex-grow: 1; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/VerticalPanel.png?fileID=-789490014&amp;guid=62d59e2567b0b9b4f939de3f7f8ae8f8&amp;type=3#VerticalPanel_0&quot;); width: 150px; height: 800px; max-height: 800px; top: 200px; left: 5px;" />
+</ui:UXML>

@@ -1,0 +1,73 @@
+:root {
+}
+
+.timeButton:checked {
+    background-image: url("project://database/Assets/!_RTSSample2/Art/UI/Button.png?fileID=2800000&guid=30f51c28a628fc64f95139eca65fa3ac&type=3#Button");
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgba(255, 255, 255, 0);
+    -unity-background-image-tint-color: rgb(143, 143, 143);
+    transition-property: all;
+    transition-duration: 0s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+}
+
+.timeButton {
+    background-image: url("project://database/Assets/!_RTSSample2/Art/UI/Button.png?fileID=2800000&guid=30f51c28a628fc64f95139eca65fa3ac&type=3#Button");
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgba(255, 255, 255, 0);
+    width: 22%;
+    max-width: 22%;
+    height: 97%;
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    transition-property: all;
+    transition-duration: 0s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+    min-height: 68px;
+    min-width: 73px;
+}
+
+.horizontalFlex {
+    flex-direction: row;
+}
+
+VisualElement > .unity-radio-button-group > .unity-base-field__input > #contentContainer {
+    flex-direction: row;
+    height: 100%;
+    min-height: 51px;
+    align-items: flex-start;
+    justify-content: space-around;
+    align-self: auto;
+    align-content: flex-start;
+}
+
+.whiteText {
+    color: rgb(232, 213, 190);
+    -unity-text-outline-width: 0.5px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.45);
+}
+
+.icon {
+    -unity-background-image-tint-color: rgb(207, 185, 151);
+}
+
+.blackText {
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-left-color: rgb(136, 136, 136);
+    border-right-color: rgb(136, 136, 136);
+    border-top-color: rgb(136, 136, 136);
+    border-bottom-color: rgb(136, 136, 136);
+    color: rgb(47, 48, 49);
+    -unity-text-outline-color: rgb(118, 118, 118);
+    -unity-text-outline-width: 0.3px;
+}

@@ -1,0 +1,35 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/!_RTSSample2/UI/Views/buttonStyle.uss?fileID=7433441132597879392&amp;guid=9d87fdc1bd1d37a4e9c1e0990fe96fcd&amp;type=3#buttonStyle"/>
+    <Style src="project://database/Assets/!_RTSSample2/Scripts/LgTyLib/UIToolkit/UIDocumentBinder/ui-bindings.uss?fileID=7433441132597879392&amp;guid=2c76a7cf9ea7dba45b090c3459f8ded4&amp;type=3#ui-bindings"/>
+    <DisplayAreaElement style="max-width: 100%; max-height: 100%;">
+        <ui:VisualElement data-source="project://database/Assets/!_RTSSample2/Data/DataViewSO/ProvinceGameDataViewSO.asset?fileID=11400000&amp;guid=ecde14dc896ea7844965e8f893f77e0b&amp;type=2#ProvinceGameDataViewSO" picking-mode="Ignore" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Untitled%20(1).png?fileID=1785945725&amp;guid=29610963d76646e488c82b123962a97a&amp;type=3#Untitled (1)_0&quot;); width: 600px; height: 750px; max-height: 750px; left: 100px; bottom: 5px; position: absolute; padding-right: 20px; padding-left: 20px; padding-top: 5px; padding-bottom: 5px; transform-origin: center;">
+            <ui:VisualElement style="flex-grow: 1; height: 20%; max-height: 7%;">
+                <ui:Label text="Label" class="whiteText" style="height: 100%; justify-content: flex-start; -unity-text-align: middle-center; -unity-font-style: bold; font-size: 34px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="provinceGameDataView.provinceGameData.index" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+            </ui:VisualElement>
+            <ui:Button text="         " name="CloseBtn" class="binded-element" style="position: absolute; right: -4px; top: 0; height: 55px; width: 56px; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Gemini_Generated_Image_kg8h2ikg8h2ikg8h-Photoroom.png?fileID=-340718109&amp;guid=2e931afc37092e14e92b610107d5ea71&amp;type=3#Gemini_Generated_Image_kg8h2ikg8h2ikg8h-Photoroom_0&quot;); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-left-color: rgba(0, 0, 0, 0); border-right-color: rgba(0, 0, 0, 0); border-top-color: rgba(0, 0, 0, 0); border-bottom-color: rgba(0, 0, 0, 0); background-color: rgba(188, 188, 188, 0); -unity-background-image-tint-color: rgb(242, 118, 118);">
+                <ui:VisualElement class="icon" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/e74ea121-4f52-484c-b117-d9a45efc7241-Photoroom.png?fileID=-456573103&amp;guid=292729e5dec2ce842886802100e092ae&amp;type=3#e74ea121-4f52-484c-b117-d9a45efc7241-Photoroom_0&quot;);"/>
+            </ui:Button>
+            <ui:VisualElement name="VisualElement" style="flex-grow: 1; height: 20%; max-height: 4.5%;"/>
+            <ui:VisualElement style="flex-grow: 1; height: 20%; max-height: 8%; flex-direction: row; padding-right: 30px; padding-left: 30px;">
+                <ui:VisualElement style="flex-grow: 1; width: 40px; max-width: 40px; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/e74ea121-4f52-484c-b117-d9a45efc7241-Photoroom.png?fileID=1081070935&amp;guid=292729e5dec2ce842886802100e092ae&amp;type=3#e74ea121-4f52-484c-b117-d9a45efc7241-Photoroom_1&quot;); -unity-background-image-tint-color: rgb(66, 66, 66); margin-top: 10px; margin-right: 10px; margin-bottom: 10px; margin-left: 10px; min-width: 40px;"/>
+                <ui:Label text="Label" class="blackText" style="height: 100%; justify-content: flex-start; -unity-text-align: middle-left; -unity-font-style: bold; font-size: 32px; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; max-width: 240px; width: 240px; -unity-text-outline-color: rgba(118, 118, 118, 0.47);">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="provinceGameDataView.provincePop" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+                <ui:VisualElement style="flex-grow: 1; width: 1px; max-width: 2.5px; background-image: none; -unity-background-image-tint-color: rgb(144, 129, 111); margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; background-color: rgba(147, 132, 114, 0.6); max-height: 52px; align-self: center; height: 35px;"/>
+                <ui:Label text="Label" style="justify-content: flex-start; -unity-text-align: middle-left; max-width: 1214px; width: 180px; padding-left: 10px; font-size: 30px;">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="provinceGameDataView.provincePopChange" binding-mode="ToTarget"/>
+                        <ui:DataBinding property="style.color" data-source-path="provinceGameDataView.provincePopChangeColor" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+            </ui:VisualElement>
+            <ui:TextField label="Text Field" placeholder-text="filler text" name="txt" class="binded-element"/>
+        </ui:VisualElement>
+    </DisplayAreaElement>
+</ui:UXML>

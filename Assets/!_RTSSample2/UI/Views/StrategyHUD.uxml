@@ -1,0 +1,98 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="StrategyHUD.uss" />
+    <ui:VisualElement name="hudRoot" class="hud-root">
+        <ui:VisualElement name="mapSurface" class="map-surface">
+            <ui:VisualElement class="map-wash" />
+            <ui:VisualElement class="map-grain" />
+            <ui:Label text="IBERIA  ·  THE WESTERN MARCHES" class="map-caption" />
+            <ui:VisualElement class="realm-label realm-label-north"><ui:Label text="KINGDOM OF LEÓN" class="map-realm-text" /></ui:VisualElement>
+            <ui:VisualElement class="realm-label realm-label-east"><ui:Label text="CROWN OF ARAGÓN" class="map-realm-text" /></ui:VisualElement>
+            <ui:VisualElement class="realm-label realm-label-south"><ui:Label text="AL-ANDALUS" class="map-realm-text" /></ui:VisualElement>
+            <ui:VisualElement class="map-route route-gold" />
+            <ui:VisualElement class="map-route route-red" />
+            <ui:VisualElement class="city city-toledo"><ui:Label text="♜" class="city-seal city-seal-capital" /><ui:Label text="TOLEDO" class="city-name" /></ui:VisualElement>
+            <ui:VisualElement class="city city-santiago"><ui:Label text="✦" class="city-seal" /><ui:Label text="SANTIAGO" class="city-name" /></ui:VisualElement>
+            <ui:VisualElement class="city city-lisboa"><ui:Label text="✦" class="city-seal" /><ui:Label text="LISBOA" class="city-name" /></ui:VisualElement>
+            <ui:VisualElement class="city city-barcelona"><ui:Label text="✦" class="city-seal city-seal-blue" /><ui:Label text="BARCELONA" class="city-name" /></ui:VisualElement>
+            <ui:VisualElement class="city city-sevilla"><ui:Label text="✦" class="city-seal" /><ui:Label text="SEVILLA" class="city-name" /></ui:VisualElement>
+            <ui:VisualElement class="army army-royal"><ui:Label text="⚑  5,200" class="army-text" /></ui:VisualElement>
+            <ui:VisualElement class="army army-hostile"><ui:Label text="⚑  2,850" class="army-text" /></ui:VisualElement>
+            <ui:VisualElement class="map-scale"><ui:Label text="N" class="north-mark" /><ui:VisualElement class="scale-line" /><ui:Label text="200 km" class="scale-label" /></ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="realmPanel" class="panel realm-panel">
+            <ui:VisualElement class="realm-identity">
+                <ui:VisualElement class="crest"><ui:Label text="♜" class="crest-mark" /></ui:VisualElement>
+                <ui:VisualElement class="realm-name-block">
+                    <ui:Label text="THE CROWN OF LEÓN" class="eyebrow" />
+                    <ui:Label text="Kingdom of León" class="realm-title" />
+                    <ui:Label text="King Sancho II  ·  Western Iberia" class="muted small" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="resource-row">
+                <ui:VisualElement class="resource"><ui:Label text="◉" class="resource-icon gold" /><ui:VisualElement><ui:Label text="TREASURY" class="resource-label" /><ui:Label text="8,420  &lt;color=#76b99a&gt;+24 / day&lt;/color&gt;" class="resource-value" /></ui:VisualElement></ui:VisualElement>
+                <ui:VisualElement class="resource-divider" />
+                <ui:VisualElement class="resource"><ui:Label text="♟" class="resource-icon teal" /><ui:VisualElement><ui:Label text="LEVIES" class="resource-label" /><ui:Label text="18,240  &lt;color=#76b99a&gt;+86&lt;/color&gt;" class="resource-value" /></ui:VisualElement></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="resource-row resource-row-bottom">
+                <ui:VisualElement class="resource"><ui:Label text="◆" class="resource-icon silver" /><ui:VisualElement><ui:Label text="PRESTIGE" class="resource-label" /><ui:Label text="1,280  &lt;color=#76b99a&gt;+3.2 / mo&lt;/color&gt;" class="resource-value" /></ui:VisualElement></ui:VisualElement>
+                <ui:VisualElement class="resource-divider" />
+                <ui:VisualElement class="resource stability-resource"><ui:Label text="✦" class="resource-icon teal" /><ui:VisualElement class="stability-copy"><ui:Label text="STABILITY" class="resource-label" /><ui:Label text="72%" class="resource-value" /></ui:VisualElement><ui:VisualElement class="mini-track"><ui:VisualElement class="mini-fill" /></ui:VisualElement></ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="datePanel" class="panel date-panel">
+            <ui:VisualElement class="date-icon"><ui:Label text="▦" class="date-glyph" /></ui:VisualElement>
+            <ui:VisualElement class="date-copy"><ui:Label text="TUESDAY" class="eyebrow" /><ui:Label text="14 May, 1066" class="date-value" /></ui:VisualElement>
+            <ui:VisualElement class="date-divider" />
+            <ui:Button text="Ⅱ" class="speed-button pause-button" />
+            <ui:Button text="▶" class="speed-button active-speed" />
+            <ui:Button text="▶▶" class="speed-button" />
+            <ui:Button text="▶▶▶" class="speed-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="provincePanel" class="panel province-panel">
+            <ui:VisualElement class="province-heading">
+                <ui:VisualElement class="province-crest"><ui:Label text="♜" class="province-crest-mark" /></ui:VisualElement>
+                <ui:VisualElement class="province-title-block"><ui:VisualElement class="title-line"><ui:Label text="TOLEDO" class="province-title" /><ui:Label text="CAPITAL" class="capital-badge" /></ui:VisualElement><ui:Label text="Royal demesne  ·  Kingdom of León" class="muted small" /></ui:VisualElement>
+                <ui:Button text="⌃" class="collapse-button" />
+            </ui:VisualElement>
+            <ui:VisualElement class="province-stats">
+                <ui:VisualElement class="stat-row"><ui:Label text="♟" class="stat-icon teal" /><ui:Label text="Population" class="stat-label" /><ui:Label text="12,450" class="stat-value" /><ui:Label text="+42 / day" class="stat-positive" /></ui:VisualElement>
+                <ui:VisualElement class="stat-row"><ui:Label text="◉" class="stat-icon gold" /><ui:Label text="Income" class="stat-label" /><ui:Label text="+3.6 / day" class="stat-value gold-text" /></ui:VisualElement>
+                <ui:VisualElement class="stat-row"><ui:Label text="⚑" class="stat-icon muted" /><ui:Label text="Garrison" class="stat-label" /><ui:Label text="2,000" class="stat-value" /><ui:Label text="100%" class="stat-positive" /></ui:VisualElement>
+                <ui:VisualElement class="stat-row bar-row"><ui:Label text="✦" class="stat-icon gold" /><ui:Label text="Morale" class="stat-label" /><ui:VisualElement class="stat-track"><ui:VisualElement class="morale-fill" /></ui:VisualElement><ui:Label text="78%" class="stat-value" /></ui:VisualElement>
+                <ui:VisualElement class="stat-row bar-row"><ui:Label text="✧" class="stat-icon teal" /><ui:Label text="Stability" class="stat-label" /><ui:VisualElement class="stat-track"><ui:VisualElement class="stability-fill" /></ui:VisualElement><ui:Label text="72%" class="stat-value" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="action-row">
+                <ui:Button text="♜&#10;BUILD" class="action-button" />
+                <ui:Button text="⚖&#10;MANAGE" class="action-button" />
+                <ui:Button text="▤&#10;DETAILS" class="action-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="navigationPanel" class="panel navigation-panel">
+            <ui:Button text="⌖&#10;MAP" class="nav-button selected-nav" />
+            <ui:Button text="⚔&#10;ARMY" class="nav-button" />
+            <ui:Button text="✉&#10;DIPLOMACY" class="nav-button" />
+            <ui:Button text="♙&#10;COURT" class="nav-button" />
+            <ui:Button text="⚑&#10;DECISIONS" class="nav-button" />
+            <ui:Button text="♜&#10;REALM" class="nav-button" />
+            <ui:VisualElement class="nav-divider" />
+            <ui:Button text="⚙&#10;SETTINGS" class="nav-button" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="mapModePanel" class="panel map-mode-panel">
+            <ui:Label text="MAP LAYERS" class="mode-heading" />
+            <ui:VisualElement class="mode-row">
+                <ui:Button text="♜&#10;POLITICAL" class="mode-button selected-mode" />
+                <ui:Button text="⌁&#10;TERRAIN" class="mode-button" />
+                <ui:Button text="◈&#10;CULTURE" class="mode-button" />
+                <ui:Button text="✦&#10;RELIGION" class="mode-button" />
+                <ui:Button text="↗&#10;TRADE" class="mode-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="toast" class="toast"><ui:Label text="✦" class="toast-icon" /><ui:Label text="The realm is at peace" class="toast-text" /></ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

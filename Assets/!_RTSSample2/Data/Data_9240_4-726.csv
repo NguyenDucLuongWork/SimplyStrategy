@@ -1,0 +1,9241 @@
+index,country
+0,Argentina
+1,Indonesia
+2,Malaysia
+3,Bolivia
+4,Bolivia
+5,Chile
+6,Bolivia
+7,Chile
+8,Argentina
+9,Argentina
+10,India
+11,China
+12,China
+13,Israel
+14,Gaza Strip
+15,Israel
+16,West Bank
+17,Ethiopia
+18,S. Sudan
+19,Ethiopia
+20,Somalia
+21,Somalia
+22,Somalia
+23,Somalia
+24,Somalia
+25,Somalia
+26,Kenya
+27,United Republic of Tanzania
+28,United Republic of Tanzania
+29,United Republic of Tanzania
+30,India
+31,Somaliland
+32,Somalia
+33,France
+34,Suriname
+35,South Korea
+36,North Korea
+37,North Korea
+38,Morocco
+39,Western Sahara
+40,Morocco
+41,Morocco
+42,Republic of the Congo
+43,Democratic Republic of the Congo
+44,Republic of the Congo
+45,Republic of the Congo
+46,Democratic Republic of the Congo
+47,Republic of the Congo
+48,Democratic Republic of the Congo
+49,Republic of the Congo
+50,Ukraine
+51,Belarus
+52,Ukraine
+53,Belarus
+54,Ukraine
+55,Ukraine
+56,Ukraine
+57,Namibia
+58,South Africa
+59,Lebanon
+60,Lebanon
+61,Syria
+62,Syria
+63,Syria
+64,Kazakhstan
+65,Kazakhstan
+66,Lithuania
+67,Belarus
+68,Lithuania
+69,Brazil
+70,Mongolia
+71,China
+72,Mongolia
+73,Mongolia
+74,Mongolia
+75,Mongolia
+76,Mongolia
+77,China
+78,Mongolia
+79,Mongolia
+80,Russia
+81,Czech Republic
+82,Germany
+83,Czech Republic
+84,Czech Republic
+85,Germany
+86,Czech Republic
+87,Czech Republic
+88,Estonia
+89,Estonia
+90,Estonia
+91,Estonia
+92,Russia
+93,Lithuania
+94,Lithuania
+95,Latvia
+96,Lithuania
+97,Sweden
+98,Sweden
+99,Sweden
+100,Norway
+101,Norway
+102,Norway
+103,Sweden
+104,Sweden
+105,Norway
+106,Norway
+107,Sweden
+108,Finland
+109,Vietnam
+110,Cambodia
+111,Vietnam
+112,Cambodia
+113,Vietnam
+114,Vietnam
+115,Vietnam
+116,Cambodia
+117,Vietnam
+118,Cambodia
+119,Cambodia
+120,Cambodia
+121,Vietnam
+122,Cambodia
+123,Vietnam
+124,Luxembourg
+125,Germany
+126,France
+127,Belgium
+128,France
+129,Belgium
+130,France
+131,Belgium
+132,France
+133,France
+134,Russia
+135,Georgia
+136,Russia
+137,Russia
+138,Georgia
+139,Russia
+140,Georgia
+141,Georgia
+142,Russia
+143,Russia
+144,Georgia
+145,Russia
+146,Albania
+147,Albania
+148,Albania
+149,Albania
+150,Turkey
+151,Georgia
+152,Turkey
+153,Georgia
+154,France
+155,Spain
+156,Morocco
+157,Laos
+158,China
+159,Laos
+160,Laos
+161,Kyrgyzstan
+162,Kyrgyzstan
+163,Kyrgyzstan
+164,Armenia
+165,Georgia
+166,Armenia
+167,Armenia
+168,Kazakhstan
+169,Kyrgyzstan
+170,Kyrgyzstan
+171,Kazakhstan
+172,Guyana
+173,Brazil
+174,Guyana
+175,Brazil
+176,Germany
+177,Denmark
+178,Peru
+179,Brazil
+180,Libya
+181,Tunisia
+182,Armenia
+183,Azerbaijan
+184,Armenia
+185,Armenia
+186,Armenia
+187,Romania
+188,Hungary
+189,Romania
+190,Hungary
+191,Romania
+192,Hungary
+193,Hungary
+194,Romania
+195,Kyrgyzstan
+196,Kyrgyzstan
+197,Slovakia
+198,Poland
+199,Poland
+200,Slovakia
+201,Poland
+202,Ireland
+203,United Kingdom
+204,Ireland
+205,Ireland
+206,United Kingdom
+207,Ireland
+208,Poland
+209,Czech Republic
+210,Poland
+211,Czech Republic
+212,Czech Republic
+213,Czech Republic
+214,Greece
+215,Albania
+216,Albania
+217,Zambia
+218,Zambia
+219,Ukraine
+220,Slovakia
+221,Sierra Leone
+222,Sierra Leone
+223,Central African Republic
+224,Sudan
+225,Sudan
+226,Central African Republic
+227,S. Sudan
+228,Central African Republic
+229,S. Sudan
+230,Democratic Republic of the Congo
+231,S. Sudan
+232,Ethiopia
+233,Democratic Republic of the Congo
+234,United Republic of Tanzania
+235,Democratic Republic of the Congo
+236,United Republic of Tanzania
+237,United Republic of Tanzania
+238,Eritrea
+239,Austria
+240,Czech Republic
+241,Austria
+242,Iraq
+243,Turkey
+244,Turkey
+245,Iraq
+246,Austria
+247,Hungary
+248,Italy
+249,Switzerland
+250,Italy
+251,Switzerland
+252,Italy
+253,Italy
+254,Switzerland
+255,Italy
+256,Italy
+257,Austria
+258,Austria
+259,Iran
+260,Turkey
+261,Turkey
+262,Lithuania
+263,Poland
+264,Poland
+265,Zambia
+266,Germany
+267,Netherlands
+268,Netherlands
+269,Germany
+270,Netherlands
+271,Netherlands
+272,Ivory Coast
+273,Ivory Coast
+274,Italy
+275,France
+276,Italy
+277,France
+278,France
+279,Italy
+280,France
+281,France
+282,Russia
+283,Russia
+284,Finland
+285,Finland
+286,Finland
+287,Finland
+288,Russia
+289,Finland
+290,United Arab Emirates
+291,Oman
+292,Brazil
+293,Republic of Serbia
+294,Hungary
+295,Republic of Serbia
+296,Republic of Serbia
+297,Mali
+298,Senegal
+299,Senegal
+300,Nigeria
+301,Benin
+302,Benin
+303,Nigeria
+304,Benin
+305,Nigeria
+306,Angola
+307,Hungary
+308,Croatia
+309,Croatia
+310,Hungary
+311,Croatia
+312,Croatia
+313,Botswana
+314,Zimbabwe
+315,Botswana
+316,Zimbabwe
+317,Pakistan
+318,Bulgaria
+319,Turkey
+320,Bulgaria
+321,Turkey
+322,Bulgaria
+323,Cambodia
+324,Thailand
+325,Cambodia
+326,Thailand
+327,Thailand
+328,Cambodia
+329,Cambodia
+330,Thailand
+331,Cambodia
+332,Spain
+333,Morocco
+334,India
+335,Malaysia
+336,Malaysia
+337,Chad
+338,Nigeria
+339,Kuwait
+340,Iraq
+341,Iraq
+342,Indonesia
+343,Malaysia
+344,Indonesia
+345,Austria
+346,Italy
+347,Austria
+348,Italy
+349,Monaco
+350,Mali
+351,Algeria
+352,Myanmar
+353,Spain
+354,Spain
+355,Spain
+356,France
+357,Spain
+358,France
+359,France
+360,France
+361,Spain
+362,Afghanistan
+363,Greece
+364,Republic of Serbia
+365,Bulgaria
+366,Republic of Serbia
+367,Republic of Serbia
+368,Republic of Serbia
+369,Bulgaria
+370,Bulgaria
+371,Bulgaria
+372,Republic of Serbia
+373,Bulgaria
+374,Bulgaria
+375,Bosnia and Herzegovina
+376,Bosnia and Herzegovina
+377,India
+378,Republic of Serbia
+379,Republic of Serbia
+380,Republic of Serbia
+381,Republic of Serbia
+382,Nicaragua
+383,Honduras
+384,Colombia
+385,Ecuador
+386,Colombia
+387,Bolivia
+388,Paraguay
+389,Argentina
+390,Paraguay
+391,Paraguay
+392,Argentina
+393,Argentina
+394,Argentina
+395,Bolivia
+396,Brazil
+397,Paraguay
+398,Paraguay
+399,Brazil
+400,Brazil
+401,Netherlands
+402,Belgium
+403,Netherlands
+404,Belgium
+405,Belgium
+406,Switzerland
+407,France
+408,France
+409,France
+410,France
+411,France
+412,France
+413,Portugal
+414,Portugal
+415,Austria
+416,Croatia
+417,Bosnia and Herzegovina
+418,Bosnia and Herzegovina
+419,Croatia
+420,Croatia
+421,Bosnia and Herzegovina
+422,Croatia
+423,Bosnia and Herzegovina
+424,Republic of Serbia
+425,Republic of Serbia
+426,Bosnia and Herzegovina
+427,Republic of Serbia
+428,Slovakia
+429,Slovakia
+430,Slovakia
+431,Czech Republic
+432,Hungary
+433,Slovakia
+434,Slovakia
+435,Hungary
+436,Poland
+437,Germany
+438,Germany
+439,Romania
+440,Romania
+441,Bulgaria
+442,Romania
+443,Bulgaria
+444,Romania
+445,Romania
+446,Romania
+447,Bulgaria
+448,Bulgaria
+449,Romania
+450,Bulgaria
+451,Bulgaria
+452,Republic of Serbia
+453,Republic of Serbia
+454,Romania
+455,Republic of Serbia
+456,Bulgaria
+457,Bulgaria
+458,Albania
+459,Romania
+460,Romania
+461,Romania
+462,Romania
+463,Ukraine
+464,Romania
+465,Romania
+466,Ukraine
+467,Ukraine
+468,Romania
+469,Ukraine
+470,Poland
+471,Russia
+472,Lithuania
+473,Russia
+474,Belarus
+475,Russia
+476,Ukraine
+477,Russia
+478,Russia
+479,Ukraine
+480,Ukraine
+481,Russia
+482,Russia
+483,Ukraine
+484,Turkey
+485,Iran
+486,Iran
+487,Russia
+488,Mongolia
+489,Russia
+490,Mongolia
+491,Russia
+492,Mongolia
+493,Mongolia
+494,Russia
+495,Russia
+496,Russia
+497,China
+498,North Korea
+499,North Korea
+500,North Korea
+501,China
+502,North Korea
+503,Uzbekistan
+504,Uzbekistan
+505,Uzbekistan
+506,Tajikistan
+507,Afghanistan
+508,Afghanistan
+509,Afghanistan
+510,Turkmenistan
+511,Afghanistan
+512,Afghanistan
+513,Turkmenistan
+514,Afghanistan
+515,Afghanistan
+516,Turkmenistan
+517,Syria
+518,Turkey
+519,Syria
+520,Turkey
+521,Syria
+522,Syria
+523,Syria
+524,Iraq
+525,Iran
+526,Iran
+527,Iraq
+528,Iran
+529,Iraq
+530,Iraq
+531,Iran
+532,Jordan
+533,Nepal
+534,Nepal
+535,Nepal
+536,Nepal
+537,Nepal
+538,Nepal
+539,Nepal
+540,Nepal
+541,Nepal
+542,Myanmar
+543,Myanmar
+544,India
+545,India
+546,India
+547,Thailand
+548,Myanmar
+549,Thailand
+550,Thailand
+551,Myanmar
+552,Myanmar
+553,Thailand
+554,Thailand
+555,Myanmar
+556,Laos
+557,Thailand
+558,Thailand
+559,Thailand
+560,Thailand
+561,Thailand
+562,Laos
+563,Thailand
+564,Laos
+565,Laos
+566,Laos
+567,Laos
+568,Laos
+569,Vietnam
+570,Laos
+571,Vietnam
+572,Vietnam
+573,Vietnam
+574,Laos
+575,Vietnam
+576,Vietnam
+577,Laos
+578,Vietnam
+579,Laos
+580,South Africa
+581,South Africa
+582,South Africa
+583,South Africa
+584,South Africa
+585,Botswana
+586,Zimbabwe
+587,Zambia
+588,Zimbabwe
+589,Zimbabwe
+590,Zambia
+591,Central African Republic
+592,Central African Republic
+593,Central African Republic
+594,Central African Republic
+595,Central African Republic
+596,Central African Republic
+597,Central African Republic
+598,United Republic of Tanzania
+599,Democratic Republic of the Congo
+600,Ethiopia
+601,Sudan
+602,Ethiopia
+603,Ethiopia
+604,Sudan
+605,Sudan
+606,Ethiopia
+607,S. Sudan
+608,Ethiopia
+609,S. Sudan
+610,Chad
+611,Chad
+612,Central African Republic
+613,Chad
+614,Central African Republic
+615,Chad
+616,Chad
+617,Central African Republic
+618,Cameroon
+619,Gabon
+620,Republic of the Congo
+621,Gabon
+622,Republic of the Congo
+623,Gabon
+624,Gabon
+625,Gabon
+626,Republic of the Congo
+627,Chad
+628,Cameroon
+629,Chad
+630,Chad
+631,Chad
+632,Chad
+633,Cameroon
+634,Nigeria
+635,Cameroon
+636,Nigeria
+637,Cameroon
+638,Cameroon
+639,Nigeria
+640,Nigeria
+641,Nigeria
+642,Niger
+643,Niger
+644,Niger
+645,Niger
+646,Nigeria
+647,Nigeria
+648,Niger
+649,Nigeria
+650,Nigeria
+651,Niger
+652,Benin
+653,Ghana
+654,Ghana
+655,Ivory Coast
+656,Ghana
+657,Ghana
+658,Ivory Coast
+659,Mali
+660,Mali
+661,Mali
+662,Mali
+663,Liberia
+664,Ivory Coast
+665,Guinea
+666,Mali
+667,Cambodia
+668,Vietnam
+669,China
+670,Vietnam
+671,Vietnam
+672,Vietnam
+673,Vietnam
+674,Vietnam
+675,India
+676,Bangladesh
+677,India
+678,Bangladesh
+679,Bangladesh
+680,Bangladesh
+681,Bangladesh
+682,Mozambique
+683,Gibraltar
+684,Spain
+685,United States of America
+686,Canada
+687,United States of America
+688,United States of America
+689,Canada
+690,Canada
+691,United States of America
+692,Canada
+693,United States of America
+694,Canada
+695,United States of America
+696,United States of America
+697,United States of America
+698,United States of America
+699,United States of America
+700,United States of America
+701,United States of America
+702,Mexico
+703,United States of America
+704,United States of America
+705,Mexico
+706,Mexico
+707,Mexico
+708,Mexico
+709,Mexico
+710,Mexico
+711,Mexico
+712,Mexico
+713,Guatemala
+714,Guatemala
+715,Colombia
+716,Venezuela
+717,Venezuela
+718,Brazil
+719,Colombia
+720,Colombia
+721,Colombia
+722,Peru
+723,Ecuador
+724,Ecuador
+725,Ecuador
+726,Venezuela
+727,Bolivia
+728,Peru
+729,Bolivia
+730,Brazil
+731,Brazil
+732,Peru
+733,Argentina
+734,Chile
+735,Argentina
+736,Argentina
+737,Chile
+738,Argentina
+739,Chile
+740,Chile
+741,Argentina
+742,Chile
+743,Argentina
+744,Argentina
+745,Chile
+746,Argentina
+747,Chile
+748,Argentina
+749,Colombia
+750,Colombia
+751,Colombia
+752,Venezuela
+753,Colombia
+754,Colombia
+755,Poland
+756,Indonesia
+757,Papua New Guinea
+758,Turkmenistan
+759,Kazakhstan
+760,Kazakhstan
+761,Kazakhstan
+762,Turkmenistan
+763,Uzbekistan
+764,Iran
+765,Iran
+766,Iran
+767,Iran
+768,Afghanistan
+769,Iran
+770,Afghanistan
+771,Pakistan
+772,Pakistan
+773,Afghanistan
+774,Afghanistan
+775,Afghanistan
+776,Afghanistan
+777,Kazakhstan
+778,Russia
+779,Russia
+780,Russia
+781,Kazakhstan
+782,Kazakhstan
+783,Russia
+784,Russia
+785,Russia
+786,Russia
+787,Kazakhstan
+788,Russia
+789,Russia
+790,Kazakhstan
+791,Jordan
+792,Syria
+793,Egypt
+794,Saudi Arabia
+795,Iraq
+796,Iraq
+797,Saudi Arabia
+798,Jordan
+799,Jordan
+800,Iraq
+801,Yemen
+802,Oman
+803,Yemen
+804,Oman
+805,Saudi Arabia
+806,Yemen
+807,Saudi Arabia
+808,Saudi Arabia
+809,Yemen
+810,Libya
+811,Chad
+812,Chad
+813,Libya
+814,Chad
+815,Niger
+816,Algeria
+817,Mauritania
+818,Algeria
+819,Chad
+820,Sudan
+821,Egypt
+822,Sudan
+823,Kenya
+824,Kenya
+825,Algeria
+826,Morocco
+827,Morocco
+828,Mauritania
+829,Tunisia
+830,Tunisia
+831,Algeria
+832,Tunisia
+833,Algeria
+834,Tunisia
+835,Tunisia
+836,Tunisia
+837,Algeria
+838,Algeria
+839,Mali
+840,Sudan
+841,Sudan
+842,Chad
+843,Chad
+844,Libya
+845,Egypt
+846,Libya
+847,Egypt
+848,Somalia
+849,Kenya
+850,United Republic of Tanzania
+851,United Republic of Tanzania
+852,United Republic of Tanzania
+853,Senegal
+854,Mauritania
+855,Zambia
+856,Angola
+857,Angola
+858,Zambia
+859,Angola
+860,Namibia
+861,Angola
+862,Namibia
+863,Namibia
+864,Mozambique
+865,Mozambique
+866,Zimbabwe
+867,Mozambique
+868,Angola
+869,Angola
+870,Democratic Republic of the Congo
+871,Angola
+872,Angola
+873,Angola
+874,Namibia
+875,Namibia
+876,Namibia
+877,Botswana
+878,Algeria
+879,Libya
+880,Libya
+881,Central African Republic
+882,Cameroon
+883,Central African Republic
+884,Central African Republic
+885,South Africa
+886,Zambia
+887,Zambia
+888,Zambia
+889,Ghana
+890,Mozambique
+891,Sudan
+892,Eritrea
+893,Eritrea
+894,Sudan
+895,Eritrea
+896,Estonia
+897,Estonia
+898,Estonia
+899,Estonia
+900,Pakistan
+901,India
+902,India
+903,Pakistan
+904,India
+905,Canada
+906,Sudan
+907,Sudan
+908,S. Sudan
+909,Vatican
+910,S. Sudan
+911,Sudan
+912,Algeria
+913,Algeria
+914,India
+915,Siachen Glacier
+916,India
+917,Russia
+918,Ukraine
+919,India
+920,Nepal
+921,Nepal
+922,India
+923,Nepal
+924,Nepal
+925,Croatia
+926,Israel
+927,Spain
+928,Portugal
+929,Spain
+930,Portugal
+931,Portugal
+932,Spain
+933,Portugal
+934,Spain
+935,Portugal
+936,Portugal
+937,Spain
+938,Spain
+939,Portugal
+940,Portugal
+941,United Kingdom
+942,United Kingdom
+943,United Kingdom
+944,United Kingdom
+945,United Kingdom
+946,United Kingdom
+947,United Kingdom
+948,Belgium
+949,Belgium
+950,Bosnia and Herzegovina
+951,Bosnia and Herzegovina
+952,Republic of Serbia
+953,Republic of Serbia
+954,Georgia
+955,Iraq
+956,Iraq
+957,Antarctica
+958,Argentina
+959,Brazil
+960,Brazil
+961,Brazil
+962,Brazil
+963,Brazil
+964,Brazil
+965,Brazil
+966,Brazil
+967,Brazil
+968,Brazil
+969,Brazil
+970,Australia
+971,Australia
+972,Madagascar
+973,Madagascar
+974,Australia
+975,Australia
+976,Australia
+977,Australia
+978,Australia
+979,Angola
+980,Angola
+981,Namibia
+982,South Africa
+983,Mozambique
+984,Mozambique
+985,Mozambique
+986,United Republic of Tanzania
+987,Indonesia
+988,Indonesia
+989,Indonesia
+990,Indonesia
+991,Indonesia
+992,Indonesia
+993,Indonesia
+994,Ecuador
+995,Papua New Guinea
+996,Papua New Guinea
+997,Papua New Guinea
+998,Papua New Guinea
+999,Papua New Guinea
+1000,Papua New Guinea
+1001,Indonesia
+1002,Indonesia
+1003,Colombia
+1004,Peru
+1005,Peru
+1006,Peru
+1007,Colombia
+1008,Indonesia
+1009,Indonesia
+1010,Indonesia
+1011,Indonesia
+1012,Indonesia
+1013,Indonesia
+1014,Indonesia
+1015,Indonesia
+1016,Vietnam
+1017,Curaçao
+1018,Colombia
+1019,Colombia
+1020,Colombia
+1021,Venezuela
+1022,Venezuela
+1023,Venezuela
+1024,India
+1025,Nigeria
+1026,Cameroon
+1027,Republic of the Congo
+1028,Libya
+1029,Libya
+1030,Tunisia
+1031,Tunisia
+1032,Tunisia
+1033,Tunisia
+1034,Tunisia
+1035,Tunisia
+1036,Algeria
+1037,Algeria
+1038,Morocco
+1039,Morocco
+1040,Morocco
+1041,Morocco
+1042,Morocco
+1043,Morocco
+1044,Senegal
+1045,Guinea
+1046,Sierra Leone
+1047,Benin
+1048,Philippines
+1049,Philippines
+1050,China
+1051,China
+1052,Somalia
+1053,Egypt
+1054,Egypt
+1055,Saudi Arabia
+1056,Saudi Arabia
+1057,Saudi Arabia
+1058,Yemen
+1059,Yemen
+1060,Yemen
+1061,Yemen
+1062,Oman
+1063,Oman
+1064,Taiwan
+1065,United States of America
+1066,United States of America
+1067,United States of America
+1068,United States of America
+1069,United States of America
+1070,United States of America
+1071,United States of America
+1072,United States of America
+1073,United States of America
+1074,United States of America
+1075,United States of America
+1076,Nicaragua
+1077,Mexico
+1078,Mexico
+1079,Mexico
+1080,Mexico
+1081,Mexico
+1082,Mexico
+1083,China
+1084,China
+1085,Japan
+1086,China
+1087,Iran
+1088,Iran
+1089,Egypt
+1090,Egypt
+1091,Libya
+1092,Libya
+1093,Libya
+1094,Japan
+1095,Japan
+1096,Japan
+1097,Japan
+1098,Japan
+1099,Japan
+1100,Japan
+1101,Japan
+1102,Japan
+1103,Japan
+1104,Japan
+1105,Japan
+1106,Japan
+1107,Japan
+1108,Japan
+1109,Japan
+1110,Japan
+1111,Japan
+1112,Japan
+1113,Japan
+1114,Japan
+1115,Japan
+1116,Japan
+1117,Japan
+1118,Japan
+1119,Japan
+1120,Japan
+1121,Japan
+1122,Japan
+1123,Japan
+1124,Japan
+1125,Japan
+1126,United States of America
+1127,Canada
+1128,Canada
+1129,Japan
+1130,India
+1131,Bangladesh
+1132,Myanmar
+1133,Myanmar
+1134,Malaysia
+1135,Malaysia
+1136,Malaysia
+1137,Vietnam
+1138,Vietnam
+1139,Vietnam
+1140,China
+1141,China
+1142,China
+1143,North Korea
+1144,South Korea
+1145,South Korea
+1146,North Korea
+1147,Russia
+1148,India
+1149,India
+1150,India
+1151,India
+1152,Russia
+1153,Ireland
+1154,Ireland
+1155,Ireland
+1156,Ireland
+1157,Ireland
+1158,Ireland
+1159,Ireland
+1160,Ireland
+1161,United Kingdom
+1162,Ireland
+1163,Ukraine
+1164,Ukraine
+1165,Bulgaria
+1166,Turkey
+1167,Turkey
+1168,Turkey
+1169,United Kingdom
+1170,United Kingdom
+1171,United Kingdom
+1172,United Kingdom
+1173,United Kingdom
+1174,United Kingdom
+1175,United Kingdom
+1176,United Kingdom
+1177,United Kingdom
+1178,United Kingdom
+1179,United Kingdom
+1180,United Kingdom
+1181,United Kingdom
+1182,United Kingdom
+1183,United Kingdom
+1184,United Kingdom
+1185,United Kingdom
+1186,United Kingdom
+1187,Russia
+1188,Iceland
+1189,Iceland
+1190,Iceland
+1191,Iceland
+1192,Iceland
+1193,Iceland
+1194,Iceland
+1195,Iceland
+1196,Russia
+1197,Estonia
+1198,Estonia
+1199,Estonia
+1200,Russia
+1201,Finland
+1202,Finland
+1203,Finland
+1204,Finland
+1205,Sweden
+1206,Sweden
+1207,Sweden
+1208,Sweden
+1209,Sweden
+1210,Sweden
+1211,Sweden
+1212,Norway
+1213,Norway
+1214,Norway
+1215,Norway
+1216,Norway
+1217,Turkey
+1218,Turkey
+1219,Turkey
+1220,Turkey
+1221,Turkey
+1222,Turkey
+1223,Turkey
+1224,Turkey
+1225,Turkey
+1226,Turkey
+1227,Turkey
+1228,Turkey
+1229,Turkey
+1230,Turkey
+1231,Turkey
+1232,Turkey
+1233,Turkey
+1234,Turkey
+1235,Turkey
+1236,Turkey
+1237,Turkey
+1238,Lebanon
+1239,Lebanon
+1240,Russia
+1241,Greece
+1242,Greece
+1243,Greece
+1244,Albania
+1245,Albania
+1246,Italy
+1247,Italy
+1248,Italy
+1249,Italy
+1250,Italy
+1251,Italy
+1252,Italy
+1253,Italy
+1254,Italy
+1255,Italy
+1256,Italy
+1257,Italy
+1258,Italy
+1259,Italy
+1260,Italy
+1261,Italy
+1262,Italy
+1263,France
+1264,France
+1265,France
+1266,France
+1267,Spain
+1268,Spain
+1269,Spain
+1270,Spain
+1271,Spain
+1272,Spain
+1273,Spain
+1274,Spain
+1275,Spain
+1276,Spain
+1277,Portugal
+1278,Portugal
+1279,Portugal
+1280,Portugal
+1281,Portugal
+1282,Portugal
+1283,Portugal
+1284,Spain
+1285,Spain
+1286,Spain
+1287,Spain
+1288,Spain
+1289,France
+1290,France
+1291,France
+1292,France
+1293,France
+1294,France
+1295,France
+1296,France
+1297,France
+1298,France
+1299,France
+1300,France
+1301,France
+1302,France
+1303,France
+1304,Netherlands
+1305,Netherlands
+1306,Netherlands
+1307,Germany
+1308,Denmark
+1309,Greenland
+1310,Greenland
+1311,Antarctica
+1312,Pitcairn Islands
+1313,French Polynesia
+1314,French Polynesia
+1315,French Southern and Antarctic Lands
+1316,French Polynesia
+1317,Seychelles
+1318,Seychelles
+1319,Kiribati
+1320,Marshall Islands
+1321,Marshall Islands
+1322,India
+1323,Venezuela
+1324,Venezuela
+1325,India
+1326,Caribbean Netherlands
+1327,Colombia
+1328,France
+1329,France
+1330,United States Minor Outlying Islands
+1331,Saint Barthelemy
+1332,Puerto Rico
+1333,British Virgin Islands
+1334,Cayman Islands
+1335,Cuba
+1336,Cuba
+1337,Cuba
+1338,Cuba
+1339,Cuba
+1340,Cuba
+1341,Bermuda
+1342,Bermuda
+1343,Bermuda
+1344,Bermuda
+1345,Bermuda
+1346,Bermuda
+1347,Bermuda
+1348,Bermuda
+1349,Bermuda
+1350,Bermuda
+1351,Iran
+1352,Heard Island and McDonald Islands
+1353,French Southern and Antarctic Lands
+1354,French Southern and Antarctic Lands
+1355,Saint Helena
+1356,France
+1357,Saint Helena
+1358,France
+1359,Mauritius
+1360,Saint Helena
+1361,Seychelles
+1362,Seychelles
+1363,Seychelles
+1364,Seychelles
+1365,Seychelles
+1366,Seychelles
+1367,Seychelles
+1368,Seychelles
+1369,Seychelles
+1370,Seychelles
+1371,Seychelles
+1372,Seychelles
+1373,Seychelles
+1374,Seychelles
+1375,Seychelles
+1376,Seychelles
+1377,Seychelles
+1378,Seychelles
+1379,Seychelles
+1380,Seychelles
+1381,Seychelles
+1382,Portugal
+1383,Greece
+1384,Greece
+1385,Malta
+1386,Malta
+1387,Malta
+1388,Malta
+1389,Malta
+1390,Malta
+1391,Malta
+1392,Malta
+1393,Malta
+1394,Malta
+1395,Malta
+1396,Malta
+1397,Malta
+1398,Malta
+1399,Malta
+1400,Malta
+1401,Malta
+1402,Malta
+1403,Malta
+1404,Malta
+1405,Malta
+1406,Malta
+1407,Malta
+1408,Malta
+1409,Malta
+1410,Malta
+1411,Malta
+1412,Malta
+1413,Malta
+1414,Malta
+1415,Italy
+1416,Portugal
+1417,Greece
+1418,Italy
+1419,Italy
+1420,Italy
+1421,Italy
+1422,Italy
+1423,Italy
+1424,Italy
+1425,Italy
+1426,Italy
+1427,Italy
+1428,Italy
+1429,Italy
+1430,Italy
+1431,France
+1432,France
+1433,Jersey
+1434,Guernsey
+1435,United Kingdom
+1436,United Kingdom
+1437,Isle of Man
+1438,Denmark
+1439,United Kingdom
+1440,Sweden
+1441,United Kingdom
+1442,United Kingdom
+1443,Faroe Islands
+1444,Indian Ocean Territories
+1445,British Indian Ocean Territory
+1446,Malaysia
+1447,United States of America
+1448,Japan
+1449,South Korea
+1450,Russia
+1451,Estonia
+1452,Estonia
+1453,Norway
+1454,Australia
+1455,New Zealand
+1456,New Zealand
+1457,Australia
+1458,New Zealand
+1459,Norfolk Island
+1460,French Polynesia
+1461,Cook Islands
+1462,Cook Islands
+1463,Tonga
+1464,Wallis and Futuna
+1465,Wallis and Futuna
+1466,Samoa
+1467,Samoa
+1468,Samoa
+1469,Samoa
+1470,Samoa
+1471,Samoa
+1472,French Polynesia
+1473,Cook Islands
+1474,Tuvalu
+1475,Kiribati
+1476,Papua New Guinea
+1477,Papua New Guinea
+1478,Papua New Guinea
+1479,Papua New Guinea
+1480,Indonesia
+1481,Papua New Guinea
+1482,Nauru
+1483,Nauru
+1484,Nauru
+1485,Nauru
+1486,Nauru
+1487,Nauru
+1488,Nauru
+1489,Nauru
+1490,Nauru
+1491,Nauru
+1492,Nauru
+1493,Nauru
+1494,Nauru
+1495,Federated States of Micronesia
+1496,Federated States of Micronesia
+1497,Federated States of Micronesia
+1498,Philippines
+1499,Philippines
+1500,Philippines
+1501,Philippines
+1502,South Georgia and the Islands
+1503,Norway
+1504,Falkland Islands
+1505,French Southern and Antarctic Lands
+1506,Tonga
+1507,Cook Islands
+1508,Tonga
+1509,Tonga
+1510,Niue
+1511,Tonga
+1512,American Samoa
+1513,American Samoa
+1514,American Samoa
+1515,Samoa
+1516,Samoa
+1517,Samoa
+1518,Samoa
+1519,Samoa
+1520,Wallis and Futuna
+1521,Fiji
+1522,Palau
+1523,Palau
+1524,Palau
+1525,Palau
+1526,Palau
+1527,Palau
+1528,Palau
+1529,Palau
+1530,Palau
+1531,Palau
+1532,Palau
+1533,Palau
+1534,Federated States of Micronesia
+1535,Guam
+1536,China
+1537,Cuba
+1538,Cuba
+1539,Cuba
+1540,Cuba
+1541,Coral Sea Islands
+1542,Cook Islands
+1543,Cook Islands
+1544,Cook Islands
+1545,American Samoa
+1546,American Samoa
+1547,Cook Islands
+1548,Indian Ocean Territories
+1549,Cook Islands
+1550,Cook Islands
+1551,New Zealand
+1552,United States Minor Outlying Islands
+1553,United States Minor Outlying Islands
+1554,United States Minor Outlying Islands
+1555,Palau
+1556,Colombia
+1557,Palau
+1558,Palau
+1559,Spratly Is.
+1560,Venezuela
+1561,United States Minor Outlying Islands
+1562,United States Minor Outlying Islands
+1563,United Kingdom
+1564,Cook Islands
+1565,Clipperton Island
+1566,United States Minor Outlying Islands
+1567,Russia
+1568,New Zealand
+1569,New Zealand
+1570,New Zealand
+1571,New Zealand
+1572,New Zealand
+1573,New Zealand
+1574,New Zealand
+1575,New Zealand
+1576,New Zealand
+1577,New Zealand
+1578,New Zealand
+1579,New Zealand
+1580,New Zealand
+1581,New Zealand
+1582,New Zealand
+1583,New Zealand
+1584,Ashmore and Cartier Islands
+1585,United States Minor Outlying Islands
+1586,Palau
+1587,Antigua and Barbuda
+1588,Zimbabwe
+1589,Yemen
+1590,Yemen
+1591,Vietnam
+1592,Vietnam
+1593,Vietnam
+1594,Vietnam
+1595,Vietnam
+1596,Vietnam
+1597,Venezuela
+1598,Venezuela
+1599,Venezuela
+1600,Venezuela
+1601,Venezuela
+1602,Ukraine
+1603,Ukraine
+1604,Ukraine
+1605,Ukraine
+1606,Ukraine
+1607,Ukraine
+1608,Tunisia
+1609,Tunisia
+1610,Tunisia
+1611,Tunisia
+1612,Switzerland
+1613,Switzerland
+1614,Switzerland
+1615,Papua New Guinea
+1616,Turkey
+1617,Turkey
+1618,Turkey
+1619,Turkey
+1620,Turkey
+1621,Turkey
+1622,India
+1623,India
+1624,United States of America
+1625,United States of America
+1626,United States of America
+1627,United States of America
+1628,United States of America
+1629,United States of America
+1630,United States of America
+1631,United States of America
+1632,Thailand
+1633,Thailand
+1634,Thailand
+1635,Thailand
+1636,Thailand
+1637,Thailand
+1638,Thailand
+1639,Thailand
+1640,Thailand
+1641,Taiwan
+1642,Turkey
+1643,Turkey
+1644,Turkey
+1645,Turkey
+1646,United Republic of Tanzania
+1647,United Republic of Tanzania
+1648,United Republic of Tanzania
+1649,Iran
+1650,Iran
+1651,Iran
+1652,Syria
+1653,Sweden
+1654,Sweden
+1655,Sweden
+1656,Sweden
+1657,Sudan
+1658,Sudan
+1659,Sudan
+1660,S. Sudan
+1661,S. Sudan
+1662,Spain
+1663,Spain
+1664,Spain
+1665,Spain
+1666,Spain
+1667,Spain
+1668,Spain
+1669,Spain
+1670,South Africa
+1671,Saudi Arabia
+1672,Saudi Arabia
+1673,Saudi Arabia
+1674,Romania
+1675,Romania
+1676,Romania
+1677,Romania
+1678,Romania
+1679,Romania
+1680,Romania
+1681,Romania
+1682,Romania
+1683,Romania
+1684,Romania
+1685,Romania
+1686,Romania
+1687,Romania
+1688,Romania
+1689,Romania
+1690,Romania
+1691,Romania
+1692,Romania
+1693,Republic of Serbia
+1694,Republic of Serbia
+1695,Republic of Serbia
+1696,Republic of Serbia
+1697,Republic of Serbia
+1698,Norway
+1699,Lithuania
+1700,Romania
+1701,Romania
+1702,Portugal
+1703,Peru
+1704,Peru
+1705,Peru
+1706,Peru
+1707,Peru
+1708,Paraguay
+1709,Nicaragua
+1710,Netherlands
+1711,Netherlands
+1712,Morocco
+1713,Morocco
+1714,Latvia
+1715,Kyrgyzstan
+1716,Japan
+1717,Japan
+1718,Japan
+1719,Japan
+1720,Japan
+1721,Japan
+1722,Japan
+1723,Japan
+1724,Ivory Coast
+1725,Ivory Coast
+1726,Ivory Coast
+1727,Ireland
+1728,Ireland
+1729,Ireland
+1730,Ireland
+1731,Ireland
+1732,Ireland
+1733,Ireland
+1734,Ireland
+1735,Ghana
+1736,Ghana
+1737,Germany
+1738,Germany
+1739,Germany
+1740,Germany
+1741,Estonia
+1742,Estonia
+1743,Egypt
+1744,Egypt
+1745,Croatia
+1746,Croatia
+1747,Colombia
+1748,Colombia
+1749,Colombia
+1750,Colombia
+1751,Colombia
+1752,Colombia
+1753,Colombia
+1754,China
+1755,Democratic Republic of the Congo
+1756,Democratic Republic of the Congo
+1757,China
+1758,China
+1759,China
+1760,China
+1761,China
+1762,China
+1763,China
+1764,China
+1765,China
+1766,China
+1767,China
+1768,China
+1769,Chad
+1770,Chad
+1771,Chad
+1772,Chad
+1773,Chad
+1774,Cameroon
+1775,Cameroon
+1776,Cambodia
+1777,Cambodia
+1778,Cambodia
+1779,Brazil
+1780,Brazil
+1781,Botswana
+1782,Bolivia
+1783,Belarus
+1784,Central African Republic
+1785,Austria
+1786,Argentina
+1787,Argentina
+1788,Argentina
+1789,Argentina
+1790,Argentina
+1791,Angola
+1792,Angola
+1793,Angola
+1794,Algeria
+1795,Algeria
+1796,Algeria
+1797,Algeria
+1798,Algeria
+1799,Algeria
+1800,Algeria
+1801,Algeria
+1802,Algeria
+1803,Algeria
+1804,Algeria
+1805,Algeria
+1806,Algeria
+1807,Algeria
+1808,Algeria
+1809,Albania
+1810,Afghanistan
+1811,Afghanistan
+1812,Afghanistan
+1813,Afghanistan
+1814,Afghanistan
+1815,Afghanistan
+1816,Afghanistan
+1817,United Kingdom
+1818,United Kingdom
+1819,United Kingdom
+1820,United Kingdom
+1821,United Kingdom
+1822,United Kingdom
+1823,United Kingdom
+1824,United Kingdom
+1825,Turkey
+1826,Turkey
+1827,Turkey
+1828,Turkey
+1829,Turkey
+1830,Turkey
+1831,Turkey
+1832,Turkey
+1833,Turkey
+1834,Turkey
+1835,Turkey
+1836,Turkey
+1837,Turkey
+1838,Turkey
+1839,Turkey
+1840,Turkey
+1841,Turkey
+1842,Turkey
+1843,Turkey
+1844,Turkey
+1845,Turkey
+1846,Turkey
+1847,Turkey
+1848,Turkey
+1849,Nigeria
+1850,Nigeria
+1851,Nigeria
+1852,Nigeria
+1853,Nigeria
+1854,Turkey
+1855,Turkey
+1856,Turkey
+1857,Turkey
+1858,Turkey
+1859,United Republic of Tanzania
+1860,United Republic of Tanzania
+1861,United Republic of Tanzania
+1862,United Republic of Tanzania
+1863,United Republic of Tanzania
+1864,United Republic of Tanzania
+1865,Somalia
+1866,Russia
+1867,Russia
+1868,Russia
+1869,Russia
+1870,Russia
+1871,Russia
+1872,Russia
+1873,Russia
+1874,Russia
+1875,Russia
+1876,Russia
+1877,Russia
+1878,Russia
+1879,Russia
+1880,Russia
+1881,Russia
+1882,Russia
+1883,Russia
+1884,Russia
+1885,Russia
+1886,South Korea
+1887,Russia
+1888,Russia
+1889,Russia
+1890,Russia
+1891,Russia
+1892,Russia
+1893,Russia
+1894,Russia
+1895,Russia
+1896,Russia
+1897,Russia
+1898,Russia
+1899,Russia
+1900,Poland
+1901,Poland
+1902,Poland
+1903,Poland
+1904,Poland
+1905,Oman
+1906,Nigeria
+1907,Nigeria
+1908,North Korea
+1909,Namibia
+1910,Mongolia
+1911,Mongolia
+1912,Mongolia
+1913,Mexico
+1914,Mexico
+1915,Mexico
+1916,Mexico
+1917,Mexico
+1918,Mexico
+1919,Mexico
+1920,Mexico
+1921,Mexico
+1922,Mauritania
+1923,Libya
+1924,Libya
+1925,Libya
+1926,Kazakhstan
+1927,Kazakhstan
+1928,Iraq
+1929,Iraq
+1930,Iraq
+1931,Iraq
+1932,Iran
+1933,Iran
+1934,Iran
+1935,Iran
+1936,Iran
+1937,Iran
+1938,Iran
+1939,Iran
+1940,Iran
+1941,Iran
+1942,Iran
+1943,Iran
+1944,India
+1945,India
+1946,India
+1947,Hungary
+1948,Hungary
+1949,Hungary
+1950,Georgia
+1951,Finland
+1952,Finland
+1953,Finland
+1954,Finland
+1955,Finland
+1956,Finland
+1957,Finland
+1958,Myanmar
+1959,Bulgaria
+1960,Bulgaria
+1961,Bulgaria
+1962,Bulgaria
+1963,Bulgaria
+1964,Bulgaria
+1965,Bulgaria
+1966,Bulgaria
+1967,Bulgaria
+1968,Bulgaria
+1969,United States of America
+1970,United States of America
+1971,United States of America
+1972,United States of America
+1973,United States of America
+1974,United States of America
+1975,United States of America
+1976,Czech Republic
+1977,Czech Republic
+1978,Czech Republic
+1979,Ukraine
+1980,Mali
+1981,Nauru
+1982,Bermuda
+1983,Seychelles
+1984,Seychelles
+1985,Seychelles
+1986,Italy
+1987,Italy
+1988,Italy
+1989,Italy
+1990,Italy
+1991,Italy
+1992,Italy
+1993,Italy
+1994,Italy
+1995,Italy
+1996,Italy
+1997,Italy
+1998,Italy
+1999,Italy
+2000,Italy
+2001,Italy
+2002,Italy
+2003,Italy
+2004,Italy
+2005,Italy
+2006,Italy
+2007,Italy
+2008,Italy
+2009,Italy
+2010,Italy
+2011,Italy
+2012,Italy
+2013,Italy
+2014,Italy
+2015,France
+2016,France
+2017,France
+2018,France
+2019,France
+2020,France
+2021,France
+2022,France
+2023,France
+2024,France
+2025,France
+2026,France
+2027,France
+2028,France
+2029,France
+2030,France
+2031,France
+2032,France
+2033,France
+2034,France
+2035,France
+2036,France
+2037,France
+2038,France
+2039,France
+2040,France
+2041,France
+2042,France
+2043,France
+2044,France
+2045,France
+2046,France
+2047,France
+2048,France
+2049,France
+2050,France
+2051,France
+2052,France
+2053,France
+2054,France
+2055,France
+2056,France
+2057,France
+2058,France
+2059,France
+2060,Spain
+2061,Spain
+2062,Spain
+2063,Spain
+2064,Spain
+2065,Spain
+2066,Spain
+2067,Spain
+2068,Malta
+2069,Malta
+2070,Malta
+2071,Malta
+2072,Malta
+2073,Malta
+2074,Malta
+2075,Malta
+2076,Malta
+2077,Malta
+2078,Malta
+2079,Malta
+2080,Malta
+2081,Malta
+2082,Malta
+2083,Malta
+2084,Malta
+2085,Malta
+2086,Malta
+2087,Malta
+2088,Malta
+2089,Malta
+2090,Malta
+2091,Malta
+2092,Malta
+2093,Malta
+2094,Malta
+2095,Malta
+2096,Malta
+2097,Malta
+2098,Malta
+2099,Malta
+2100,Malta
+2101,Malta
+2102,Malta
+2103,Malta
+2104,Malta
+2105,Malta
+2106,France
+2107,France
+2108,France
+2109,France
+2110,France
+2111,France
+2112,France
+2113,France
+2114,Andorra
+2115,France
+2116,France
+2117,France
+2118,France
+2119,France
+2120,France
+2121,France
+2122,France
+2123,France
+2124,France
+2125,France
+2126,France
+2127,France
+2128,France
+2129,France
+2130,France
+2131,France
+2132,France
+2133,France
+2134,France
+2135,France
+2136,France
+2137,France
+2138,France
+2139,France
+2140,France
+2141,France
+2142,France
+2143,France
+2144,France
+2145,France
+2146,France
+2147,France
+2148,France
+2149,France
+2150,France
+2151,France
+2152,France
+2153,France
+2154,France
+2155,France
+2156,France
+2157,France
+2158,France
+2159,France
+2160,France
+2161,France
+2162,France
+2163,France
+2164,France
+2165,France
+2166,France
+2167,France
+2168,France
+2169,France
+2170,France
+2171,France
+2172,France
+2173,France
+2174,France
+2175,France
+2176,France
+2177,France
+2178,France
+2179,France
+2180,France
+2181,France
+2182,France
+2183,France
+2184,France
+2185,France
+2186,France
+2187,France
+2188,France
+2189,France
+2190,France
+2191,France
+2192,France
+2193,France
+2194,France
+2195,France
+2196,France
+2197,France
+2198,France
+2199,France
+2200,France
+2201,France
+2202,France
+2203,France
+2204,France
+2205,France
+2206,France
+2207,France
+2208,France
+2209,France
+2210,France
+2211,France
+2212,France
+2213,France
+2214,France
+2215,France
+2216,Switzerland
+2217,Switzerland
+2218,Switzerland
+2219,Switzerland
+2220,Switzerland
+2221,Switzerland
+2222,Switzerland
+2223,Switzerland
+2224,Switzerland
+2225,Switzerland
+2226,Switzerland
+2227,Liechtenstein
+2228,Switzerland
+2229,Switzerland
+2230,Luxembourg
+2231,Belgium
+2232,Belgium
+2233,Belgium
+2234,Belgium
+2235,Belgium
+2236,Belgium
+2237,Belgium
+2238,Belgium
+2239,Belgium
+2240,Belgium
+2241,Belgium
+2242,Belgium
+2243,Belgium
+2244,Belgium
+2245,Netherlands
+2246,Netherlands
+2247,Netherlands
+2248,Netherlands
+2249,Netherlands
+2250,Netherlands
+2251,Netherlands
+2252,Netherlands
+2253,Netherlands
+2254,Netherlands
+2255,Netherlands
+2256,Netherlands
+2257,Netherlands
+2258,Netherlands
+2259,Germany
+2260,Germany
+2261,Germany
+2262,Germany
+2263,Germany
+2264,Germany
+2265,Germany
+2266,Germany
+2267,Germany
+2268,Germany
+2269,Germany
+2270,Germany
+2271,Germany
+2272,Germany
+2273,Austria
+2274,Austria
+2275,Austria
+2276,Austria
+2277,Austria
+2278,Austria
+2279,Austria
+2280,Austria
+2281,Austria
+2282,Austria
+2283,Austria
+2284,Austria
+2285,Austria
+2286,Austria
+2287,Austria
+2288,Austria
+2289,Austria
+2290,Austria
+2291,Austria
+2292,Austria
+2293,Austria
+2294,Austria
+2295,Austria
+2296,Austria
+2297,Austria
+2298,Austria
+2299,Austria
+2300,Austria
+2301,Austria
+2302,Austria
+2303,Austria
+2304,Austria
+2305,Austria
+2306,Portugal
+2307,Portugal
+2308,Portugal
+2309,Portugal
+2310,Portugal
+2311,Portugal
+2312,Portugal
+2313,Portugal
+2314,Portugal
+2315,Portugal
+2316,Portugal
+2317,Portugal
+2318,Portugal
+2319,Spain
+2320,Spain
+2321,Spain
+2322,Spain
+2323,Spain
+2324,Spain
+2325,Spain
+2326,Spain
+2327,Spain
+2328,Spain
+2329,Spain
+2330,Spain
+2331,Spain
+2332,Spain
+2333,Spain
+2334,Spain
+2335,Spain
+2336,Spain
+2337,Spain
+2338,Spain
+2339,Spain
+2340,Spain
+2341,Spain
+2342,Spain
+2343,Spain
+2344,Spain
+2345,Spain
+2346,Spain
+2347,Spain
+2348,Spain
+2349,Spain
+2350,Spain
+2351,Spain
+2352,Spain
+2353,Spain
+2354,Spain
+2355,Spain
+2356,Spain
+2357,Spain
+2358,Spain
+2359,Spain
+2360,Spain
+2361,Spain
+2362,Spain
+2363,Spain
+2364,Spain
+2365,Spain
+2366,Spain
+2367,Spain
+2368,Spain
+2369,Spain
+2370,Spain
+2371,Spain
+2372,Spain
+2373,Spain
+2374,Spain
+2375,Spain
+2376,Spain
+2377,Spain
+2378,Spain
+2379,Spain
+2380,Spain
+2381,Spain
+2382,Spain
+2383,Spain
+2384,Spain
+2385,Spain
+2386,Spain
+2387,Spain
+2388,Spain
+2389,Spain
+2390,Spain
+2391,Spain
+2392,Spain
+2393,Spain
+2394,Spain
+2395,Spain
+2396,Spain
+2397,Spain
+2398,Spain
+2399,Spain
+2400,Spain
+2401,Spain
+2402,Spain
+2403,Spain
+2404,Spain
+2405,Spain
+2406,Spain
+2407,Spain
+2408,Spain
+2409,Spain
+2410,Spain
+2411,Spain
+2412,Spain
+2413,Spain
+2414,Spain
+2415,Spain
+2416,Spain
+2417,Spain
+2418,Spain
+2419,Spain
+2420,Spain
+2421,Spain
+2422,Spain
+2423,Spain
+2424,Spain
+2425,Spain
+2426,Spain
+2427,Spain
+2428,Spain
+2429,Spain
+2430,Spain
+2431,Spain
+2432,Spain
+2433,Spain
+2434,Spain
+2435,Spain
+2436,Spain
+2437,Spain
+2438,Spain
+2439,Spain
+2440,Spain
+2441,Spain
+2442,Spain
+2443,Spain
+2444,Spain
+2445,Spain
+2446,Spain
+2447,Spain
+2448,Spain
+2449,Spain
+2450,Spain
+2451,Spain
+2452,Spain
+2453,United Kingdom
+2454,United Kingdom
+2455,United Kingdom
+2456,United Kingdom
+2457,United Kingdom
+2458,United Kingdom
+2459,United Kingdom
+2460,United Kingdom
+2461,United Kingdom
+2462,United Kingdom
+2463,United Kingdom
+2464,United Kingdom
+2465,United Kingdom
+2466,United Kingdom
+2467,United Kingdom
+2468,United Kingdom
+2469,United Kingdom
+2470,United Kingdom
+2471,United Kingdom
+2472,United Kingdom
+2473,United Kingdom
+2474,United Kingdom
+2475,United Kingdom
+2476,United Kingdom
+2477,United Kingdom
+2478,United Kingdom
+2479,United Kingdom
+2480,United Kingdom
+2481,United Kingdom
+2482,United Kingdom
+2483,United Kingdom
+2484,United Kingdom
+2485,United Kingdom
+2486,United Kingdom
+2487,United Kingdom
+2488,United Kingdom
+2489,United Kingdom
+2490,United Kingdom
+2491,United Kingdom
+2492,United Kingdom
+2493,United Kingdom
+2494,United Kingdom
+2495,United Kingdom
+2496,United Kingdom
+2497,United Kingdom
+2498,United Kingdom
+2499,United Kingdom
+2500,United Kingdom
+2501,United Kingdom
+2502,United Kingdom
+2503,United Kingdom
+2504,United Kingdom
+2505,United Kingdom
+2506,United Kingdom
+2507,United Kingdom
+2508,United Kingdom
+2509,United Kingdom
+2510,United Kingdom
+2511,United Kingdom
+2512,United Kingdom
+2513,United Kingdom
+2514,United Kingdom
+2515,United Kingdom
+2516,United Kingdom
+2517,United Kingdom
+2518,United Kingdom
+2519,United Kingdom
+2520,United Kingdom
+2521,United Kingdom
+2522,United Kingdom
+2523,United Kingdom
+2524,United Kingdom
+2525,United Kingdom
+2526,United Kingdom
+2527,United Kingdom
+2528,United Kingdom
+2529,United Kingdom
+2530,United Kingdom
+2531,United Kingdom
+2532,United Kingdom
+2533,United Kingdom
+2534,United Kingdom
+2535,Ireland
+2536,Ireland
+2537,Ireland
+2538,Ireland
+2539,Ireland
+2540,Ireland
+2541,United Kingdom
+2542,United Kingdom
+2543,United Kingdom
+2544,United Kingdom
+2545,United Kingdom
+2546,United Kingdom
+2547,United Kingdom
+2548,United Kingdom
+2549,United Kingdom
+2550,Ireland
+2551,Ireland
+2552,France
+2553,Germany
+2554,Germany
+2555,Germany
+2556,Germany
+2557,Germany
+2558,Germany
+2559,Germany
+2560,Germany
+2561,Germany
+2562,Germany
+2563,Germany
+2564,Germany
+2565,Germany
+2566,Germany
+2567,Germany
+2568,Germany
+2569,Germany
+2570,Germany
+2571,Germany
+2572,Germany
+2573,Germany
+2574,Germany
+2575,Germany
+2576,Germany
+2577,Germany
+2578,Germany
+2579,Germany
+2580,Germany
+2581,Germany
+2582,Germany
+2583,Germany
+2584,Germany
+2585,Germany
+2586,Germany
+2587,Germany
+2588,Germany
+2589,Germany
+2590,Germany
+2591,Germany
+2592,Germany
+2593,Germany
+2594,Germany
+2595,Germany
+2596,Germany
+2597,Germany
+2598,Germany
+2599,Germany
+2600,Germany
+2601,Germany
+2602,Germany
+2603,Germany
+2604,Germany
+2605,Germany
+2606,Germany
+2607,Germany
+2608,Germany
+2609,Germany
+2610,Germany
+2611,Germany
+2612,Germany
+2613,Germany
+2614,Germany
+2615,Germany
+2616,Germany
+2617,Germany
+2618,Germany
+2619,Germany
+2620,Germany
+2621,Germany
+2622,Germany
+2623,Germany
+2624,Germany
+2625,Germany
+2626,Germany
+2627,Germany
+2628,Germany
+2629,Germany
+2630,Germany
+2631,Germany
+2632,Germany
+2633,Germany
+2634,Germany
+2635,Germany
+2636,Germany
+2637,Germany
+2638,Germany
+2639,Germany
+2640,Germany
+2641,Germany
+2642,Germany
+2643,Germany
+2644,Germany
+2645,Germany
+2646,Germany
+2647,Germany
+2648,Germany
+2649,Germany
+2650,Germany
+2651,Germany
+2652,Germany
+2653,Germany
+2654,Germany
+2655,Germany
+2656,Germany
+2657,Germany
+2658,Germany
+2659,Germany
+2660,Germany
+2661,Germany
+2662,Germany
+2663,Germany
+2664,Germany
+2665,Germany
+2666,Germany
+2667,Germany
+2668,Germany
+2669,Germany
+2670,Germany
+2671,Germany
+2672,Germany
+2673,Germany
+2674,Germany
+2675,Germany
+2676,Germany
+2677,Germany
+2678,Germany
+2679,Germany
+2680,Germany
+2681,Germany
+2682,Germany
+2683,Germany
+2684,Germany
+2685,Germany
+2686,Germany
+2687,Germany
+2688,Germany
+2689,Germany
+2690,Germany
+2691,Germany
+2692,Germany
+2693,Germany
+2694,Germany
+2695,Germany
+2696,Germany
+2697,Germany
+2698,Germany
+2699,Germany
+2700,Germany
+2701,Germany
+2702,Germany
+2703,Germany
+2704,Germany
+2705,Germany
+2706,Germany
+2707,Germany
+2708,Germany
+2709,Germany
+2710,Germany
+2711,Germany
+2712,Germany
+2713,Germany
+2714,Germany
+2715,Germany
+2716,Germany
+2717,Germany
+2718,Germany
+2719,Germany
+2720,Germany
+2721,Germany
+2722,Germany
+2723,Germany
+2724,Germany
+2725,Germany
+2726,Germany
+2727,Germany
+2728,Germany
+2729,Germany
+2730,Germany
+2731,Germany
+2732,Germany
+2733,Germany
+2734,Germany
+2735,Germany
+2736,Germany
+2737,Germany
+2738,Germany
+2739,Germany
+2740,Germany
+2741,Germany
+2742,Germany
+2743,Germany
+2744,Germany
+2745,Germany
+2746,Germany
+2747,Germany
+2748,Germany
+2749,Germany
+2750,Germany
+2751,Germany
+2752,Germany
+2753,Germany
+2754,Germany
+2755,Germany
+2756,Germany
+2757,Germany
+2758,Germany
+2759,Germany
+2760,Germany
+2761,Germany
+2762,Germany
+2763,Germany
+2764,Germany
+2765,Germany
+2766,Germany
+2767,Germany
+2768,Germany
+2769,Germany
+2770,Germany
+2771,Germany
+2772,Germany
+2773,Germany
+2774,Germany
+2775,Germany
+2776,Germany
+2777,Germany
+2778,Germany
+2779,Germany
+2780,Germany
+2781,Germany
+2782,Germany
+2783,Germany
+2784,Germany
+2785,Germany
+2786,Germany
+2787,Germany
+2788,Germany
+2789,Germany
+2790,Germany
+2791,Germany
+2792,Germany
+2793,Germany
+2794,Germany
+2795,Germany
+2796,Germany
+2797,Germany
+2798,Germany
+2799,Germany
+2800,Germany
+2801,Germany
+2802,Germany
+2803,Germany
+2804,Germany
+2805,Germany
+2806,Germany
+2807,Germany
+2808,Germany
+2809,Germany
+2810,Germany
+2811,Germany
+2812,Germany
+2813,Germany
+2814,Germany
+2815,Germany
+2816,Germany
+2817,Germany
+2818,Germany
+2819,Germany
+2820,Germany
+2821,Germany
+2822,Germany
+2823,Germany
+2824,Germany
+2825,Germany
+2826,Germany
+2827,Germany
+2828,Germany
+2829,Germany
+2830,Germany
+2831,Germany
+2832,Germany
+2833,Germany
+2834,Germany
+2835,Germany
+2836,Germany
+2837,Germany
+2838,Germany
+2839,Germany
+2840,Germany
+2841,Germany
+2842,Germany
+2843,Germany
+2844,Germany
+2845,Germany
+2846,Germany
+2847,Germany
+2848,Germany
+2849,Germany
+2850,Germany
+2851,Germany
+2852,Germany
+2853,Germany
+2854,Germany
+2855,Germany
+2856,Germany
+2857,Germany
+2858,Germany
+2859,Germany
+2860,Germany
+2861,Germany
+2862,Germany
+2863,Germany
+2864,Germany
+2865,Germany
+2866,Germany
+2867,Germany
+2868,Germany
+2869,Germany
+2870,Germany
+2871,Germany
+2872,Germany
+2873,Germany
+2874,Germany
+2875,Germany
+2876,Germany
+2877,Germany
+2878,Germany
+2879,Germany
+2880,Germany
+2881,Germany
+2882,Germany
+2883,Germany
+2884,Germany
+2885,Germany
+2886,Germany
+2887,Germany
+2888,Germany
+2889,Germany
+2890,Germany
+2891,Germany
+2892,Germany
+2893,Germany
+2894,Germany
+2895,Germany
+2896,Germany
+2897,Germany
+2898,Germany
+2899,Germany
+2900,Germany
+2901,Germany
+2902,Germany
+2903,Germany
+2904,Germany
+2905,Germany
+2906,Germany
+2907,Germany
+2908,Germany
+2909,Germany
+2910,Germany
+2911,Germany
+2912,Germany
+2913,Germany
+2914,Germany
+2915,Germany
+2916,Germany
+2917,Germany
+2918,Germany
+2919,Germany
+2920,Germany
+2921,Germany
+2922,Germany
+2923,Germany
+2924,Germany
+2925,Germany
+2926,Germany
+2927,Germany
+2928,Germany
+2929,Germany
+2930,Germany
+2931,Germany
+2932,Germany
+2933,Germany
+2934,Germany
+2935,Germany
+2936,Germany
+2937,Germany
+2938,Germany
+2939,Germany
+2940,Germany
+2941,Germany
+2942,Germany
+2943,Germany
+2944,Germany
+2945,Germany
+2946,Germany
+2947,Germany
+2948,Germany
+2949,Germany
+2950,Germany
+2951,Germany
+2952,Poland
+2953,Poland
+2954,Poland
+2955,Poland
+2956,Poland
+2957,Poland
+2958,Poland
+2959,Poland
+2960,Poland
+2961,Poland
+2962,Poland
+2963,Poland
+2964,Poland
+2965,Poland
+2966,Poland
+2967,Poland
+2968,Poland
+2969,Poland
+2970,Poland
+2971,Poland
+2972,Poland
+2973,Poland
+2974,Poland
+2975,Poland
+2976,Poland
+2977,Poland
+2978,Poland
+2979,Poland
+2980,Poland
+2981,Poland
+2982,Poland
+2983,Poland
+2984,Poland
+2985,Poland
+2986,Poland
+2987,Poland
+2988,Poland
+2989,Poland
+2990,Poland
+2991,Poland
+2992,Poland
+2993,Poland
+2994,Czech Republic
+2995,Czech Republic
+2996,Czech Republic
+2997,Czech Republic
+2998,Czech Republic
+2999,Czech Republic
+3000,Czech Republic
+3001,Czech Republic
+3002,Czech Republic
+3003,Czech Republic
+3004,Czech Republic
+3005,Czech Republic
+3006,Czech Republic
+3007,Czech Republic
+3008,Czech Republic
+3009,Czech Republic
+3010,Czech Republic
+3011,Czech Republic
+3012,Czech Republic
+3013,Czech Republic
+3014,Czech Republic
+3015,Czech Republic
+3016,Czech Republic
+3017,Czech Republic
+3018,Czech Republic
+3019,Czech Republic
+3020,Slovakia
+3021,Slovakia
+3022,Slovakia
+3023,Slovakia
+3024,Slovakia
+3025,Slovakia
+3026,Slovakia
+3027,Slovakia
+3028,Slovakia
+3029,Slovakia
+3030,Slovakia
+3031,Slovakia
+3032,Slovakia
+3033,Ireland
+3034,Ireland
+3035,Poland
+3036,Poland
+3037,Poland
+3038,Poland
+3039,Poland
+3040,Poland
+3041,Poland
+3042,Poland
+3043,Poland
+3044,Poland
+3045,Poland
+3046,Poland
+3047,Poland
+3048,Poland
+3049,Poland
+3050,Poland
+3051,Poland
+3052,Poland
+3053,Poland
+3054,Poland
+3055,Poland
+3056,Poland
+3057,Poland
+3058,Poland
+3059,Poland
+3060,Poland
+3061,Poland
+3062,Poland
+3063,Poland
+3064,Poland
+3065,Poland
+3066,Poland
+3067,Poland
+3068,Poland
+3069,Poland
+3070,Poland
+3071,Poland
+3072,Poland
+3073,Poland
+3074,Poland
+3075,Poland
+3076,Poland
+3077,Poland
+3078,Poland
+3079,Poland
+3080,Poland
+3081,Poland
+3082,Poland
+3083,Poland
+3084,Poland
+3085,Poland
+3086,Poland
+3087,Poland
+3088,Poland
+3089,Poland
+3090,Poland
+3091,Poland
+3092,Poland
+3093,Poland
+3094,Poland
+3095,Poland
+3096,Poland
+3097,Poland
+3098,Poland
+3099,Poland
+3100,Poland
+3101,Poland
+3102,Poland
+3103,Poland
+3104,Poland
+3105,Poland
+3106,Poland
+3107,Poland
+3108,Poland
+3109,Poland
+3110,Poland
+3111,Poland
+3112,Poland
+3113,Poland
+3114,Poland
+3115,Poland
+3116,Poland
+3117,Poland
+3118,Poland
+3119,Poland
+3120,Poland
+3121,Russia
+3122,Russia
+3123,Russia
+3124,Russia
+3125,Russia
+3126,Lithuania
+3127,Lithuania
+3128,Lithuania
+3129,Lithuania
+3130,Lithuania
+3131,Lithuania
+3132,Lithuania
+3133,Lithuania
+3134,Lithuania
+3135,Lithuania
+3136,Lithuania
+3137,Lithuania
+3138,Lithuania
+3139,Lithuania
+3140,Lithuania
+3141,Lithuania
+3142,Lithuania
+3143,Lithuania
+3144,Lithuania
+3145,Lithuania
+3146,Lithuania
+3147,Lithuania
+3148,Lithuania
+3149,Lithuania
+3150,Lithuania
+3151,Lithuania
+3152,Lithuania
+3153,Lithuania
+3154,Latvia
+3155,Latvia
+3156,Latvia
+3157,Latvia
+3158,Latvia
+3159,Latvia
+3160,Latvia
+3161,Latvia
+3162,Latvia
+3163,Latvia
+3164,Latvia
+3165,Latvia
+3166,Latvia
+3167,Latvia
+3168,Latvia
+3169,Latvia
+3170,Latvia
+3171,Latvia
+3172,Latvia
+3173,Latvia
+3174,Latvia
+3175,Latvia
+3176,Latvia
+3177,Latvia
+3178,Latvia
+3179,Latvia
+3180,Latvia
+3181,Italy
+3182,Italy
+3183,Italy
+3184,Italy
+3185,Italy
+3186,Italy
+3187,Italy
+3188,Italy
+3189,Italy
+3190,Italy
+3191,Italy
+3192,Italy
+3193,Italy
+3194,Italy
+3195,Italy
+3196,Italy
+3197,Italy
+3198,Italy
+3199,Italy
+3200,Italy
+3201,Italy
+3202,Italy
+3203,Italy
+3204,Italy
+3205,Italy
+3206,Italy
+3207,Italy
+3208,Italy
+3209,Italy
+3210,Italy
+3211,Italy
+3212,Italy
+3213,San Marino
+3214,Italy
+3215,Italy
+3216,Italy
+3217,Italy
+3218,Italy
+3219,Italy
+3220,Italy
+3221,Italy
+3222,Slovenia
+3223,Slovenia
+3224,Slovenia
+3225,Slovenia
+3226,Slovenia
+3227,Slovenia
+3228,Slovenia
+3229,Slovenia
+3230,Croatia
+3231,Croatia
+3232,Croatia
+3233,Croatia
+3234,Croatia
+3235,Croatia
+3236,Croatia
+3237,Croatia
+3238,Croatia
+3239,Croatia
+3240,Croatia
+3241,Croatia
+3242,Croatia
+3243,Croatia
+3244,Bosnia and Herzegovina
+3245,Bosnia and Herzegovina
+3246,Bosnia and Herzegovina
+3247,Bosnia and Herzegovina
+3248,Bosnia and Herzegovina
+3249,Bosnia and Herzegovina
+3250,Bosnia and Herzegovina
+3251,Bosnia and Herzegovina
+3252,Bosnia and Herzegovina
+3253,Bosnia and Herzegovina
+3254,Bosnia and Herzegovina
+3255,Bosnia and Herzegovina
+3256,Bosnia and Herzegovina
+3257,Montenegro
+3258,Montenegro
+3259,Montenegro
+3260,Montenegro
+3261,Montenegro
+3262,Montenegro
+3263,Kosovo
+3264,Kosovo
+3265,Kosovo
+3266,Kosovo
+3267,Albania
+3268,Macedonia
+3269,Macedonia
+3270,Macedonia
+3271,Macedonia
+3272,Macedonia
+3273,Macedonia
+3274,Macedonia
+3275,Macedonia
+3276,Macedonia
+3277,Macedonia
+3278,Hungary
+3279,Hungary
+3280,Hungary
+3281,Hungary
+3282,Hungary
+3283,Hungary
+3284,Hungary
+3285,Hungary
+3286,Hungary
+3287,Hungary
+3288,Hungary
+3289,Hungary
+3290,Hungary
+3291,Hungary
+3292,Hungary
+3293,Hungary
+3294,Hungary
+3295,Hungary
+3296,Hungary
+3297,Hungary
+3298,Hungary
+3299,Hungary
+3300,Hungary
+3301,Hungary
+3302,Hungary
+3303,Hungary
+3304,Hungary
+3305,Hungary
+3306,Hungary
+3307,Hungary
+3308,Hungary
+3309,Hungary
+3310,Hungary
+3311,Hungary
+3312,Hungary
+3313,Hungary
+3314,Hungary
+3315,Hungary
+3316,Hungary
+3317,Ukraine
+3318,Ukraine
+3319,Ukraine
+3320,Ukraine
+3321,Ukraine
+3322,Ukraine
+3323,Ukraine
+3324,Ukraine
+3325,Ukraine
+3326,Ukraine
+3327,Ukraine
+3328,Ukraine
+3329,Ukraine
+3330,Ukraine
+3331,Ukraine
+3332,Ukraine
+3333,Ukraine
+3334,Ukraine
+3335,Ukraine
+3336,Ukraine
+3337,Ukraine
+3338,Ukraine
+3339,Ukraine
+3340,Ukraine
+3341,Ukraine
+3342,Ukraine
+3343,Ukraine
+3344,Ukraine
+3345,Ukraine
+3346,Ukraine
+3347,Ukraine
+3348,Ukraine
+3349,Ukraine
+3350,Ukraine
+3351,Ukraine
+3352,Ukraine
+3353,Ukraine
+3354,Ukraine
+3355,Ukraine
+3356,Ukraine
+3357,Ukraine
+3358,Ukraine
+3359,Ukraine
+3360,Ukraine
+3361,Ukraine
+3362,Ukraine
+3363,Ukraine
+3364,Ukraine
+3365,Ukraine
+3366,Belarus
+3367,Belarus
+3368,Belarus
+3369,Belarus
+3370,Belarus
+3371,Belarus
+3372,Belarus
+3373,Belarus
+3374,Belarus
+3375,Belarus
+3376,Belarus
+3377,Belarus
+3378,Belarus
+3379,Belarus
+3380,Belarus
+3381,Belarus
+3382,Belarus
+3383,Belarus
+3384,Belarus
+3385,Belarus
+3386,Belarus
+3387,Belarus
+3388,Belarus
+3389,Belarus
+3390,Belarus
+3391,Belarus
+3392,Belarus
+3393,Belarus
+3394,Belarus
+3395,Belarus
+3396,Belarus
+3397,Belarus
+3398,Belarus
+3399,Belarus
+3400,Belarus
+3401,Belarus
+3402,Belarus
+3403,Belarus
+3404,Belarus
+3405,Belarus
+3406,Belarus
+3407,Belarus
+3408,Belarus
+3409,Belarus
+3410,Belarus
+3411,Belarus
+3412,Belarus
+3413,Belarus
+3414,Belarus
+3415,Belarus
+3416,Belarus
+3417,Belarus
+3418,Belarus
+3419,Belarus
+3420,Belarus
+3421,Belarus
+3422,Belarus
+3423,Belarus
+3424,Belarus
+3425,Belarus
+3426,Belarus
+3427,Belarus
+3428,Belarus
+3429,Belarus
+3430,Belarus
+3431,Belarus
+3432,Belarus
+3433,Belarus
+3434,Belarus
+3435,Belarus
+3436,Belarus
+3437,Moldova
+3438,Moldova
+3439,Moldova
+3440,Moldova
+3441,Moldova
+3442,Moldova
+3443,Moldova
+3444,Moldova
+3445,Moldova
+3446,Moldova
+3447,Ukraine
+3448,Ukraine
+3449,Ukraine
+3450,Ukraine
+3451,Ukraine
+3452,Ukraine
+3453,Ukraine
+3454,Ukraine
+3455,Ukraine
+3456,Ukraine
+3457,Ukraine
+3458,Ukraine
+3459,Ukraine
+3460,Ukraine
+3461,Ukraine
+3462,Ukraine
+3463,Ukraine
+3464,Ukraine
+3465,Ukraine
+3466,Ukraine
+3467,Ukraine
+3468,Ukraine
+3469,Ukraine
+3470,Ukraine
+3471,Ukraine
+3472,Ukraine
+3473,Ukraine
+3474,Ukraine
+3475,Ukraine
+3476,Ukraine
+3477,Ukraine
+3478,Ukraine
+3479,Ukraine
+3480,Ukraine
+3481,Ukraine
+3482,Ukraine
+3483,Ukraine
+3484,Ukraine
+3485,Ukraine
+3486,Ukraine
+3487,Ukraine
+3488,Ukraine
+3489,Ukraine
+3490,Ukraine
+3491,Ukraine
+3492,Ukraine
+3493,Ukraine
+3494,Ukraine
+3495,Ukraine
+3496,Ukraine
+3497,Ukraine
+3498,Ukraine
+3499,Ukraine
+3500,Ukraine
+3501,Ukraine
+3502,Ukraine
+3503,Ukraine
+3504,Ukraine
+3505,Ukraine
+3506,Ukraine
+3507,Ukraine
+3508,Ukraine
+3509,Ukraine
+3510,Ukraine
+3511,Ukraine
+3512,Ukraine
+3513,Ukraine
+3514,Ukraine
+3515,Ukraine
+3516,Ukraine
+3517,Ukraine
+3518,Ukraine
+3519,Ukraine
+3520,Ukraine
+3521,Romania
+3522,Romania
+3523,Romania
+3524,Romania
+3525,Romania
+3526,Romania
+3527,Romania
+3528,Romania
+3529,Romania
+3530,Romania
+3531,Romania
+3532,Romania
+3533,Romania
+3534,Romania
+3535,Romania
+3536,Romania
+3537,Romania
+3538,Romania
+3539,Romania
+3540,Romania
+3541,Romania
+3542,Romania
+3543,Romania
+3544,Romania
+3545,Romania
+3546,Romania
+3547,Romania
+3548,Romania
+3549,Romania
+3550,Romania
+3551,Romania
+3552,Romania
+3553,Romania
+3554,Romania
+3555,Romania
+3556,Romania
+3557,Romania
+3558,Romania
+3559,Romania
+3560,Romania
+3561,Romania
+3562,Romania
+3563,Romania
+3564,Romania
+3565,Romania
+3566,Romania
+3567,Romania
+3568,Romania
+3569,Romania
+3570,Romania
+3571,Romania
+3572,Romania
+3573,Romania
+3574,Romania
+3575,Romania
+3576,Romania
+3577,Romania
+3578,Romania
+3579,Romania
+3580,Romania
+3581,Romania
+3582,Romania
+3583,Romania
+3584,Romania
+3585,Romania
+3586,Greece
+3587,Greece
+3588,Greece
+3589,Greece
+3590,Greece
+3591,Greece
+3592,Greece
+3593,Greece
+3594,Greece
+3595,Greece
+3596,Greece
+3597,Greece
+3598,Greece
+3599,Greece
+3600,Greece
+3601,Greece
+3602,Greece
+3603,Greece
+3604,Greece
+3605,Greece
+3606,Greece
+3607,Greece
+3608,Greece
+3609,Greece
+3610,Greece
+3611,Greece
+3612,Greece
+3613,Greece
+3614,Greece
+3615,Bulgaria
+3616,Bulgaria
+3617,Bulgaria
+3618,Bulgaria
+3619,Bulgaria
+3620,Bulgaria
+3621,Bulgaria
+3622,Bulgaria
+3623,Bulgaria
+3624,Bulgaria
+3625,Bulgaria
+3626,Bulgaria
+3627,Bulgaria
+3628,Bulgaria
+3629,Bulgaria
+3630,Bulgaria
+3631,Bulgaria
+3632,Bulgaria
+3633,Bulgaria
+3634,Bulgaria
+3635,Bulgaria
+3636,Bulgaria
+3637,Bulgaria
+3638,Bulgaria
+3639,Bulgaria
+3640,Bulgaria
+3641,Bulgaria
+3642,Bulgaria
+3643,Bulgaria
+3644,Bulgaria
+3645,Bulgaria
+3646,Bulgaria
+3647,Bulgaria
+3648,Bulgaria
+3649,Republic of Serbia
+3650,Republic of Serbia
+3651,Republic of Serbia
+3652,Republic of Serbia
+3653,Republic of Serbia
+3654,Republic of Serbia
+3655,Republic of Serbia
+3656,Republic of Serbia
+3657,Republic of Serbia
+3658,Republic of Serbia
+3659,Republic of Serbia
+3660,Republic of Serbia
+3661,Republic of Serbia
+3662,Republic of Serbia
+3663,Republic of Serbia
+3664,Turkey
+3665,Turkey
+3666,Turkey
+3667,Turkey
+3668,Turkey
+3669,Turkey
+3670,Turkey
+3671,Turkey
+3672,Turkey
+3673,Turkey
+3674,Turkey
+3675,Turkey
+3676,Turkey
+3677,Turkey
+3678,Turkey
+3679,Turkey
+3680,Turkey
+3681,Turkey
+3682,Turkey
+3683,Turkey
+3684,Turkey
+3685,Turkey
+3686,Turkey
+3687,Turkey
+3688,Turkey
+3689,Turkey
+3690,Turkey
+3691,Turkey
+3692,Turkey
+3693,Turkey
+3694,Turkey
+3695,Turkey
+3696,Turkey
+3697,Turkey
+3698,Turkey
+3699,Turkey
+3700,Turkey
+3701,Turkey
+3702,Turkey
+3703,Turkey
+3704,Turkey
+3705,Turkey
+3706,Turkey
+3707,Turkey
+3708,Turkey
+3709,Turkey
+3710,Turkey
+3711,Turkey
+3712,Turkey
+3713,Turkey
+3714,Turkey
+3715,Turkey
+3716,Turkey
+3717,Turkey
+3718,Turkey
+3719,Turkey
+3720,Turkey
+3721,Turkey
+3722,Turkey
+3723,Turkey
+3724,Turkey
+3725,Turkey
+3726,Turkey
+3727,Georgia
+3728,Georgia
+3729,Georgia
+3730,Georgia
+3731,Georgia
+3732,Georgia
+3733,Georgia
+3734,Georgia
+3735,Georgia
+3736,Georgia
+3737,Turkey
+3738,Turkey
+3739,Georgia
+3740,Georgia
+3741,Georgia
+3742,Turkey
+3743,Turkey
+3744,Turkey
+3745,Turkey
+3746,Turkey
+3747,Armenia
+3748,Armenia
+3749,Azerbaijan
+3750,Azerbaijan
+3751,Azerbaijan
+3752,Azerbaijan
+3753,Azerbaijan
+3754,Azerbaijan
+3755,Azerbaijan
+3756,Azerbaijan
+3757,Azerbaijan
+3758,Azerbaijan
+3759,Azerbaijan
+3760,Azerbaijan
+3761,Azerbaijan
+3762,Lebanon
+3763,Israel
+3764,Israel
+3765,Israel
+3766,Israel
+3767,Israel
+3768,West Bank
+3769,Syria
+3770,Syria
+3771,Syria
+3772,Syria
+3773,Syria
+3774,Syria
+3775,Syria
+3776,Syria
+3777,Syria
+3778,Syria
+3779,Syria
+3780,Syria
+3781,Syria
+3782,Syria
+3783,Syria
+3784,Syria
+3785,Syria
+3786,Syria
+3787,Syria
+3788,Jordan
+3789,Jordan
+3790,Jordan
+3791,Jordan
+3792,Jordan
+3793,Jordan
+3794,Jordan
+3795,Jordan
+3796,Jordan
+3797,Jordan
+3798,Denmark
+3799,Denmark
+3800,Denmark
+3801,Denmark
+3802,Denmark
+3803,Denmark
+3804,Denmark
+3805,Denmark
+3806,Denmark
+3807,Denmark
+3808,Denmark
+3809,Denmark
+3810,Denmark
+3811,Denmark
+3812,Denmark
+3813,Denmark
+3814,Denmark
+3815,Denmark
+3816,Sweden
+3817,Sweden
+3818,Sweden
+3819,Sweden
+3820,Sweden
+3821,Sweden
+3822,Sweden
+3823,Sweden
+3824,Sweden
+3825,Sweden
+3826,Sweden
+3827,Sweden
+3828,Sweden
+3829,Sweden
+3830,Sweden
+3831,Sweden
+3832,Sweden
+3833,Sweden
+3834,Sweden
+3835,Sweden
+3836,Sweden
+3837,Sweden
+3838,Sweden
+3839,Sweden
+3840,Sweden
+3841,Sweden
+3842,Sweden
+3843,Sweden
+3844,Sweden
+3845,Sweden
+3846,Sweden
+3847,Sweden
+3848,Sweden
+3849,Sweden
+3850,Sweden
+3851,Sweden
+3852,Sweden
+3853,Sweden
+3854,Sweden
+3855,Sweden
+3856,Sweden
+3857,Sweden
+3858,Sweden
+3859,Sweden
+3860,Sweden
+3861,Sweden
+3862,Sweden
+3863,Sweden
+3864,Sweden
+3865,Sweden
+3866,Sweden
+3867,Sweden
+3868,Sweden
+3869,Sweden
+3870,Sweden
+3871,Sweden
+3872,Sweden
+3873,Sweden
+3874,Norway
+3875,Norway
+3876,Norway
+3877,Norway
+3878,Norway
+3879,Norway
+3880,Norway
+3881,Norway
+3882,Norway
+3883,Norway
+3884,Norway
+3885,Norway
+3886,Norway
+3887,Norway
+3888,Norway
+3889,Norway
+3890,Norway
+3891,Norway
+3892,Norway
+3893,Norway
+3894,Norway
+3895,Norway
+3896,Norway
+3897,Norway
+3898,Norway
+3899,Norway
+3900,Norway
+3901,Norway
+3902,Norway
+3903,Norway
+3904,Norway
+3905,Norway
+3906,Norway
+3907,Norway
+3908,Norway
+3909,Norway
+3910,Norway
+3911,Norway
+3912,Norway
+3913,Norway
+3914,Norway
+3915,Norway
+3916,Norway
+3917,Norway
+3918,Norway
+3919,Norway
+3920,Norway
+3921,Norway
+3922,Norway
+3923,Norway
+3924,Norway
+3925,Norway
+3926,Norway
+3927,Finland
+3928,Finland
+3929,Finland
+3930,Finland
+3931,Finland
+3932,Finland
+3933,Finland
+3934,Finland
+3935,Finland
+3936,Finland
+3937,Finland
+3938,Finland
+3939,Finland
+3940,Finland
+3941,Finland
+3942,Finland
+3943,Finland
+3944,Finland
+3945,Finland
+3946,Finland
+3947,Finland
+3948,Finland
+3949,Finland
+3950,Finland
+3951,Finland
+3952,Finland
+3953,Finland
+3954,Finland
+3955,Finland
+3956,Finland
+3957,Finland
+3958,Finland
+3959,Finland
+3960,Finland
+3961,Finland
+3962,Finland
+3963,Finland
+3964,Aland
+3965,Iraq
+3966,Iraq
+3967,Iraq
+3968,Iraq
+3969,Iraq
+3970,Iraq
+3971,Iraq
+3972,Iraq
+3973,Iraq
+3974,Iraq
+3975,Iraq
+3976,Iraq
+3977,Iraq
+3978,Iraq
+3979,Iraq
+3980,Iraq
+3981,Iraq
+3982,Iran
+3983,Iran
+3984,Iran
+3985,Iran
+3986,Iran
+3987,Iran
+3988,Iran
+3989,Iran
+3990,Iran
+3991,Iran
+3992,Iran
+3993,Iran
+3994,Iran
+3995,Iran
+3996,Iran
+3997,Iran
+3998,Iran
+3999,Iran
+4000,Iran
+4001,Iran
+4002,Iran
+4003,Iran
+4004,Iran
+4005,Iran
+4006,Iran
+4007,Iran
+4008,Iran
+4009,Iran
+4010,Iran
+4011,Iran
+4012,Iran
+4013,Iran
+4014,Iran
+4015,Iran
+4016,Iran
+4017,Iran
+4018,Iran
+4019,Iran
+4020,Iran
+4021,Iran
+4022,Iran
+4023,Iran
+4024,Iran
+4025,Iran
+4026,Iran
+4027,Iran
+4028,Iran
+4029,Iran
+4030,Iran
+4031,Iran
+4032,Iran
+4033,Iran
+4034,Iran
+4035,Iran
+4036,Iran
+4037,Iran
+4038,Iran
+4039,Iran
+4040,Iran
+4041,Iran
+4042,Iran
+4043,Iran
+4044,Iran
+4045,Afghanistan
+4046,Afghanistan
+4047,Afghanistan
+4048,Afghanistan
+4049,Afghanistan
+4050,Afghanistan
+4051,Afghanistan
+4052,Afghanistan
+4053,Afghanistan
+4054,Afghanistan
+4055,Afghanistan
+4056,Afghanistan
+4057,Afghanistan
+4058,Afghanistan
+4059,Pakistan
+4060,Pakistan
+4061,Pakistan
+4062,Pakistan
+4063,Pakistan
+4064,Pakistan
+4065,Pakistan
+4066,Pakistan
+4067,Pakistan
+4068,Pakistan
+4069,Pakistan
+4070,Pakistan
+4071,Pakistan
+4072,Pakistan
+4073,Pakistan
+4074,Pakistan
+4075,Pakistan
+4076,Pakistan
+4077,Pakistan
+4078,Pakistan
+4079,Pakistan
+4080,Pakistan
+4081,Pakistan
+4082,Pakistan
+4083,Pakistan
+4084,Pakistan
+4085,Pakistan
+4086,Pakistan
+4087,Pakistan
+4088,Pakistan
+4089,Pakistan
+4090,Pakistan
+4091,Pakistan
+4092,Pakistan
+4093,Pakistan
+4094,Pakistan
+4095,Pakistan
+4096,Pakistan
+4097,Pakistan
+4098,Pakistan
+4099,Pakistan
+4100,Pakistan
+4101,Pakistan
+4102,Pakistan
+4103,Pakistan
+4104,Pakistan
+4105,Pakistan
+4106,Pakistan
+4107,Pakistan
+4108,Tajikistan
+4109,Tajikistan
+4110,Tajikistan
+4111,Tajikistan
+4112,Uzbekistan
+4113,Uzbekistan
+4114,Uzbekistan
+4115,Uzbekistan
+4116,Uzbekistan
+4117,Uzbekistan
+4118,Uzbekistan
+4119,Uzbekistan
+4120,Uzbekistan
+4121,Uzbekistan
+4122,Uzbekistan
+4123,Uzbekistan
+4124,Uzbekistan
+4125,Uzbekistan
+4126,Uzbekistan
+4127,Uzbekistan
+4128,Uzbekistan
+4129,Turkmenistan
+4130,Turkmenistan
+4131,Turkmenistan
+4132,Turkmenistan
+4133,Turkmenistan
+4134,Turkmenistan
+4135,Turkmenistan
+4136,Turkmenistan
+4137,Turkmenistan
+4138,Turkmenistan
+4139,Turkmenistan
+4140,Turkmenistan
+4141,Turkmenistan
+4142,Turkmenistan
+4143,Turkmenistan
+4144,Turkmenistan
+4145,Turkmenistan
+4146,Turkmenistan
+4147,Kyrgyzstan
+4148,Kyrgyzstan
+4149,Kyrgyzstan
+4150,Kyrgyzstan
+4151,Tajikistan
+4152,Tajikistan
+4153,Tajikistan
+4154,Tajikistan
+4155,Tajikistan
+4156,Tajikistan
+4157,Tajikistan
+4158,Tajikistan
+4159,India
+4160,India
+4161,India
+4162,India
+4163,India
+4164,India
+4165,India
+4166,India
+4167,India
+4168,India
+4169,India
+4170,India
+4171,India
+4172,India
+4173,India
+4174,India
+4175,India
+4176,India
+4177,India
+4178,India
+4179,India
+4180,India
+4181,India
+4182,India
+4183,India
+4184,India
+4185,India
+4186,India
+4187,India
+4188,India
+4189,India
+4190,India
+4191,India
+4192,India
+4193,India
+4194,India
+4195,India
+4196,India
+4197,India
+4198,India
+4199,India
+4200,India
+4201,India
+4202,India
+4203,India
+4204,India
+4205,India
+4206,India
+4207,India
+4208,India
+4209,India
+4210,India
+4211,India
+4212,India
+4213,India
+4214,India
+4215,India
+4216,India
+4217,India
+4218,India
+4219,India
+4220,India
+4221,India
+4222,India
+4223,India
+4224,India
+4225,India
+4226,India
+4227,India
+4228,India
+4229,India
+4230,India
+4231,India
+4232,India
+4233,India
+4234,India
+4235,India
+4236,India
+4237,India
+4238,India
+4239,India
+4240,India
+4241,India
+4242,India
+4243,India
+4244,India
+4245,India
+4246,India
+4247,India
+4248,India
+4249,India
+4250,India
+4251,India
+4252,India
+4253,India
+4254,India
+4255,India
+4256,India
+4257,India
+4258,India
+4259,India
+4260,India
+4261,India
+4262,India
+4263,India
+4264,India
+4265,India
+4266,India
+4267,India
+4268,India
+4269,India
+4270,India
+4271,India
+4272,India
+4273,India
+4274,India
+4275,India
+4276,India
+4277,India
+4278,India
+4279,India
+4280,India
+4281,India
+4282,India
+4283,India
+4284,India
+4285,India
+4286,India
+4287,India
+4288,India
+4289,India
+4290,India
+4291,India
+4292,India
+4293,India
+4294,India
+4295,India
+4296,India
+4297,India
+4298,India
+4299,India
+4300,India
+4301,India
+4302,India
+4303,India
+4304,India
+4305,India
+4306,India
+4307,India
+4308,India
+4309,India
+4310,India
+4311,India
+4312,India
+4313,India
+4314,India
+4315,India
+4316,India
+4317,India
+4318,India
+4319,India
+4320,India
+4321,India
+4322,India
+4323,India
+4324,Bangladesh
+4325,Bangladesh
+4326,Bangladesh
+4327,Bangladesh
+4328,Bangladesh
+4329,Bangladesh
+4330,Bangladesh
+4331,Bangladesh
+4332,Bangladesh
+4333,Bangladesh
+4334,Bangladesh
+4335,Bhutan
+4336,Bhutan
+4337,Bhutan
+4338,Nepal
+4339,India
+4340,India
+4341,India
+4342,India
+4343,India
+4344,India
+4345,India
+4346,India
+4347,India
+4348,India
+4349,India
+4350,India
+4351,India
+4352,India
+4353,India
+4354,India
+4355,India
+4356,India
+4357,India
+4358,India
+4359,India
+4360,India
+4361,India
+4362,India
+4363,India
+4364,India
+4365,India
+4366,India
+4367,India
+4368,India
+4369,India
+4370,India
+4371,India
+4372,India
+4373,India
+4374,India
+4375,India
+4376,India
+4377,India
+4378,India
+4379,India
+4380,India
+4381,India
+4382,India
+4383,India
+4384,India
+4385,India
+4386,India
+4387,India
+4388,India
+4389,India
+4390,India
+4391,India
+4392,India
+4393,India
+4394,India
+4395,India
+4396,India
+4397,India
+4398,India
+4399,India
+4400,India
+4401,India
+4402,India
+4403,India
+4404,India
+4405,India
+4406,India
+4407,India
+4408,India
+4409,India
+4410,India
+4411,India
+4412,India
+4413,India
+4414,India
+4415,India
+4416,India
+4417,India
+4418,India
+4419,India
+4420,India
+4421,India
+4422,India
+4423,India
+4424,India
+4425,India
+4426,India
+4427,India
+4428,India
+4429,India
+4430,India
+4431,India
+4432,India
+4433,India
+4434,India
+4435,India
+4436,India
+4437,India
+4438,India
+4439,India
+4440,India
+4441,India
+4442,India
+4443,India
+4444,India
+4445,India
+4446,India
+4447,India
+4448,India
+4449,India
+4450,India
+4451,India
+4452,India
+4453,India
+4454,India
+4455,India
+4456,Myanmar
+4457,Myanmar
+4458,Myanmar
+4459,Myanmar
+4460,Myanmar
+4461,Myanmar
+4462,Myanmar
+4463,Myanmar
+4464,Myanmar
+4465,Myanmar
+4466,Myanmar
+4467,Myanmar
+4468,Myanmar
+4469,Myanmar
+4470,Myanmar
+4471,Myanmar
+4472,Myanmar
+4473,Myanmar
+4474,Myanmar
+4475,Myanmar
+4476,Myanmar
+4477,Myanmar
+4478,Myanmar
+4479,Myanmar
+4480,Myanmar
+4481,Myanmar
+4482,Myanmar
+4483,Myanmar
+4484,Myanmar
+4485,Myanmar
+4486,Myanmar
+4487,Myanmar
+4488,Myanmar
+4489,Myanmar
+4490,Myanmar
+4491,Myanmar
+4492,Myanmar
+4493,Myanmar
+4494,Myanmar
+4495,Myanmar
+4496,Myanmar
+4497,Myanmar
+4498,Myanmar
+4499,Myanmar
+4500,Myanmar
+4501,Myanmar
+4502,Thailand
+4503,Thailand
+4504,Thailand
+4505,Thailand
+4506,Thailand
+4507,Thailand
+4508,Thailand
+4509,Thailand
+4510,Thailand
+4511,Thailand
+4512,Thailand
+4513,Thailand
+4514,Thailand
+4515,Thailand
+4516,Thailand
+4517,Thailand
+4518,Thailand
+4519,Thailand
+4520,Thailand
+4521,Laos
+4522,Laos
+4523,Laos
+4524,Laos
+4525,Laos
+4526,Laos
+4527,Laos
+4528,Laos
+4529,Laos
+4530,Laos
+4531,Laos
+4532,Laos
+4533,Laos
+4534,Thailand
+4535,Thailand
+4536,Thailand
+4537,Thailand
+4538,Thailand
+4539,Thailand
+4540,Thailand
+4541,Thailand
+4542,Thailand
+4543,Cambodia
+4544,Cambodia
+4545,Cambodia
+4546,Cambodia
+4547,Cambodia
+4548,Cambodia
+4549,Cambodia
+4550,Cambodia
+4551,Cambodia
+4552,Cambodia
+4553,Vietnam
+4554,Vietnam
+4555,Vietnam
+4556,Vietnam
+4557,Vietnam
+4558,Vietnam
+4559,Vietnam
+4560,Vietnam
+4561,Vietnam
+4562,Vietnam
+4563,Vietnam
+4564,Vietnam
+4565,Vietnam
+4566,Vietnam
+4567,Vietnam
+4568,Vietnam
+4569,Vietnam
+4570,Vietnam
+4571,Vietnam
+4572,Vietnam
+4573,Vietnam
+4574,Vietnam
+4575,Vietnam
+4576,Egypt
+4577,Egypt
+4578,Egypt
+4579,Egypt
+4580,Egypt
+4581,Egypt
+4582,Egypt
+4583,Egypt
+4584,Cyprus
+4585,Cyprus
+4586,Cyprus
+4587,Cyprus
+4588,Egypt
+4589,Egypt
+4590,Egypt
+4591,Egypt
+4592,Egypt
+4593,Egypt
+4594,Egypt
+4595,Egypt
+4596,Egypt
+4597,Egypt
+4598,Egypt
+4599,Egypt
+4600,Egypt
+4601,Egypt
+4602,Egypt
+4603,Egypt
+4604,Egypt
+4605,Egypt
+4606,Egypt
+4607,Egypt
+4608,Egypt
+4609,Egypt
+4610,Egypt
+4611,Egypt
+4612,Egypt
+4613,Egypt
+4614,Egypt
+4615,Egypt
+4616,Egypt
+4617,Egypt
+4618,Egypt
+4619,Egypt
+4620,Egypt
+4621,Egypt
+4622,Egypt
+4623,Egypt
+4624,Egypt
+4625,Egypt
+4626,Egypt
+4627,Egypt
+4628,Egypt
+4629,Egypt
+4630,Egypt
+4631,Egypt
+4632,Egypt
+4633,Egypt
+4634,Egypt
+4635,Egypt
+4636,Egypt
+4637,Egypt
+4638,Egypt
+4639,Egypt
+4640,Egypt
+4641,Saudi Arabia
+4642,Saudi Arabia
+4643,Saudi Arabia
+4644,Saudi Arabia
+4645,Saudi Arabia
+4646,Saudi Arabia
+4647,Saudi Arabia
+4648,Saudi Arabia
+4649,Saudi Arabia
+4650,Saudi Arabia
+4651,Saudi Arabia
+4652,Saudi Arabia
+4653,Saudi Arabia
+4654,Saudi Arabia
+4655,Saudi Arabia
+4656,Saudi Arabia
+4657,Saudi Arabia
+4658,Saudi Arabia
+4659,Saudi Arabia
+4660,Saudi Arabia
+4661,Saudi Arabia
+4662,Saudi Arabia
+4663,Saudi Arabia
+4664,Saudi Arabia
+4665,Saudi Arabia
+4666,Saudi Arabia
+4667,Saudi Arabia
+4668,Saudi Arabia
+4669,Saudi Arabia
+4670,Saudi Arabia
+4671,Saudi Arabia
+4672,Saudi Arabia
+4673,Saudi Arabia
+4674,Saudi Arabia
+4675,Saudi Arabia
+4676,Qatar
+4677,Bahrain
+4678,Kuwait
+4679,Saudi Arabia
+4680,Saudi Arabia
+4681,Saudi Arabia
+4682,Saudi Arabia
+4683,Saudi Arabia
+4684,Saudi Arabia
+4685,Saudi Arabia
+4686,Saudi Arabia
+4687,Saudi Arabia
+4688,Saudi Arabia
+4689,Saudi Arabia
+4690,Saudi Arabia
+4691,Saudi Arabia
+4692,Saudi Arabia
+4693,Saudi Arabia
+4694,Saudi Arabia
+4695,Saudi Arabia
+4696,Saudi Arabia
+4697,Yemen
+4698,Yemen
+4699,Yemen
+4700,Yemen
+4701,Yemen
+4702,Yemen
+4703,Yemen
+4704,Yemen
+4705,Yemen
+4706,Yemen
+4707,Yemen
+4708,Yemen
+4709,United Arab Emirates
+4710,United Arab Emirates
+4711,United Arab Emirates
+4712,United Arab Emirates
+4713,United Arab Emirates
+4714,United Arab Emirates
+4715,Sri Lanka
+4716,Sri Lanka
+4717,Sri Lanka
+4718,Sri Lanka
+4719,Sri Lanka
+4720,Sri Lanka
+4721,Oman
+4722,Oman
+4723,Oman
+4724,Oman
+4725,Oman
+4726,Oman
+4727,Oman
+4728,Oman
+4729,Saudi Arabia
+4730,Saudi Arabia
+4731,Saudi Arabia
+4732,Saudi Arabia
+4733,Saudi Arabia
+4734,Libya
+4735,Libya
+4736,Libya
+4737,Libya
+4738,Libya
+4739,Libya
+4740,Libya
+4741,Libya
+4742,Libya
+4743,Libya
+4744,Libya
+4745,Libya
+4746,Libya
+4747,Libya
+4748,Libya
+4749,Libya
+4750,Libya
+4751,Libya
+4752,Libya
+4753,Libya
+4754,Libya
+4755,Libya
+4756,Libya
+4757,Libya
+4758,Libya
+4759,Libya
+4760,Libya
+4761,Libya
+4762,Libya
+4763,Tunisia
+4764,Tunisia
+4765,Tunisia
+4766,Tunisia
+4767,Tunisia
+4768,Tunisia
+4769,Tunisia
+4770,Algeria
+4771,Algeria
+4772,Algeria
+4773,Algeria
+4774,Algeria
+4775,Algeria
+4776,Algeria
+4777,Algeria
+4778,Algeria
+4779,Algeria
+4780,Algeria
+4781,Algeria
+4782,Algeria
+4783,Algeria
+4784,Algeria
+4785,Algeria
+4786,Algeria
+4787,Algeria
+4788,Algeria
+4789,Algeria
+4790,Algeria
+4791,Algeria
+4792,Algeria
+4793,Algeria
+4794,Algeria
+4795,Algeria
+4796,Algeria
+4797,Algeria
+4798,Algeria
+4799,Algeria
+4800,Algeria
+4801,Algeria
+4802,Algeria
+4803,Algeria
+4804,Algeria
+4805,Algeria
+4806,Algeria
+4807,Algeria
+4808,Algeria
+4809,Algeria
+4810,Algeria
+4811,Algeria
+4812,Algeria
+4813,Algeria
+4814,Algeria
+4815,Algeria
+4816,Algeria
+4817,Algeria
+4818,Algeria
+4819,Algeria
+4820,Algeria
+4821,Algeria
+4822,Algeria
+4823,Algeria
+4824,Algeria
+4825,Algeria
+4826,Algeria
+4827,Algeria
+4828,Algeria
+4829,Algeria
+4830,Morocco
+4831,Morocco
+4832,Morocco
+4833,Morocco
+4834,Morocco
+4835,Morocco
+4836,Morocco
+4837,Morocco
+4838,Morocco
+4839,Morocco
+4840,Morocco
+4841,Morocco
+4842,Morocco
+4843,Morocco
+4844,Morocco
+4845,Morocco
+4846,Morocco
+4847,Morocco
+4848,Morocco
+4849,Morocco
+4850,Morocco
+4851,Morocco
+4852,Morocco
+4853,Morocco
+4854,Western Sahara
+4855,Western Sahara
+4856,Western Sahara
+4857,Malaysia
+4858,Malaysia
+4859,Malaysia
+4860,Malaysia
+4861,Malaysia
+4862,Malaysia
+4863,Malaysia
+4864,Malaysia
+4865,Malaysia
+4866,Singapore
+4867,Malaysia
+4868,Malaysia
+4869,Malaysia
+4870,Malaysia
+4871,Malaysia
+4872,Malaysia
+4873,Malaysia
+4874,Malaysia
+4875,Malaysia
+4876,Malaysia
+4877,Malaysia
+4878,Malaysia
+4879,Brunei
+4880,Malaysia
+4881,Malaysia
+4882,Malaysia
+4883,Malaysia
+4884,Malaysia
+4885,Indonesia
+4886,Indonesia
+4887,Indonesia
+4888,Indonesia
+4889,Indonesia
+4890,Indonesia
+4891,Indonesia
+4892,Indonesia
+4893,Indonesia
+4894,Indonesia
+4895,Indonesia
+4896,Indonesia
+4897,Indonesia
+4898,Indonesia
+4899,Indonesia
+4900,Indonesia
+4901,Indonesia
+4902,Indonesia
+4903,Indonesia
+4904,Indonesia
+4905,Indonesia
+4906,Indonesia
+4907,Indonesia
+4908,Indonesia
+4909,Indonesia
+4910,Indonesia
+4911,Indonesia
+4912,Indonesia
+4913,Indonesia
+4914,Indonesia
+4915,Indonesia
+4916,Indonesia
+4917,Indonesia
+4918,Indonesia
+4919,Indonesia
+4920,Indonesia
+4921,Indonesia
+4922,Indonesia
+4923,Indonesia
+4924,Indonesia
+4925,Indonesia
+4926,Indonesia
+4927,Indonesia
+4928,East Timor
+4929,Indonesia
+4930,Indonesia
+4931,Indonesia
+4932,Indonesia
+4933,Indonesia
+4934,Indonesia
+4935,Indonesia
+4936,Indonesia
+4937,Indonesia
+4938,Indonesia
+4939,Indonesia
+4940,Indonesia
+4941,Indonesia
+4942,Indonesia
+4943,Indonesia
+4944,Indonesia
+4945,Indonesia
+4946,Indonesia
+4947,Indonesia
+4948,Indonesia
+4949,Indonesia
+4950,Indonesia
+4951,Indonesia
+4952,Indonesia
+4953,Indonesia
+4954,Indonesia
+4955,Indonesia
+4956,Indonesia
+4957,Indonesia
+4958,Indonesia
+4959,Indonesia
+4960,Indonesia
+4961,Indonesia
+4962,Indonesia
+4963,Indonesia
+4964,Indonesia
+4965,Indonesia
+4966,Indonesia
+4967,Indonesia
+4968,Indonesia
+4969,Indonesia
+4970,Indonesia
+4971,Indonesia
+4972,Indonesia
+4973,Indonesia
+4974,Indonesia
+4975,Indonesia
+4976,Indonesia
+4977,Indonesia
+4978,Indonesia
+4979,Indonesia
+4980,Indonesia
+4981,Indonesia
+4982,Indonesia
+4983,Papua New Guinea
+4984,Papua New Guinea
+4985,Papua New Guinea
+4986,Papua New Guinea
+4987,Papua New Guinea
+4988,Papua New Guinea
+4989,Papua New Guinea
+4990,Papua New Guinea
+4991,Papua New Guinea
+4992,Papua New Guinea
+4993,Papua New Guinea
+4994,Papua New Guinea
+4995,Papua New Guinea
+4996,Papua New Guinea
+4997,Papua New Guinea
+4998,Philippines
+4999,Philippines
+5000,Philippines
+5001,Philippines
+5002,Philippines
+5003,Philippines
+5004,Philippines
+5005,Philippines
+5006,Philippines
+5007,Philippines
+5008,Philippines
+5009,Philippines
+5010,Philippines
+5011,Philippines
+5012,Philippines
+5013,Philippines
+5014,Philippines
+5015,Philippines
+5016,Philippines
+5017,Philippines
+5018,Philippines
+5019,Philippines
+5020,Philippines
+5021,Philippines
+5022,Philippines
+5023,Philippines
+5024,Philippines
+5025,Philippines
+5026,Philippines
+5027,Philippines
+5028,Philippines
+5029,Philippines
+5030,Philippines
+5031,Philippines
+5032,Philippines
+5033,Philippines
+5034,Philippines
+5035,Philippines
+5036,Philippines
+5037,Philippines
+5038,Philippines
+5039,Philippines
+5040,Philippines
+5041,Philippines
+5042,Philippines
+5043,Philippines
+5044,Philippines
+5045,Philippines
+5046,Philippines
+5047,Philippines
+5048,Taiwan
+5049,Taiwan
+5050,Taiwan
+5051,Taiwan
+5052,Taiwan
+5053,Japan
+5054,Japan
+5055,Japan
+5056,Japan
+5057,Japan
+5058,Japan
+5059,Japan
+5060,Japan
+5061,Japan
+5062,Japan
+5063,Japan
+5064,Japan
+5065,Japan
+5066,Japan
+5067,Japan
+5068,Japan
+5069,Japan
+5070,Japan
+5071,Japan
+5072,Japan
+5073,South Korea
+5074,South Korea
+5075,South Korea
+5076,South Korea
+5077,South Korea
+5078,South Korea
+5079,South Korea
+5080,South Korea
+5081,South Korea
+5082,South Korea
+5083,South Korea
+5084,South Korea
+5085,South Korea
+5086,South Korea
+5087,South Korea
+5088,South Korea
+5089,South Korea
+5090,South Korea
+5091,South Korea
+5092,South Korea
+5093,South Korea
+5094,South Korea
+5095,South Korea
+5096,South Korea
+5097,South Korea
+5098,South Korea
+5099,South Korea
+5100,South Korea
+5101,South Korea
+5102,North Korea
+5103,North Korea
+5104,North Korea
+5105,North Korea
+5106,North Korea
+5107,North Korea
+5108,North Korea
+5109,North Korea
+5110,North Korea
+5111,North Korea
+5112,North Korea
+5113,North Korea
+5114,North Korea
+5115,North Korea
+5116,North Korea
+5117,North Korea
+5118,North Korea
+5119,North Korea
+5120,North Korea
+5121,North Korea
+5122,North Korea
+5123,Northern Mariana Islands
+5124,Solomon Islands
+5125,Vanuatu
+5126,New Caledonia
+5127,Fiji
+5128,China
+5129,China
+5130,China
+5131,China
+5132,China
+5133,China
+5134,China
+5135,China
+5136,China
+5137,China
+5138,China
+5139,China
+5140,China
+5141,China
+5142,China
+5143,China
+5144,China
+5145,China
+5146,China
+5147,China
+5148,China
+5149,China
+5150,China
+5151,China
+5152,China
+5153,China
+5154,China
+5155,China
+5156,China
+5157,China
+5158,China
+5159,China
+5160,China
+5161,China
+5162,China
+5163,Hong Kong S.A.R.
+5164,China
+5165,China
+5166,China
+5167,China
+5168,China
+5169,China
+5170,China
+5171,China
+5172,China
+5173,China
+5174,China
+5175,China
+5176,China
+5177,China
+5178,China
+5179,China
+5180,China
+5181,China
+5182,China
+5183,China
+5184,China
+5185,China
+5186,China
+5187,China
+5188,China
+5189,China
+5190,China
+5191,China
+5192,China
+5193,China
+5194,China
+5195,China
+5196,China
+5197,China
+5198,China
+5199,China
+5200,China
+5201,China
+5202,China
+5203,China
+5204,Taiwan
+5205,China
+5206,China
+5207,China
+5208,China
+5209,China
+5210,China
+5211,China
+5212,China
+5213,China
+5214,China
+5215,China
+5216,China
+5217,China
+5218,China
+5219,China
+5220,China
+5221,China
+5222,China
+5223,China
+5224,China
+5225,China
+5226,China
+5227,China
+5228,China
+5229,China
+5230,China
+5231,China
+5232,China
+5233,China
+5234,China
+5235,China
+5236,China
+5237,China
+5238,China
+5239,China
+5240,China
+5241,China
+5242,China
+5243,China
+5244,China
+5245,China
+5246,China
+5247,China
+5248,China
+5249,China
+5250,China
+5251,China
+5252,China
+5253,China
+5254,China
+5255,China
+5256,China
+5257,China
+5258,China
+5259,China
+5260,China
+5261,China
+5262,China
+5263,China
+5264,China
+5265,China
+5266,China
+5267,China
+5268,China
+5269,China
+5270,China
+5271,China
+5272,China
+5273,China
+5274,China
+5275,China
+5276,China
+5277,China
+5278,China
+5279,China
+5280,China
+5281,China
+5282,China
+5283,China
+5284,China
+5285,China
+5286,China
+5287,China
+5288,China
+5289,China
+5290,China
+5291,China
+5292,China
+5293,China
+5294,China
+5295,China
+5296,China
+5297,China
+5298,China
+5299,China
+5300,China
+5301,China
+5302,China
+5303,China
+5304,China
+5305,China
+5306,China
+5307,China
+5308,China
+5309,China
+5310,China
+5311,China
+5312,China
+5313,China
+5314,China
+5315,China
+5316,China
+5317,China
+5318,China
+5319,China
+5320,China
+5321,China
+5322,China
+5323,China
+5324,China
+5325,China
+5326,China
+5327,China
+5328,China
+5329,China
+5330,China
+5331,China
+5332,China
+5333,China
+5334,China
+5335,China
+5336,China
+5337,China
+5338,China
+5339,China
+5340,China
+5341,China
+5342,China
+5343,China
+5344,China
+5345,China
+5346,China
+5347,China
+5348,China
+5349,China
+5350,China
+5351,China
+5352,China
+5353,China
+5354,China
+5355,China
+5356,China
+5357,China
+5358,China
+5359,China
+5360,China
+5361,China
+5362,China
+5363,China
+5364,China
+5365,China
+5366,China
+5367,China
+5368,China
+5369,China
+5370,China
+5371,China
+5372,China
+5373,China
+5374,China
+5375,China
+5376,China
+5377,China
+5378,China
+5379,China
+5380,China
+5381,China
+5382,China
+5383,China
+5384,China
+5385,China
+5386,China
+5387,China
+5388,China
+5389,China
+5390,China
+5391,China
+5392,China
+5393,China
+5394,China
+5395,China
+5396,China
+5397,China
+5398,China
+5399,China
+5400,China
+5401,China
+5402,China
+5403,China
+5404,China
+5405,China
+5406,China
+5407,China
+5408,China
+5409,China
+5410,China
+5411,China
+5412,China
+5413,China
+5414,China
+5415,China
+5416,China
+5417,China
+5418,China
+5419,China
+5420,China
+5421,China
+5422,China
+5423,China
+5424,China
+5425,China
+5426,China
+5427,China
+5428,China
+5429,China
+5430,China
+5431,China
+5432,China
+5433,China
+5434,China
+5435,China
+5436,China
+5437,China
+5438,China
+5439,China
+5440,China
+5441,China
+5442,China
+5443,China
+5444,China
+5445,China
+5446,China
+5447,China
+5448,China
+5449,China
+5450,China
+5451,China
+5452,China
+5453,China
+5454,China
+5455,China
+5456,China
+5457,China
+5458,China
+5459,China
+5460,China
+5461,China
+5462,China
+5463,China
+5464,China
+5465,China
+5466,China
+5467,China
+5468,China
+5469,China
+5470,China
+5471,China
+5472,China
+5473,China
+5474,China
+5475,China
+5476,China
+5477,China
+5478,China
+5479,China
+5480,China
+5481,China
+5482,China
+5483,China
+5484,China
+5485,China
+5486,China
+5487,China
+5488,China
+5489,China
+5490,China
+5491,China
+5492,China
+5493,China
+5494,China
+5495,China
+5496,China
+5497,China
+5498,China
+5499,China
+5500,China
+5501,China
+5502,China
+5503,China
+5504,China
+5505,China
+5506,China
+5507,China
+5508,China
+5509,China
+5510,China
+5511,China
+5512,China
+5513,China
+5514,China
+5515,China
+5516,China
+5517,China
+5518,China
+5519,China
+5520,China
+5521,China
+5522,China
+5523,China
+5524,China
+5525,China
+5526,China
+5527,China
+5528,China
+5529,China
+5530,China
+5531,China
+5532,China
+5533,China
+5534,China
+5535,China
+5536,China
+5537,China
+5538,China
+5539,China
+5540,China
+5541,China
+5542,China
+5543,China
+5544,China
+5545,China
+5546,China
+5547,China
+5548,China
+5549,China
+5550,China
+5551,China
+5552,China
+5553,China
+5554,China
+5555,China
+5556,China
+5557,China
+5558,China
+5559,China
+5560,China
+5561,China
+5562,China
+5563,China
+5564,China
+5565,China
+5566,China
+5567,China
+5568,China
+5569,China
+5570,China
+5571,China
+5572,China
+5573,China
+5574,China
+5575,China
+5576,China
+5577,China
+5578,China
+5579,China
+5580,China
+5581,China
+5582,China
+5583,China
+5584,China
+5585,China
+5586,China
+5587,China
+5588,China
+5589,China
+5590,China
+5591,China
+5592,China
+5593,China
+5594,China
+5595,China
+5596,China
+5597,China
+5598,China
+5599,China
+5600,China
+5601,China
+5602,China
+5603,China
+5604,China
+5605,China
+5606,China
+5607,China
+5608,China
+5609,China
+5610,China
+5611,China
+5612,China
+5613,China
+5614,China
+5615,China
+5616,China
+5617,China
+5618,China
+5619,China
+5620,China
+5621,China
+5622,China
+5623,China
+5624,China
+5625,China
+5626,China
+5627,China
+5628,China
+5629,China
+5630,China
+5631,China
+5632,China
+5633,China
+5634,China
+5635,China
+5636,China
+5637,China
+5638,China
+5639,China
+5640,China
+5641,China
+5642,China
+5643,China
+5644,China
+5645,China
+5646,China
+5647,China
+5648,China
+5649,China
+5650,China
+5651,China
+5652,China
+5653,China
+5654,China
+5655,China
+5656,China
+5657,China
+5658,China
+5659,China
+5660,China
+5661,China
+5662,China
+5663,China
+5664,China
+5665,China
+5666,China
+5667,China
+5668,China
+5669,China
+5670,China
+5671,China
+5672,China
+5673,China
+5674,China
+5675,China
+5676,China
+5677,China
+5678,China
+5679,China
+5680,China
+5681,China
+5682,China
+5683,China
+5684,China
+5685,China
+5686,China
+5687,China
+5688,China
+5689,China
+5690,China
+5691,China
+5692,China
+5693,China
+5694,Kazakhstan
+5695,Kazakhstan
+5696,Kazakhstan
+5697,Kazakhstan
+5698,Kazakhstan
+5699,Kazakhstan
+5700,Kazakhstan
+5701,Kazakhstan
+5702,Kazakhstan
+5703,Kazakhstan
+5704,Kazakhstan
+5705,Kazakhstan
+5706,Kazakhstan
+5707,Kazakhstan
+5708,Kazakhstan
+5709,Kazakhstan
+5710,Kazakhstan
+5711,Kazakhstan
+5712,Kazakhstan
+5713,Kazakhstan
+5714,Kazakhstan
+5715,Kazakhstan
+5716,Kazakhstan
+5717,Kazakhstan
+5718,Kazakhstan
+5719,Kazakhstan
+5720,Kazakhstan
+5721,Kazakhstan
+5722,Kazakhstan
+5723,Kazakhstan
+5724,Kazakhstan
+5725,Kazakhstan
+5726,Kazakhstan
+5727,Kazakhstan
+5728,Kazakhstan
+5729,Kazakhstan
+5730,Kazakhstan
+5731,Kazakhstan
+5732,Kazakhstan
+5733,Kazakhstan
+5734,Kazakhstan
+5735,Kazakhstan
+5736,Kazakhstan
+5737,Kazakhstan
+5738,Kazakhstan
+5739,Kazakhstan
+5740,Kazakhstan
+5741,Kazakhstan
+5742,Kazakhstan
+5743,Kazakhstan
+5744,Kazakhstan
+5745,Kazakhstan
+5746,Kazakhstan
+5747,Kazakhstan
+5748,Kazakhstan
+5749,Kazakhstan
+5750,Kazakhstan
+5751,Kazakhstan
+5752,Kazakhstan
+5753,Kazakhstan
+5754,Kazakhstan
+5755,Kazakhstan
+5756,Kazakhstan
+5757,Kazakhstan
+5758,Kazakhstan
+5759,Kazakhstan
+5760,Kazakhstan
+5761,Kazakhstan
+5762,Kazakhstan
+5763,Kazakhstan
+5764,Kazakhstan
+5765,Kazakhstan
+5766,Kazakhstan
+5767,Kazakhstan
+5768,Kazakhstan
+5769,Kazakhstan
+5770,Kazakhstan
+5771,Kazakhstan
+5772,Kazakhstan
+5773,Kazakhstan
+5774,Kazakhstan
+5775,Kazakhstan
+5776,Kazakhstan
+5777,Kazakhstan
+5778,Kazakhstan
+5779,Kazakhstan
+5780,Kazakhstan
+5781,Kazakhstan
+5782,Kazakhstan
+5783,Kazakhstan
+5784,Kazakhstan
+5785,Kazakhstan
+5786,Kazakhstan
+5787,Mongolia
+5788,Mongolia
+5789,Mongolia
+5790,Mongolia
+5791,Mongolia
+5792,Mongolia
+5793,Mongolia
+5794,Mongolia
+5795,Mongolia
+5796,Mongolia
+5797,Mongolia
+5798,Mongolia
+5799,Mongolia
+5800,Mongolia
+5801,Mongolia
+5802,Mongolia
+5803,Mongolia
+5804,Mongolia
+5805,Mongolia
+5806,Mongolia
+5807,Mongolia
+5808,Mongolia
+5809,Mongolia
+5810,Mongolia
+5811,Mongolia
+5812,Mongolia
+5813,Mongolia
+5814,Mongolia
+5815,Mongolia
+5816,Mongolia
+5817,Mongolia
+5818,Mongolia
+5819,Mongolia
+5820,Mongolia
+5821,Mongolia
+5822,Mongolia
+5823,Mongolia
+5824,Mongolia
+5825,Mongolia
+5826,Mongolia
+5827,Mongolia
+5828,Mongolia
+5829,Mongolia
+5830,Mongolia
+5831,Mongolia
+5832,Mongolia
+5833,Mongolia
+5834,Mongolia
+5835,Mongolia
+5836,Mongolia
+5837,Mongolia
+5838,Mongolia
+5839,Mongolia
+5840,Mongolia
+5841,Mongolia
+5842,Mongolia
+5843,Mongolia
+5844,Mongolia
+5845,Mongolia
+5846,Mongolia
+5847,Mongolia
+5848,Mongolia
+5849,Mongolia
+5850,Mongolia
+5851,Mongolia
+5852,Mongolia
+5853,Mongolia
+5854,Mongolia
+5855,Russia
+5856,Russia
+5857,Russia
+5858,Russia
+5859,Russia
+5860,Russia
+5861,Ukraine
+5862,Ukraine
+5863,Russia
+5864,Russia
+5865,Russia
+5866,Russia
+5867,Russia
+5868,Russia
+5869,Russia
+5870,Russia
+5871,Russia
+5872,Russia
+5873,Russia
+5874,Russia
+5875,Russia
+5876,Russia
+5877,Russia
+5878,Russia
+5879,Russia
+5880,Russia
+5881,Russia
+5882,Russia
+5883,Russia
+5884,Russia
+5885,Russia
+5886,Russia
+5887,Russia
+5888,Russia
+5889,Russia
+5890,Russia
+5891,Russia
+5892,Russia
+5893,Russia
+5894,Russia
+5895,Russia
+5896,Russia
+5897,Russia
+5898,Russia
+5899,Azerbaijan
+5900,Azerbaijan
+5901,Azerbaijan
+5902,Azerbaijan
+5903,Azerbaijan
+5904,Azerbaijan
+5905,Azerbaijan
+5906,Russia
+5907,Russia
+5908,Russia
+5909,Russia
+5910,Russia
+5911,Russia
+5912,Russia
+5913,Russia
+5914,Russia
+5915,Russia
+5916,Russia
+5917,Russia
+5918,Russia
+5919,Russia
+5920,Russia
+5921,Russia
+5922,Russia
+5923,Russia
+5924,Russia
+5925,Russia
+5926,Russia
+5927,Russia
+5928,Russia
+5929,Russia
+5930,Russia
+5931,Russia
+5932,Russia
+5933,Russia
+5934,Russia
+5935,Russia
+5936,Russia
+5937,Russia
+5938,Russia
+5939,Russia
+5940,Russia
+5941,Russia
+5942,Russia
+5943,Russia
+5944,Russia
+5945,Russia
+5946,Russia
+5947,Russia
+5948,Russia
+5949,Russia
+5950,Russia
+5951,Russia
+5952,Russia
+5953,Russia
+5954,Russia
+5955,Russia
+5956,Russia
+5957,Russia
+5958,Russia
+5959,Russia
+5960,Russia
+5961,Russia
+5962,Russia
+5963,Russia
+5964,Russia
+5965,Russia
+5966,Russia
+5967,Russia
+5968,Russia
+5969,Russia
+5970,Russia
+5971,Russia
+5972,Russia
+5973,Russia
+5974,Russia
+5975,Russia
+5976,Russia
+5977,Russia
+5978,Russia
+5979,Russia
+5980,Russia
+5981,Russia
+5982,Russia
+5983,Russia
+5984,Russia
+5985,Russia
+5986,Russia
+5987,Russia
+5988,Russia
+5989,Russia
+5990,Russia
+5991,Russia
+5992,Russia
+5993,Russia
+5994,Russia
+5995,Kazakhstan
+5996,Kazakhstan
+5997,Kazakhstan
+5998,Russia
+5999,Russia
+6000,Russia
+6001,Russia
+6002,Russia
+6003,Russia
+6004,Russia
+6005,Russia
+6006,Russia
+6007,Russia
+6008,Russia
+6009,Russia
+6010,Russia
+6011,Russia
+6012,Russia
+6013,Russia
+6014,Russia
+6015,Russia
+6016,Russia
+6017,Russia
+6018,Russia
+6019,Russia
+6020,Russia
+6021,Russia
+6022,Russia
+6023,Russia
+6024,Russia
+6025,Russia
+6026,Russia
+6027,Russia
+6028,Russia
+6029,Russia
+6030,Russia
+6031,Russia
+6032,Russia
+6033,Russia
+6034,Russia
+6035,Russia
+6036,Russia
+6037,Russia
+6038,Russia
+6039,Russia
+6040,Russia
+6041,Russia
+6042,Russia
+6043,Russia
+6044,Russia
+6045,Russia
+6046,Russia
+6047,Russia
+6048,Russia
+6049,Russia
+6050,Russia
+6051,Russia
+6052,Russia
+6053,Russia
+6054,Russia
+6055,Russia
+6056,Russia
+6057,Russia
+6058,Russia
+6059,Russia
+6060,Russia
+6061,Russia
+6062,Russia
+6063,Russia
+6064,Russia
+6065,Russia
+6066,Russia
+6067,Russia
+6068,Russia
+6069,Russia
+6070,Russia
+6071,Russia
+6072,Russia
+6073,Russia
+6074,Russia
+6075,Russia
+6076,Russia
+6077,Russia
+6078,Russia
+6079,Russia
+6080,Russia
+6081,Russia
+6082,Russia
+6083,Russia
+6084,Russia
+6085,Russia
+6086,Russia
+6087,Russia
+6088,Russia
+6089,Russia
+6090,Russia
+6091,Russia
+6092,Russia
+6093,Russia
+6094,Russia
+6095,Russia
+6096,Russia
+6097,Russia
+6098,Russia
+6099,Russia
+6100,Russia
+6101,Russia
+6102,Russia
+6103,Russia
+6104,Russia
+6105,Russia
+6106,Russia
+6107,Russia
+6108,Russia
+6109,Russia
+6110,Russia
+6111,Russia
+6112,Russia
+6113,Russia
+6114,Russia
+6115,Russia
+6116,Russia
+6117,Russia
+6118,Russia
+6119,Russia
+6120,Russia
+6121,Russia
+6122,Russia
+6123,Russia
+6124,Russia
+6125,Russia
+6126,Russia
+6127,Russia
+6128,Russia
+6129,Russia
+6130,Russia
+6131,Russia
+6132,Russia
+6133,Russia
+6134,Russia
+6135,Russia
+6136,Russia
+6137,Russia
+6138,Russia
+6139,Russia
+6140,Russia
+6141,Russia
+6142,Russia
+6143,Russia
+6144,Russia
+6145,Russia
+6146,Russia
+6147,Russia
+6148,Russia
+6149,Russia
+6150,Russia
+6151,Russia
+6152,Russia
+6153,Russia
+6154,Russia
+6155,Russia
+6156,Russia
+6157,Russia
+6158,Russia
+6159,Russia
+6160,Russia
+6161,Russia
+6162,Russia
+6163,Russia
+6164,Russia
+6165,Russia
+6166,Russia
+6167,Russia
+6168,Russia
+6169,Russia
+6170,Russia
+6171,Russia
+6172,Russia
+6173,Russia
+6174,Russia
+6175,Russia
+6176,Russia
+6177,Russia
+6178,Russia
+6179,Russia
+6180,Russia
+6181,Russia
+6182,Russia
+6183,Russia
+6184,Russia
+6185,Russia
+6186,Russia
+6187,Russia
+6188,Russia
+6189,Russia
+6190,Russia
+6191,Russia
+6192,Russia
+6193,Russia
+6194,Russia
+6195,Russia
+6196,Russia
+6197,Russia
+6198,Russia
+6199,Russia
+6200,Russia
+6201,Russia
+6202,Russia
+6203,Russia
+6204,Russia
+6205,Russia
+6206,Russia
+6207,Russia
+6208,Russia
+6209,Russia
+6210,Russia
+6211,Russia
+6212,Russia
+6213,Russia
+6214,Russia
+6215,Russia
+6216,Russia
+6217,Russia
+6218,Russia
+6219,Russia
+6220,Russia
+6221,Russia
+6222,Russia
+6223,Russia
+6224,Russia
+6225,Russia
+6226,Russia
+6227,Russia
+6228,Russia
+6229,Russia
+6230,Russia
+6231,Russia
+6232,Baykonur Cosmodrome
+6233,Russia
+6234,Russia
+6235,Russia
+6236,Russia
+6237,Russia
+6238,Russia
+6239,Russia
+6240,Russia
+6241,Russia
+6242,Russia
+6243,Russia
+6244,Russia
+6245,Russia
+6246,Russia
+6247,Russia
+6248,Russia
+6249,Russia
+6250,Russia
+6251,Russia
+6252,Russia
+6253,Russia
+6254,Russia
+6255,Russia
+6256,Russia
+6257,Russia
+6258,Russia
+6259,Russia
+6260,Russia
+6261,Russia
+6262,Russia
+6263,Russia
+6264,Russia
+6265,Russia
+6266,Russia
+6267,Russia
+6268,Russia
+6269,Russia
+6270,Russia
+6271,Russia
+6272,Russia
+6273,Russia
+6274,Russia
+6275,Russia
+6276,Russia
+6277,Russia
+6278,Russia
+6279,Russia
+6280,Russia
+6281,Russia
+6282,Russia
+6283,Russia
+6284,Russia
+6285,Russia
+6286,Russia
+6287,Russia
+6288,Russia
+6289,Russia
+6290,Russia
+6291,Russia
+6292,Russia
+6293,Russia
+6294,Russia
+6295,Russia
+6296,Russia
+6297,Russia
+6298,Russia
+6299,Russia
+6300,Russia
+6301,Russia
+6302,Russia
+6303,Russia
+6304,Russia
+6305,Russia
+6306,Russia
+6307,Russia
+6308,Russia
+6309,Russia
+6310,Russia
+6311,Russia
+6312,Russia
+6313,Russia
+6314,Russia
+6315,Russia
+6316,Russia
+6317,Russia
+6318,Russia
+6319,Russia
+6320,Russia
+6321,Russia
+6322,Russia
+6323,Russia
+6324,Russia
+6325,Russia
+6326,Russia
+6327,Russia
+6328,Russia
+6329,Russia
+6330,Russia
+6331,Russia
+6332,Russia
+6333,Russia
+6334,Russia
+6335,Russia
+6336,Russia
+6337,Russia
+6338,Russia
+6339,Russia
+6340,Russia
+6341,Russia
+6342,Russia
+6343,Russia
+6344,Russia
+6345,Russia
+6346,Russia
+6347,Russia
+6348,Russia
+6349,Russia
+6350,Russia
+6351,Russia
+6352,Russia
+6353,Russia
+6354,Russia
+6355,Russia
+6356,Maldives
+6357,Russia
+6358,Russia
+6359,Russia
+6360,Russia
+6361,Russia
+6362,Russia
+6363,Russia
+6364,Russia
+6365,Russia
+6366,Russia
+6367,Russia
+6368,Russia
+6369,Russia
+6370,Russia
+6371,Russia
+6372,Russia
+6373,Russia
+6374,Russia
+6375,Russia
+6376,Russia
+6377,Russia
+6378,Russia
+6379,Russia
+6380,Russia
+6381,Russia
+6382,Russia
+6383,Russia
+6384,Russia
+6385,Russia
+6386,Russia
+6387,Russia
+6388,Russia
+6389,Russia
+6390,Russia
+6391,Russia
+6392,Russia
+6393,Russia
+6394,Russia
+6395,Russia
+6396,Russia
+6397,Russia
+6398,Russia
+6399,Russia
+6400,Russia
+6401,Russia
+6402,Russia
+6403,Russia
+6404,Russia
+6405,Russia
+6406,Russia
+6407,Russia
+6408,Russia
+6409,Russia
+6410,Russia
+6411,Russia
+6412,Russia
+6413,Russia
+6414,Russia
+6415,Russia
+6416,Russia
+6417,Russia
+6418,Russia
+6419,Russia
+6420,Russia
+6421,Russia
+6422,Russia
+6423,Russia
+6424,Russia
+6425,Russia
+6426,Russia
+6427,Russia
+6428,Russia
+6429,Russia
+6430,Russia
+6431,Russia
+6432,Russia
+6433,Russia
+6434,Russia
+6435,Russia
+6436,Russia
+6437,Russia
+6438,Russia
+6439,Russia
+6440,Russia
+6441,Russia
+6442,Russia
+6443,Russia
+6444,Russia
+6445,Russia
+6446,Russia
+6447,Russia
+6448,Russia
+6449,Russia
+6450,Russia
+6451,Russia
+6452,Russia
+6453,Russia
+6454,Russia
+6455,Russia
+6456,Russia
+6457,Russia
+6458,Russia
+6459,Russia
+6460,Russia
+6461,Russia
+6462,Russia
+6463,Russia
+6464,Russia
+6465,Russia
+6466,Russia
+6467,Russia
+6468,Russia
+6469,Russia
+6470,Russia
+6471,Russia
+6472,Russia
+6473,Russia
+6474,Russia
+6475,Russia
+6476,Russia
+6477,Russia
+6478,Russia
+6479,Russia
+6480,Russia
+6481,Russia
+6482,Russia
+6483,Russia
+6484,Russia
+6485,Russia
+6486,Russia
+6487,Russia
+6488,Russia
+6489,Russia
+6490,Russia
+6491,Russia
+6492,Russia
+6493,Russia
+6494,Russia
+6495,Russia
+6496,Russia
+6497,Russia
+6498,Russia
+6499,Russia
+6500,Russia
+6501,Russia
+6502,Russia
+6503,Russia
+6504,Russia
+6505,Russia
+6506,Russia
+6507,Russia
+6508,Russia
+6509,Russia
+6510,Russia
+6511,Russia
+6512,Russia
+6513,Russia
+6514,Russia
+6515,Russia
+6516,Russia
+6517,Russia
+6518,Russia
+6519,Russia
+6520,Russia
+6521,Russia
+6522,Russia
+6523,Russia
+6524,Russia
+6525,Russia
+6526,Russia
+6527,Russia
+6528,Russia
+6529,Russia
+6530,Russia
+6531,Russia
+6532,Russia
+6533,Russia
+6534,Russia
+6535,Russia
+6536,Russia
+6537,Russia
+6538,Russia
+6539,Russia
+6540,Russia
+6541,Russia
+6542,Russia
+6543,Russia
+6544,Russia
+6545,Russia
+6546,Russia
+6547,Russia
+6548,Russia
+6549,Russia
+6550,Russia
+6551,Russia
+6552,Russia
+6553,Russia
+6554,Russia
+6555,Russia
+6556,Russia
+6557,Russia
+6558,Russia
+6559,Russia
+6560,Russia
+6561,Russia
+6562,Russia
+6563,Russia
+6564,Russia
+6565,Russia
+6566,Russia
+6567,Russia
+6568,Russia
+6569,Russia
+6570,Russia
+6571,Russia
+6572,Russia
+6573,Russia
+6574,Russia
+6575,Russia
+6576,Russia
+6577,Russia
+6578,Russia
+6579,Russia
+6580,Russia
+6581,Russia
+6582,Russia
+6583,Russia
+6584,Russia
+6585,Russia
+6586,Algeria
+6587,New Zealand
+6588,New Zealand
+6589,New Zealand
+6590,New Zealand
+6591,New Zealand
+6592,New Zealand
+6593,New Zealand
+6594,New Zealand
+6595,New Zealand
+6596,New Zealand
+6597,Australia
+6598,Australia
+6599,Australia
+6600,Australia
+6601,Australia
+6602,Australia
+6603,Australia
+6604,Australia
+6605,Australia
+6606,Australia
+6607,Australia
+6608,Australia
+6609,Australia
+6610,Australia
+6611,Australia
+6612,Australia
+6613,Australia
+6614,Australia
+6615,Australia
+6616,Australia
+6617,Australia
+6618,Australia
+6619,Australia
+6620,Australia
+6621,Australia
+6622,Australia
+6623,Australia
+6624,Australia
+6625,Australia
+6626,Australia
+6627,Australia
+6628,Australia
+6629,Australia
+6630,Australia
+6631,Australia
+6632,Australia
+6633,Australia
+6634,Australia
+6635,Australia
+6636,Australia
+6637,Australia
+6638,Australia
+6639,Australia
+6640,Australia
+6641,Australia
+6642,Australia
+6643,Australia
+6644,Australia
+6645,Australia
+6646,Australia
+6647,Australia
+6648,Australia
+6649,Australia
+6650,Australia
+6651,Australia
+6652,Australia
+6653,Australia
+6654,Australia
+6655,Australia
+6656,Australia
+6657,Australia
+6658,Australia
+6659,Australia
+6660,Australia
+6661,Australia
+6662,Australia
+6663,Australia
+6664,Australia
+6665,Australia
+6666,Australia
+6667,Australia
+6668,Australia
+6669,Australia
+6670,Australia
+6671,Australia
+6672,Australia
+6673,Australia
+6674,Australia
+6675,Australia
+6676,Australia
+6677,Australia
+6678,Australia
+6679,Australia
+6680,Australia
+6681,Australia
+6682,Australia
+6683,Australia
+6684,Australia
+6685,Australia
+6686,Australia
+6687,Australia
+6688,Australia
+6689,Australia
+6690,Australia
+6691,Australia
+6692,Australia
+6693,Australia
+6694,Australia
+6695,Australia
+6696,Australia
+6697,Australia
+6698,Australia
+6699,Australia
+6700,Australia
+6701,Australia
+6702,Australia
+6703,Australia
+6704,Australia
+6705,Australia
+6706,Australia
+6707,Australia
+6708,Australia
+6709,Australia
+6710,Australia
+6711,Australia
+6712,Australia
+6713,Australia
+6714,Australia
+6715,Australia
+6716,Australia
+6717,Australia
+6718,Australia
+6719,Australia
+6720,Australia
+6721,Australia
+6722,Australia
+6723,Australia
+6724,Australia
+6725,Australia
+6726,Australia
+6727,Australia
+6728,Australia
+6729,Australia
+6730,Australia
+6731,Australia
+6732,Australia
+6733,Australia
+6734,Australia
+6735,Australia
+6736,Australia
+6737,Australia
+6738,Australia
+6739,Australia
+6740,Australia
+6741,Australia
+6742,Australia
+6743,Australia
+6744,Australia
+6745,Australia
+6746,Australia
+6747,Australia
+6748,Australia
+6749,Australia
+6750,Australia
+6751,Australia
+6752,Australia
+6753,Australia
+6754,Australia
+6755,Australia
+6756,Australia
+6757,Australia
+6758,Australia
+6759,Australia
+6760,Australia
+6761,Australia
+6762,Australia
+6763,Australia
+6764,Australia
+6765,Australia
+6766,Australia
+6767,Australia
+6768,Australia
+6769,Australia
+6770,Australia
+6771,Australia
+6772,Australia
+6773,Australia
+6774,Australia
+6775,Australia
+6776,Australia
+6777,Australia
+6778,Australia
+6779,Australia
+6780,Australia
+6781,Australia
+6782,Australia
+6783,Australia
+6784,Australia
+6785,Australia
+6786,Australia
+6787,Australia
+6788,Australia
+6789,Australia
+6790,Australia
+6791,Australia
+6792,Australia
+6793,Australia
+6794,Australia
+6795,Australia
+6796,Australia
+6797,Australia
+6798,Sudan
+6799,Sudan
+6800,Sudan
+6801,Sudan
+6802,Sudan
+6803,Sudan
+6804,Sudan
+6805,Sudan
+6806,Sudan
+6807,Sudan
+6808,Sudan
+6809,Sudan
+6810,Sudan
+6811,Sudan
+6812,Sudan
+6813,Sudan
+6814,Sudan
+6815,Sudan
+6816,Sudan
+6817,Sudan
+6818,Sudan
+6819,Sudan
+6820,Sudan
+6821,Sudan
+6822,Sudan
+6823,Sudan
+6824,Sudan
+6825,Sudan
+6826,Sudan
+6827,Sudan
+6828,Sudan
+6829,Sudan
+6830,Sudan
+6831,Sudan
+6832,Sudan
+6833,Sudan
+6834,Sudan
+6835,Sudan
+6836,Sudan
+6837,Sudan
+6838,Sudan
+6839,Sudan
+6840,Sudan
+6841,Sudan
+6842,Sudan
+6843,Sudan
+6844,Sudan
+6845,Sudan
+6846,Sudan
+6847,Sudan
+6848,Sudan
+6849,Sudan
+6850,Sudan
+6851,Sudan
+6852,Sudan
+6853,Sudan
+6854,Eritrea
+6855,Eritrea
+6856,Eritrea
+6857,Eritrea
+6858,Eritrea
+6859,Eritrea
+6860,Eritrea
+6861,Ethiopia
+6862,Ethiopia
+6863,Ethiopia
+6864,Ethiopia
+6865,Ethiopia
+6866,Ethiopia
+6867,Ethiopia
+6868,Ethiopia
+6869,Ethiopia
+6870,Ethiopia
+6871,Ethiopia
+6872,Djibouti
+6873,Djibouti
+6874,Somaliland
+6875,Somaliland
+6876,Somaliland
+6877,Somaliland
+6878,Somaliland
+6879,Somaliland
+6880,Somaliland
+6881,Somaliland
+6882,Somaliland
+6883,Somaliland
+6884,Somalia
+6885,Somalia
+6886,Somalia
+6887,Somalia
+6888,Somalia
+6889,Somalia
+6890,Ethiopia
+6891,Ethiopia
+6892,Ethiopia
+6893,Ethiopia
+6894,Ethiopia
+6895,Ethiopia
+6896,Ethiopia
+6897,Ethiopia
+6898,Ethiopia
+6899,Ethiopia
+6900,Ethiopia
+6901,Ethiopia
+6902,Ethiopia
+6903,Ethiopia
+6904,Ethiopia
+6905,Ethiopia
+6906,Ethiopia
+6907,Ethiopia
+6908,Ethiopia
+6909,Ethiopia
+6910,Ethiopia
+6911,Ethiopia
+6912,Ethiopia
+6913,Ethiopia
+6914,Ethiopia
+6915,Ethiopia
+6916,Ethiopia
+6917,Ethiopia
+6918,Ethiopia
+6919,Ethiopia
+6920,Ethiopia
+6921,Ethiopia
+6922,Ethiopia
+6923,Ethiopia
+6924,Ethiopia
+6925,Ethiopia
+6926,Ethiopia
+6927,Ethiopia
+6928,Ethiopia
+6929,Ethiopia
+6930,Ethiopia
+6931,Ethiopia
+6932,Ethiopia
+6933,Ethiopia
+6934,Ethiopia
+6935,Ethiopia
+6936,S. Sudan
+6937,S. Sudan
+6938,S. Sudan
+6939,S. Sudan
+6940,S. Sudan
+6941,S. Sudan
+6942,S. Sudan
+6943,S. Sudan
+6944,S. Sudan
+6945,S. Sudan
+6946,S. Sudan
+6947,S. Sudan
+6948,S. Sudan
+6949,Central African Republic
+6950,Central African Republic
+6951,Central African Republic
+6952,Central African Republic
+6953,Central African Republic
+6954,Central African Republic
+6955,Central African Republic
+6956,Central African Republic
+6957,Cameroon
+6958,Cameroon
+6959,Cameroon
+6960,Cameroon
+6961,Cameroon
+6962,Equatorial Guinea
+6963,Cameroon
+6964,Cameroon
+6965,Cameroon
+6966,Cameroon
+6967,Cameroon
+6968,Cameroon
+6969,Cameroon
+6970,Cameroon
+6971,Cameroon
+6972,Cameroon
+6973,Cameroon
+6974,Togo
+6975,Togo
+6976,Togo
+6977,Benin
+6978,Benin
+6979,Nigeria
+6980,Nigeria
+6981,Nigeria
+6982,Nigeria
+6983,Nigeria
+6984,Nigeria
+6985,Nigeria
+6986,Nigeria
+6987,Nigeria
+6988,Nigeria
+6989,Nigeria
+6990,Nigeria
+6991,Nigeria
+6992,Ghana
+6993,Ghana
+6994,Ghana
+6995,Ghana
+6996,Ghana
+6997,Ghana
+6998,Ivory Coast
+6999,Ivory Coast
+7000,Ivory Coast
+7001,Ivory Coast
+7002,Ivory Coast
+7003,Ivory Coast
+7004,Ivory Coast
+7005,Ivory Coast
+7006,Ivory Coast
+7007,Liberia
+7008,Liberia
+7009,Liberia
+7010,Liberia
+7011,Liberia
+7012,Liberia
+7013,Liberia
+7014,Sierra Leone
+7015,Sierra Leone
+7016,Sierra Leone
+7017,Sierra Leone
+7018,Guinea
+7019,Guinea
+7020,Guinea
+7021,Guinea Bissau
+7022,Guinea Bissau
+7023,Guinea Bissau
+7024,Guinea
+7025,Guinea
+7026,Guinea
+7027,Guinea
+7028,Guinea
+7029,Guinea
+7030,Senegal
+7031,Gambia
+7032,Senegal
+7033,Senegal
+7034,Senegal
+7035,Senegal
+7036,Senegal
+7037,Guinea
+7038,Guinea
+7039,Guinea
+7040,Guinea
+7041,Cape Verde
+7042,Mauritania
+7043,Mauritania
+7044,Mauritania
+7045,Mauritania
+7046,Mauritania
+7047,Mauritania
+7048,Mauritania
+7049,Mauritania
+7050,Mauritania
+7051,Mali
+7052,Mali
+7053,Mali
+7054,Mali
+7055,Mali
+7056,Mali
+7057,Mali
+7058,Mali
+7059,Mali
+7060,Mali
+7061,Mali
+7062,Mali
+7063,Mauritania
+7064,Mauritania
+7065,Mauritania
+7066,Mali
+7067,Mali
+7068,Mali
+7069,Mali
+7070,Burkina Faso
+7071,Burkina Faso
+7072,Burkina Faso
+7073,Burkina Faso
+7074,Burkina Faso
+7075,Burkina Faso
+7076,Burkina Faso
+7077,Burkina Faso
+7078,Burkina Faso
+7079,Burkina Faso
+7080,Burkina Faso
+7081,Burkina Faso
+7082,Niger
+7083,Niger
+7084,Niger
+7085,Niger
+7086,Niger
+7087,Niger
+7088,Niger
+7089,Niger
+7090,Niger
+7091,Niger
+7092,Mali
+7093,Mali
+7094,Mali
+7095,Mali
+7096,Mali
+7097,Mali
+7098,Chad
+7099,Equatorial Guinea
+7100,Sao Tome and Principe
+7101,Gabon
+7102,Gabon
+7103,Gabon
+7104,Gabon
+7105,Republic of the Congo
+7106,Republic of the Congo
+7107,Republic of the Congo
+7108,Republic of the Congo
+7109,Republic of the Congo
+7110,Republic of the Congo
+7111,Democratic Republic of the Congo
+7112,Democratic Republic of the Congo
+7113,Democratic Republic of the Congo
+7114,Democratic Republic of the Congo
+7115,Uganda
+7116,Uganda
+7117,Uganda
+7118,Uganda
+7119,Uganda
+7120,Uganda
+7121,Uganda
+7122,Uganda
+7123,Uganda
+7124,Uganda
+7125,Rwanda
+7126,Burundi
+7127,Democratic Republic of the Congo
+7128,Democratic Republic of the Congo
+7129,Democratic Republic of the Congo
+7130,Democratic Republic of the Congo
+7131,Democratic Republic of the Congo
+7132,Democratic Republic of the Congo
+7133,Democratic Republic of the Congo
+7134,Democratic Republic of the Congo
+7135,Democratic Republic of the Congo
+7136,Democratic Republic of the Congo
+7137,Democratic Republic of the Congo
+7138,Democratic Republic of the Congo
+7139,Democratic Republic of the Congo
+7140,Democratic Republic of the Congo
+7141,Democratic Republic of the Congo
+7142,Democratic Republic of the Congo
+7143,Democratic Republic of the Congo
+7144,Democratic Republic of the Congo
+7145,Democratic Republic of the Congo
+7146,Democratic Republic of the Congo
+7147,Democratic Republic of the Congo
+7148,Democratic Republic of the Congo
+7149,Democratic Republic of the Congo
+7150,Democratic Republic of the Congo
+7151,Democratic Republic of the Congo
+7152,Democratic Republic of the Congo
+7153,Democratic Republic of the Congo
+7154,Democratic Republic of the Congo
+7155,Democratic Republic of the Congo
+7156,Democratic Republic of the Congo
+7157,Democratic Republic of the Congo
+7158,Democratic Republic of the Congo
+7159,Democratic Republic of the Congo
+7160,Democratic Republic of the Congo
+7161,Democratic Republic of the Congo
+7162,Democratic Republic of the Congo
+7163,Democratic Republic of the Congo
+7164,Democratic Republic of the Congo
+7165,Democratic Republic of the Congo
+7166,Democratic Republic of the Congo
+7167,Democratic Republic of the Congo
+7168,Democratic Republic of the Congo
+7169,Democratic Republic of the Congo
+7170,Democratic Republic of the Congo
+7171,Democratic Republic of the Congo
+7172,Democratic Republic of the Congo
+7173,Democratic Republic of the Congo
+7174,Democratic Republic of the Congo
+7175,Democratic Republic of the Congo
+7176,Democratic Republic of the Congo
+7177,Democratic Republic of the Congo
+7178,Democratic Republic of the Congo
+7179,Democratic Republic of the Congo
+7180,Democratic Republic of the Congo
+7181,Democratic Republic of the Congo
+7182,Democratic Republic of the Congo
+7183,Kenya
+7184,Kenya
+7185,Kenya
+7186,Kenya
+7187,Kenya
+7188,Kenya
+7189,Kenya
+7190,Kenya
+7191,Kenya
+7192,Kenya
+7193,Kenya
+7194,Kenya
+7195,Kenya
+7196,Kenya
+7197,Kenya
+7198,Kenya
+7199,Kenya
+7200,Kenya
+7201,Kenya
+7202,Kenya
+7203,Kenya
+7204,Kenya
+7205,Kenya
+7206,Kenya
+7207,Kenya
+7208,United Republic of Tanzania
+7209,United Republic of Tanzania
+7210,United Republic of Tanzania
+7211,United Republic of Tanzania
+7212,United Republic of Tanzania
+7213,United Republic of Tanzania
+7214,United Republic of Tanzania
+7215,United Republic of Tanzania
+7216,Spain
+7217,Malawi
+7218,Malawi
+7219,Malawi
+7220,Malawi
+7221,Malawi
+7222,United Republic of Tanzania
+7223,Zambia
+7224,Zambia
+7225,Zambia
+7226,Zambia
+7227,Zambia
+7228,Zambia
+7229,Zambia
+7230,Zambia
+7231,Zambia
+7232,Zambia
+7233,Zambia
+7234,Zambia
+7235,Zambia
+7236,Zambia
+7237,Zimbabwe
+7238,Zimbabwe
+7239,Zimbabwe
+7240,Zimbabwe
+7241,Zimbabwe
+7242,Zimbabwe
+7243,Zimbabwe
+7244,Zimbabwe
+7245,Zimbabwe
+7246,Zimbabwe
+7247,Zimbabwe
+7248,Zimbabwe
+7249,Zimbabwe
+7250,Zimbabwe
+7251,Mozambique
+7252,Mozambique
+7253,Mozambique
+7254,Mozambique
+7255,Mozambique
+7256,Mozambique
+7257,Mozambique
+7258,Mozambique
+7259,Mozambique
+7260,Mozambique
+7261,Mozambique
+7262,Mozambique
+7263,Mozambique
+7264,Mozambique
+7265,Mozambique
+7266,Comoros
+7267,Mozambique
+7268,Mozambique
+7269,Mozambique
+7270,Mozambique
+7271,Mozambique
+7272,Mozambique
+7273,Mozambique
+7274,Mozambique
+7275,Mozambique
+7276,Mozambique
+7277,Mozambique
+7278,Swaziland
+7279,Lesotho
+7280,Lesotho
+7281,Mozambique
+7282,Mozambique
+7283,Mozambique
+7284,Mozambique
+7285,Mozambique
+7286,Mozambique
+7287,Mozambique
+7288,Mozambique
+7289,Mozambique
+7290,Angola
+7291,Angola
+7292,Angola
+7293,Angola
+7294,Angola
+7295,Angola
+7296,Angola
+7297,Angola
+7298,Angola
+7299,Angola
+7300,Angola
+7301,Angola
+7302,Angola
+7303,Angola
+7304,Angola
+7305,Angola
+7306,Angola
+7307,Angola
+7308,Angola
+7309,Angola
+7310,Angola
+7311,Angola
+7312,Angola
+7313,Mauritius
+7314,Madagascar
+7315,Madagascar
+7316,Madagascar
+7317,Madagascar
+7318,Madagascar
+7319,Madagascar
+7320,Madagascar
+7321,Madagascar
+7322,Madagascar
+7323,Madagascar
+7324,Madagascar
+7325,Namibia
+7326,Namibia
+7327,Namibia
+7328,Namibia
+7329,Namibia
+7330,Namibia
+7331,Namibia
+7332,Namibia
+7333,Namibia
+7334,Namibia
+7335,Namibia
+7336,Namibia
+7337,Namibia
+7338,Namibia
+7339,Namibia
+7340,Namibia
+7341,Namibia
+7342,Namibia
+7343,Botswana
+7344,Botswana
+7345,Botswana
+7346,Botswana
+7347,Botswana
+7348,Botswana
+7349,Botswana
+7350,Botswana
+7351,Botswana
+7352,Botswana
+7353,Botswana
+7354,Botswana
+7355,South Africa
+7356,South Africa
+7357,South Africa
+7358,South Africa
+7359,South Africa
+7360,South Africa
+7361,South Africa
+7362,South Africa
+7363,South Africa
+7364,South Africa
+7365,South Africa
+7366,South Africa
+7367,South Africa
+7368,South Africa
+7369,South Africa
+7370,South Africa
+7371,South Africa
+7372,South Africa
+7373,South Africa
+7374,South Africa
+7375,South Africa
+7376,South Africa
+7377,South Africa
+7378,South Africa
+7379,South Africa
+7380,South Africa
+7381,South Africa
+7382,South Africa
+7383,South Africa
+7384,South Africa
+7385,South Africa
+7386,South Africa
+7387,South Africa
+7388,South Africa
+7389,South Africa
+7390,South Africa
+7391,South Africa
+7392,South Africa
+7393,South Africa
+7394,South Africa
+7395,South Africa
+7396,South Africa
+7397,South Africa
+7398,South Africa
+7399,South Africa
+7400,South Africa
+7401,South Africa
+7402,South Africa
+7403,South Africa
+7404,South Africa
+7405,Iceland
+7406,Iceland
+7407,Norway
+7408,Greenland
+7409,Greenland
+7410,Greenland
+7411,Greenland
+7412,Greenland
+7413,Greenland
+7414,Greenland
+7415,Greenland
+7416,Greenland
+7417,Greenland
+7418,Greenland
+7419,Greenland
+7420,Greenland
+7421,Greenland
+7422,Greenland
+7423,Greenland
+7424,Cuba
+7425,Cuba
+7426,US Naval Base Guantanamo Bay
+7427,Jamaica
+7428,Haiti
+7429,Haiti
+7430,Dominican Republic
+7431,Dominican Republic
+7432,Dominican Republic
+7433,United States Virgin Islands
+7434,The Bahamas
+7435,Turks and Caicos Islands
+7436,Anguilla
+7437,Saint Martin
+7438,Netherlands
+7439,Saint Kitts and Nevis
+7440,Montserrat
+7441,Antigua and Barbuda
+7442,Dominica
+7443,Saint Lucia
+7444,Saint Vincent and the Grenadines
+7445,Grenada
+7446,Barbados
+7447,Trinidad and Tobago
+7448,United States of America
+7449,United States of America
+7450,United States of America
+7451,United States of America
+7452,United States of America
+7453,United States of America
+7454,United States of America
+7455,United States of America
+7456,United States of America
+7457,United States of America
+7458,United States of America
+7459,United States of America
+7460,United States of America
+7461,United States of America
+7462,United States of America
+7463,United States of America
+7464,United States of America
+7465,United States of America
+7466,United States of America
+7467,United States of America
+7468,United States of America
+7469,United States of America
+7470,United States of America
+7471,United States of America
+7472,United States of America
+7473,United States of America
+7474,United States of America
+7475,United States of America
+7476,United States of America
+7477,United States of America
+7478,United States of America
+7479,United States of America
+7480,United States of America
+7481,United States of America
+7482,United States of America
+7483,United States of America
+7484,United States of America
+7485,United States of America
+7486,United States of America
+7487,United States of America
+7488,United States of America
+7489,United States of America
+7490,United States of America
+7491,United States of America
+7492,United States of America
+7493,United States of America
+7494,United States of America
+7495,United States of America
+7496,United States of America
+7497,United States of America
+7498,United States of America
+7499,United States of America
+7500,United States of America
+7501,United States of America
+7502,United States of America
+7503,United States of America
+7504,United States of America
+7505,United States of America
+7506,United States of America
+7507,United States of America
+7508,United States of America
+7509,United States of America
+7510,United States of America
+7511,United States of America
+7512,United States of America
+7513,United States of America
+7514,United States of America
+7515,United States of America
+7516,United States of America
+7517,United States of America
+7518,United States of America
+7519,United States of America
+7520,United States of America
+7521,United States of America
+7522,United States of America
+7523,United States of America
+7524,United States of America
+7525,United States of America
+7526,United States of America
+7527,United States of America
+7528,United States of America
+7529,United States of America
+7530,United States of America
+7531,United States of America
+7532,United States of America
+7533,United States of America
+7534,United States of America
+7535,United States of America
+7536,United States of America
+7537,United States of America
+7538,United States of America
+7539,United States of America
+7540,United States of America
+7541,United States of America
+7542,United States of America
+7543,United States of America
+7544,United States of America
+7545,United States of America
+7546,United States of America
+7547,United States of America
+7548,United States of America
+7549,United States of America
+7550,United States of America
+7551,United States of America
+7552,United States of America
+7553,United States of America
+7554,United States of America
+7555,United States of America
+7556,United States of America
+7557,United States of America
+7558,United States of America
+7559,United States of America
+7560,United States of America
+7561,United States of America
+7562,United States of America
+7563,United States of America
+7564,United States of America
+7565,United States of America
+7566,United States of America
+7567,United States of America
+7568,United States of America
+7569,United States of America
+7570,United States of America
+7571,United States of America
+7572,United States of America
+7573,United States of America
+7574,United States of America
+7575,United States of America
+7576,United States of America
+7577,United States of America
+7578,United States of America
+7579,United States of America
+7580,United States of America
+7581,United States of America
+7582,United States of America
+7583,United States of America
+7584,United States of America
+7585,United States of America
+7586,United States of America
+7587,United States of America
+7588,United States of America
+7589,United States of America
+7590,United States of America
+7591,United States of America
+7592,United States of America
+7593,United States of America
+7594,United States of America
+7595,United States of America
+7596,United States of America
+7597,United States of America
+7598,United States of America
+7599,United States of America
+7600,United States of America
+7601,United States of America
+7602,United States of America
+7603,United States of America
+7604,United States of America
+7605,United States of America
+7606,United States of America
+7607,United States of America
+7608,United States of America
+7609,United States of America
+7610,United States of America
+7611,United States of America
+7612,United States of America
+7613,United States of America
+7614,United States of America
+7615,United States of America
+7616,United States of America
+7617,United States of America
+7618,United States of America
+7619,United States of America
+7620,United States of America
+7621,United States of America
+7622,United States of America
+7623,United States of America
+7624,United States of America
+7625,United States of America
+7626,United States of America
+7627,United States of America
+7628,United States of America
+7629,United States of America
+7630,United States of America
+7631,United States of America
+7632,United States of America
+7633,United States of America
+7634,United States of America
+7635,United States of America
+7636,United States of America
+7637,United States of America
+7638,United States of America
+7639,United States of America
+7640,United States of America
+7641,United States of America
+7642,United States of America
+7643,United States of America
+7644,United States of America
+7645,United States of America
+7646,United States of America
+7647,United States of America
+7648,United States of America
+7649,United States of America
+7650,United States of America
+7651,United States of America
+7652,United States of America
+7653,United States of America
+7654,United States of America
+7655,United States of America
+7656,United States of America
+7657,United States of America
+7658,United States of America
+7659,United States of America
+7660,United States of America
+7661,United States of America
+7662,United States of America
+7663,United States of America
+7664,United States of America
+7665,United States of America
+7666,United States of America
+7667,United States of America
+7668,United States of America
+7669,United States of America
+7670,United States of America
+7671,United States of America
+7672,United States of America
+7673,United States of America
+7674,United States of America
+7675,United States of America
+7676,United States of America
+7677,United States of America
+7678,United States of America
+7679,United States of America
+7680,United States of America
+7681,United States of America
+7682,United States of America
+7683,United States of America
+7684,United States of America
+7685,United States of America
+7686,United States of America
+7687,United States of America
+7688,United States of America
+7689,United States of America
+7690,United States of America
+7691,United States of America
+7692,United States of America
+7693,United States of America
+7694,United States of America
+7695,United States of America
+7696,United States of America
+7697,United States of America
+7698,United States of America
+7699,United States of America
+7700,United States of America
+7701,United States of America
+7702,United States of America
+7703,United States of America
+7704,United States of America
+7705,United States of America
+7706,United States of America
+7707,United States of America
+7708,United States of America
+7709,United States of America
+7710,United States of America
+7711,United States of America
+7712,United States of America
+7713,United States of America
+7714,United States of America
+7715,United States of America
+7716,United States of America
+7717,United States of America
+7718,United States of America
+7719,United States of America
+7720,United States of America
+7721,United States of America
+7722,United States of America
+7723,United States of America
+7724,United States of America
+7725,United States of America
+7726,United States of America
+7727,United States of America
+7728,United States of America
+7729,United States of America
+7730,United States of America
+7731,United States of America
+7732,United States of America
+7733,United States of America
+7734,United States of America
+7735,United States of America
+7736,United States of America
+7737,United States of America
+7738,United States of America
+7739,United States of America
+7740,United States of America
+7741,United States of America
+7742,United States of America
+7743,United States of America
+7744,United States of America
+7745,United States of America
+7746,United States of America
+7747,United States of America
+7748,United States of America
+7749,United States of America
+7750,United States of America
+7751,United States of America
+7752,United States of America
+7753,United States of America
+7754,United States of America
+7755,United States of America
+7756,United States of America
+7757,United States of America
+7758,United States of America
+7759,United States of America
+7760,United States of America
+7761,United States of America
+7762,United States of America
+7763,United States of America
+7764,United States of America
+7765,United States of America
+7766,United States of America
+7767,United States of America
+7768,United States of America
+7769,United States of America
+7770,United States of America
+7771,United States of America
+7772,United States of America
+7773,United States of America
+7774,United States of America
+7775,United States of America
+7776,United States of America
+7777,United States of America
+7778,United States of America
+7779,United States of America
+7780,United States of America
+7781,United States of America
+7782,United States of America
+7783,United States of America
+7784,United States of America
+7785,United States of America
+7786,United States of America
+7787,United States of America
+7788,United States of America
+7789,United States of America
+7790,United States of America
+7791,United States of America
+7792,United States of America
+7793,United States of America
+7794,United States of America
+7795,United States of America
+7796,United States of America
+7797,United States of America
+7798,United States of America
+7799,United States of America
+7800,United States of America
+7801,United States of America
+7802,United States of America
+7803,United States of America
+7804,United States of America
+7805,United States of America
+7806,United States of America
+7807,United States of America
+7808,United States of America
+7809,United States of America
+7810,United States of America
+7811,United States of America
+7812,United States of America
+7813,United States of America
+7814,United States of America
+7815,United States of America
+7816,United States of America
+7817,United States of America
+7818,United States of America
+7819,United States of America
+7820,United States of America
+7821,United States of America
+7822,United States of America
+7823,United States of America
+7824,United States of America
+7825,United States of America
+7826,United States of America
+7827,United States of America
+7828,United States of America
+7829,United States of America
+7830,United States of America
+7831,United States of America
+7832,United States of America
+7833,United States of America
+7834,United States of America
+7835,United States of America
+7836,United States of America
+7837,United States of America
+7838,United States of America
+7839,United States of America
+7840,United States of America
+7841,United States of America
+7842,United States of America
+7843,United States of America
+7844,United States of America
+7845,United States of America
+7846,United States of America
+7847,United States of America
+7848,United States of America
+7849,United States of America
+7850,United States of America
+7851,United States of America
+7852,United States of America
+7853,United States of America
+7854,United States of America
+7855,United States of America
+7856,United States of America
+7857,United States of America
+7858,United States of America
+7859,United States of America
+7860,United States of America
+7861,United States of America
+7862,United States of America
+7863,United States of America
+7864,United States of America
+7865,United States of America
+7866,United States of America
+7867,United States of America
+7868,United States of America
+7869,United States of America
+7870,United States of America
+7871,United States of America
+7872,United States of America
+7873,United States of America
+7874,United States of America
+7875,United States of America
+7876,United States of America
+7877,United States of America
+7878,United States of America
+7879,United States of America
+7880,United States of America
+7881,United States of America
+7882,United States of America
+7883,United States of America
+7884,United States of America
+7885,United States of America
+7886,United States of America
+7887,United States of America
+7888,United States of America
+7889,United States of America
+7890,United States of America
+7891,United States of America
+7892,United States of America
+7893,United States of America
+7894,United States of America
+7895,United States of America
+7896,United States of America
+7897,United States of America
+7898,United States of America
+7899,United States of America
+7900,United States of America
+7901,United States of America
+7902,United States of America
+7903,United States of America
+7904,United States of America
+7905,United States of America
+7906,United States of America
+7907,United States of America
+7908,United States of America
+7909,United States of America
+7910,United States of America
+7911,United States of America
+7912,United States of America
+7913,United States of America
+7914,United States of America
+7915,United States of America
+7916,United States of America
+7917,United States of America
+7918,United States of America
+7919,United States of America
+7920,United States of America
+7921,United States of America
+7922,United States of America
+7923,United States of America
+7924,United States of America
+7925,United States of America
+7926,United States of America
+7927,United States of America
+7928,United States of America
+7929,United States of America
+7930,United States of America
+7931,United States of America
+7932,United States of America
+7933,United States of America
+7934,United States of America
+7935,United States of America
+7936,United States of America
+7937,United States of America
+7938,United States of America
+7939,United States of America
+7940,United States of America
+7941,United States of America
+7942,United States of America
+7943,United States of America
+7944,United States of America
+7945,United States of America
+7946,United States of America
+7947,United States of America
+7948,United States of America
+7949,United States of America
+7950,United States of America
+7951,United States of America
+7952,United States of America
+7953,United States of America
+7954,United States of America
+7955,United States of America
+7956,United States of America
+7957,United States of America
+7958,United States of America
+7959,United States of America
+7960,United States of America
+7961,United States of America
+7962,United States of America
+7963,United States of America
+7964,United States of America
+7965,United States of America
+7966,United States of America
+7967,United States of America
+7968,United States of America
+7969,United States of America
+7970,United States of America
+7971,United States of America
+7972,United States of America
+7973,United States of America
+7974,United States of America
+7975,United States of America
+7976,United States of America
+7977,United States of America
+7978,United States of America
+7979,United States of America
+7980,United States of America
+7981,United States of America
+7982,United States of America
+7983,United States of America
+7984,United States of America
+7985,United States of America
+7986,United States of America
+7987,United States of America
+7988,United States of America
+7989,United States of America
+7990,United States of America
+7991,United States of America
+7992,United States of America
+7993,United States of America
+7994,United States of America
+7995,United States of America
+7996,United States of America
+7997,United States of America
+7998,United States of America
+7999,United States of America
+8000,United States of America
+8001,United States of America
+8002,United States of America
+8003,United States of America
+8004,United States of America
+8005,United States of America
+8006,United States of America
+8007,United States of America
+8008,United States of America
+8009,United States of America
+8010,United States of America
+8011,United States of America
+8012,United States of America
+8013,United States of America
+8014,United States of America
+8015,United States of America
+8016,United States of America
+8017,United States of America
+8018,United States of America
+8019,United States of America
+8020,United States of America
+8021,United States of America
+8022,United States of America
+8023,United States of America
+8024,United States of America
+8025,United States of America
+8026,United States of America
+8027,United States of America
+8028,United States of America
+8029,United States of America
+8030,United States of America
+8031,United States of America
+8032,United States of America
+8033,United States of America
+8034,United States of America
+8035,United States of America
+8036,United States of America
+8037,United States of America
+8038,United States of America
+8039,United States of America
+8040,United States of America
+8041,United States of America
+8042,United States of America
+8043,United States of America
+8044,United States of America
+8045,United States of America
+8046,United States of America
+8047,United States of America
+8048,United States of America
+8049,United States of America
+8050,United States of America
+8051,United States of America
+8052,United States of America
+8053,United States of America
+8054,United States of America
+8055,United States of America
+8056,United States of America
+8057,United States of America
+8058,United States of America
+8059,United States of America
+8060,United States of America
+8061,United States of America
+8062,United States of America
+8063,United States of America
+8064,United States of America
+8065,United States of America
+8066,United States of America
+8067,United States of America
+8068,United States of America
+8069,United States of America
+8070,United States of America
+8071,United States of America
+8072,United States of America
+8073,United States of America
+8074,United States of America
+8075,United States of America
+8076,United States of America
+8077,United States of America
+8078,United States of America
+8079,United States of America
+8080,United States of America
+8081,United States of America
+8082,United States of America
+8083,United States of America
+8084,United States of America
+8085,United States of America
+8086,United States of America
+8087,United States of America
+8088,United States of America
+8089,United States of America
+8090,United States of America
+8091,United States of America
+8092,United States of America
+8093,United States of America
+8094,United States of America
+8095,United States of America
+8096,United States of America
+8097,United States of America
+8098,United States of America
+8099,United States of America
+8100,United States of America
+8101,United States of America
+8102,United States of America
+8103,United States of America
+8104,United States of America
+8105,United States of America
+8106,United States of America
+8107,United States of America
+8108,United States of America
+8109,United States of America
+8110,United States of America
+8111,United States of America
+8112,United States of America
+8113,United States of America
+8114,United States of America
+8115,United States of America
+8116,United States of America
+8117,United States of America
+8118,United States of America
+8119,United States of America
+8120,United States of America
+8121,United States of America
+8122,United States of America
+8123,United States of America
+8124,United States of America
+8125,United States of America
+8126,United States of America
+8127,United States of America
+8128,United States of America
+8129,United States of America
+8130,United States of America
+8131,United States of America
+8132,United States of America
+8133,United States of America
+8134,United States of America
+8135,United States of America
+8136,United States of America
+8137,United States of America
+8138,United States of America
+8139,United States of America
+8140,United States of America
+8141,United States of America
+8142,United States of America
+8143,United States of America
+8144,United States of America
+8145,United States of America
+8146,United States of America
+8147,United States of America
+8148,United States of America
+8149,United States of America
+8150,United States of America
+8151,United States of America
+8152,United States of America
+8153,United States of America
+8154,United States of America
+8155,United States of America
+8156,United States of America
+8157,United States of America
+8158,United States of America
+8159,United States of America
+8160,United States of America
+8161,United States of America
+8162,United States of America
+8163,United States of America
+8164,United States of America
+8165,United States of America
+8166,United States of America
+8167,United States of America
+8168,United States of America
+8169,United States of America
+8170,United States of America
+8171,United States of America
+8172,United States of America
+8173,United States of America
+8174,United States of America
+8175,United States of America
+8176,United States of America
+8177,United States of America
+8178,United States of America
+8179,United States of America
+8180,United States of America
+8181,United States of America
+8182,United States of America
+8183,United States of America
+8184,United States of America
+8185,United States of America
+8186,United States of America
+8187,United States of America
+8188,United States of America
+8189,United States of America
+8190,United States of America
+8191,United States of America
+8192,United States of America
+8193,United States of America
+8194,United States of America
+8195,United States of America
+8196,United States of America
+8197,United States of America
+8198,United States of America
+8199,United States of America
+8200,United States of America
+8201,United States of America
+8202,United States of America
+8203,United States of America
+8204,United States of America
+8205,United States of America
+8206,United States of America
+8207,United States of America
+8208,United States of America
+8209,United States of America
+8210,United States of America
+8211,United States of America
+8212,United States of America
+8213,United States of America
+8214,United States of America
+8215,United States of America
+8216,United States of America
+8217,United States of America
+8218,United States of America
+8219,United States of America
+8220,United States of America
+8221,United States of America
+8222,United States of America
+8223,United States of America
+8224,United States of America
+8225,United States of America
+8226,United States of America
+8227,United States of America
+8228,United States of America
+8229,United States of America
+8230,United States of America
+8231,United States of America
+8232,United States of America
+8233,United States of America
+8234,United States of America
+8235,United States of America
+8236,United States of America
+8237,United States of America
+8238,United States of America
+8239,United States of America
+8240,United States of America
+8241,United States of America
+8242,United States of America
+8243,United States of America
+8244,United States of America
+8245,United States of America
+8246,United States of America
+8247,United States of America
+8248,United States of America
+8249,United States of America
+8250,United States of America
+8251,United States of America
+8252,United States of America
+8253,United States of America
+8254,United States of America
+8255,United States of America
+8256,United States of America
+8257,United States of America
+8258,United States of America
+8259,United States of America
+8260,United States of America
+8261,United States of America
+8262,United States of America
+8263,United States of America
+8264,United States of America
+8265,United States of America
+8266,United States of America
+8267,United States of America
+8268,United States of America
+8269,Russia
+8270,Canada
+8271,Canada
+8272,Canada
+8273,Canada
+8274,Canada
+8275,Canada
+8276,Canada
+8277,Canada
+8278,Canada
+8279,Canada
+8280,Canada
+8281,Canada
+8282,Canada
+8283,Canada
+8284,Canada
+8285,Canada
+8286,Canada
+8287,Canada
+8288,Canada
+8289,Canada
+8290,Canada
+8291,Canada
+8292,Canada
+8293,Canada
+8294,Canada
+8295,Canada
+8296,Canada
+8297,Canada
+8298,Canada
+8299,Canada
+8300,Canada
+8301,Canada
+8302,Canada
+8303,Canada
+8304,Canada
+8305,Canada
+8306,Canada
+8307,Canada
+8308,Canada
+8309,Canada
+8310,Canada
+8311,Canada
+8312,Canada
+8313,Canada
+8314,Canada
+8315,Canada
+8316,Canada
+8317,Canada
+8318,Canada
+8319,Canada
+8320,Canada
+8321,Canada
+8322,Canada
+8323,Canada
+8324,Canada
+8325,Canada
+8326,Canada
+8327,Canada
+8328,Canada
+8329,Canada
+8330,Canada
+8331,Canada
+8332,Canada
+8333,Canada
+8334,Canada
+8335,Canada
+8336,Canada
+8337,Canada
+8338,Canada
+8339,Canada
+8340,Canada
+8341,Canada
+8342,Canada
+8343,Canada
+8344,Canada
+8345,Canada
+8346,Canada
+8347,Canada
+8348,Canada
+8349,Canada
+8350,Canada
+8351,Canada
+8352,Canada
+8353,Canada
+8354,Canada
+8355,Canada
+8356,Canada
+8357,Canada
+8358,Canada
+8359,Canada
+8360,Canada
+8361,Canada
+8362,Canada
+8363,Canada
+8364,Canada
+8365,Canada
+8366,Canada
+8367,Canada
+8368,Canada
+8369,Canada
+8370,Canada
+8371,Canada
+8372,Canada
+8373,Canada
+8374,Canada
+8375,Canada
+8376,Canada
+8377,Canada
+8378,Canada
+8379,Canada
+8380,Canada
+8381,Canada
+8382,Canada
+8383,Canada
+8384,Canada
+8385,Canada
+8386,Canada
+8387,Canada
+8388,Canada
+8389,Canada
+8390,Canada
+8391,Canada
+8392,Canada
+8393,Canada
+8394,Canada
+8395,Canada
+8396,Canada
+8397,Canada
+8398,Canada
+8399,Canada
+8400,Canada
+8401,Canada
+8402,Canada
+8403,Saint Pierre and Miquelon
+8404,Canada
+8405,Canada
+8406,Canada
+8407,Canada
+8408,Canada
+8409,Canada
+8410,Canada
+8411,Canada
+8412,Canada
+8413,Canada
+8414,Canada
+8415,Canada
+8416,Canada
+8417,Canada
+8418,Canada
+8419,Canada
+8420,Canada
+8421,Canada
+8422,Canada
+8423,Canada
+8424,Canada
+8425,Canada
+8426,Canada
+8427,Canada
+8428,Canada
+8429,Canada
+8430,Canada
+8431,Canada
+8432,Canada
+8433,Canada
+8434,Canada
+8435,Canada
+8436,Canada
+8437,Canada
+8438,Canada
+8439,Canada
+8440,Canada
+8441,Canada
+8442,Canada
+8443,Canada
+8444,Canada
+8445,Canada
+8446,Canada
+8447,Canada
+8448,Canada
+8449,Canada
+8450,Canada
+8451,Canada
+8452,Canada
+8453,Canada
+8454,Canada
+8455,Canada
+8456,Canada
+8457,Canada
+8458,Canada
+8459,Canada
+8460,Canada
+8461,Canada
+8462,Canada
+8463,Canada
+8464,Canada
+8465,Canada
+8466,Canada
+8467,Canada
+8468,Canada
+8469,Canada
+8470,Canada
+8471,Canada
+8472,Canada
+8473,Canada
+8474,Canada
+8475,Canada
+8476,Canada
+8477,Canada
+8478,Canada
+8479,Canada
+8480,Canada
+8481,Canada
+8482,Canada
+8483,Canada
+8484,Canada
+8485,Canada
+8486,Canada
+8487,Canada
+8488,Canada
+8489,Canada
+8490,Canada
+8491,Canada
+8492,Canada
+8493,Canada
+8494,Canada
+8495,Canada
+8496,Canada
+8497,Canada
+8498,Canada
+8499,Canada
+8500,Canada
+8501,Canada
+8502,Canada
+8503,Canada
+8504,Canada
+8505,Canada
+8506,Canada
+8507,Canada
+8508,Canada
+8509,Canada
+8510,Canada
+8511,Canada
+8512,Canada
+8513,Canada
+8514,Canada
+8515,Canada
+8516,Canada
+8517,Canada
+8518,Canada
+8519,Canada
+8520,Canada
+8521,Canada
+8522,Canada
+8523,Canada
+8524,Canada
+8525,Canada
+8526,Canada
+8527,Canada
+8528,Canada
+8529,Canada
+8530,Canada
+8531,Canada
+8532,Canada
+8533,Canada
+8534,Canada
+8535,Canada
+8536,Canada
+8537,Canada
+8538,Canada
+8539,Canada
+8540,Canada
+8541,Canada
+8542,Canada
+8543,Canada
+8544,Canada
+8545,Canada
+8546,Canada
+8547,Canada
+8548,Canada
+8549,Canada
+8550,Canada
+8551,Canada
+8552,Canada
+8553,Canada
+8554,Canada
+8555,Canada
+8556,Canada
+8557,Canada
+8558,Canada
+8559,Canada
+8560,Canada
+8561,Canada
+8562,Canada
+8563,Canada
+8564,Canada
+8565,Canada
+8566,Canada
+8567,Canada
+8568,Canada
+8569,Canada
+8570,Canada
+8571,Canada
+8572,Canada
+8573,Canada
+8574,Canada
+8575,Canada
+8576,Canada
+8577,Canada
+8578,Canada
+8579,Canada
+8580,Canada
+8581,Canada
+8582,Canada
+8583,Canada
+8584,Canada
+8585,Canada
+8586,Canada
+8587,Canada
+8588,Canada
+8589,Canada
+8590,Canada
+8591,Canada
+8592,Canada
+8593,Canada
+8594,Canada
+8595,Canada
+8596,Canada
+8597,Canada
+8598,Canada
+8599,Canada
+8600,Canada
+8601,Canada
+8602,Canada
+8603,Canada
+8604,Canada
+8605,Canada
+8606,Canada
+8607,Canada
+8608,Canada
+8609,Canada
+8610,Canada
+8611,Canada
+8612,Canada
+8613,Canada
+8614,Canada
+8615,Canada
+8616,Canada
+8617,Canada
+8618,Canada
+8619,Canada
+8620,Canada
+8621,Canada
+8622,Canada
+8623,Canada
+8624,Canada
+8625,Canada
+8626,Canada
+8627,Canada
+8628,Canada
+8629,Canada
+8630,Canada
+8631,Canada
+8632,Canada
+8633,Canada
+8634,Canada
+8635,Canada
+8636,Canada
+8637,Canada
+8638,Canada
+8639,Canada
+8640,Canada
+8641,Canada
+8642,Canada
+8643,Canada
+8644,Canada
+8645,Canada
+8646,Canada
+8647,Canada
+8648,Canada
+8649,United States of America
+8650,United States of America
+8651,United States of America
+8652,United States of America
+8653,United States of America
+8654,United States of America
+8655,United States of America
+8656,United States of America
+8657,United States of America
+8658,United States of America
+8659,United States of America
+8660,United States of America
+8661,United States of America
+8662,United States of America
+8663,United States of America
+8664,United States of America
+8665,United States of America
+8666,United States of America
+8667,United States of America
+8668,United States of America
+8669,United States of America
+8670,United States of America
+8671,United States of America
+8672,United States of America
+8673,United States of America
+8674,United States of America
+8675,United States of America
+8676,United States of America
+8677,United States of America
+8678,United States of America
+8679,United States of America
+8680,United States of America
+8681,United States of America
+8682,United States of America
+8683,United States of America
+8684,United States of America
+8685,United States of America
+8686,United States of America
+8687,United States of America
+8688,United States of America
+8689,United States of America
+8690,Canada
+8691,Canada
+8692,Canada
+8693,Canada
+8694,Canada
+8695,Canada
+8696,Canada
+8697,Canada
+8698,Canada
+8699,Canada
+8700,Canada
+8701,Canada
+8702,Mexico
+8703,Mexico
+8704,Mexico
+8705,Mexico
+8706,Mexico
+8707,Mexico
+8708,Mexico
+8709,Mexico
+8710,Mexico
+8711,Mexico
+8712,Mexico
+8713,Mexico
+8714,Mexico
+8715,Mexico
+8716,Mexico
+8717,Mexico
+8718,Mexico
+8719,Mexico
+8720,United States of America
+8721,United States of America
+8722,United States of America
+8723,United States of America
+8724,United States of America
+8725,Mexico
+8726,Mexico
+8727,Mexico
+8728,Mexico
+8729,Mexico
+8730,Mexico
+8731,Mexico
+8732,Mexico
+8733,Mexico
+8734,Mexico
+8735,Mexico
+8736,Mexico
+8737,Mexico
+8738,Mexico
+8739,Mexico
+8740,Mexico
+8741,Mexico
+8742,Mexico
+8743,Mexico
+8744,Mexico
+8745,Mexico
+8746,Mexico
+8747,Mexico
+8748,Mexico
+8749,Mexico
+8750,Mexico
+8751,Mexico
+8752,Mexico
+8753,Mexico
+8754,Mexico
+8755,Mexico
+8756,Mexico
+8757,Mexico
+8758,Mexico
+8759,Mexico
+8760,Mexico
+8761,Mexico
+8762,Mexico
+8763,Mexico
+8764,Mexico
+8765,Mexico
+8766,Mexico
+8767,Mexico
+8768,Mexico
+8769,Mexico
+8770,Mexico
+8771,Mexico
+8772,Mexico
+8773,Mexico
+8774,Mexico
+8775,Mexico
+8776,Mexico
+8777,Mexico
+8778,Mexico
+8779,Mexico
+8780,Mexico
+8781,Mexico
+8782,Mexico
+8783,Mexico
+8784,Mexico
+8785,Mexico
+8786,Mexico
+8787,Mexico
+8788,Mexico
+8789,Mexico
+8790,Mexico
+8791,Mexico
+8792,Mexico
+8793,Mexico
+8794,Mexico
+8795,Mexico
+8796,Mexico
+8797,Mexico
+8798,Mexico
+8799,Mexico
+8800,Mexico
+8801,Mexico
+8802,Mexico
+8803,Mexico
+8804,Mexico
+8805,Mexico
+8806,Mexico
+8807,Mexico
+8808,Mexico
+8809,Mexico
+8810,Mexico
+8811,Mexico
+8812,Mexico
+8813,Mexico
+8814,Mexico
+8815,Mexico
+8816,Mexico
+8817,Mexico
+8818,Mexico
+8819,Mexico
+8820,Mexico
+8821,Mexico
+8822,Mexico
+8823,Mexico
+8824,Mexico
+8825,Mexico
+8826,Mexico
+8827,Mexico
+8828,Mexico
+8829,Mexico
+8830,Mexico
+8831,Mexico
+8832,Mexico
+8833,Mexico
+8834,Mexico
+8835,Mexico
+8836,Mexico
+8837,Mexico
+8838,Mexico
+8839,Mexico
+8840,Mexico
+8841,Mexico
+8842,Mexico
+8843,Mexico
+8844,Mexico
+8845,Mexico
+8846,Mexico
+8847,Mexico
+8848,Mexico
+8849,Guatemala
+8850,Guatemala
+8851,Guatemala
+8852,Guatemala
+8853,Guatemala
+8854,Guatemala
+8855,El Salvador
+8856,El Salvador
+8857,Honduras
+8858,Honduras
+8859,Honduras
+8860,Honduras
+8861,Honduras
+8862,Honduras
+8863,Honduras
+8864,Nicaragua
+8865,Nicaragua
+8866,Nicaragua
+8867,Nicaragua
+8868,Nicaragua
+8869,Nicaragua
+8870,Nicaragua
+8871,Nicaragua
+8872,Nicaragua
+8873,Nicaragua
+8874,Nicaragua
+8875,Panama
+8876,Panama
+8877,Panama
+8878,Panama
+8879,Panama
+8880,Panama
+8881,Costa Rica
+8882,Costa Rica
+8883,Costa Rica
+8884,Costa Rica
+8885,Costa Rica
+8886,Nicaragua
+8887,Nicaragua
+8888,Guatemala
+8889,Guatemala
+8890,Guatemala
+8891,Belize
+8892,Belize
+8893,Honduras
+8894,Honduras
+8895,Honduras
+8896,Honduras
+8897,Colombia
+8898,Colombia
+8899,Colombia
+8900,Colombia
+8901,Colombia
+8902,Colombia
+8903,Colombia
+8904,Colombia
+8905,Colombia
+8906,Colombia
+8907,Colombia
+8908,Colombia
+8909,Colombia
+8910,Colombia
+8911,Colombia
+8912,Colombia
+8913,Colombia
+8914,Colombia
+8915,Colombia
+8916,Colombia
+8917,Colombia
+8918,Colombia
+8919,Colombia
+8920,Ecuador
+8921,Ecuador
+8922,Ecuador
+8923,Ecuador
+8924,Ecuador
+8925,Ecuador
+8926,Ecuador
+8927,Peru
+8928,Peru
+8929,Peru
+8930,Peru
+8931,Peru
+8932,Peru
+8933,Peru
+8934,Peru
+8935,Peru
+8936,Peru
+8937,Peru
+8938,Peru
+8939,Peru
+8940,Peru
+8941,Peru
+8942,Peru
+8943,Peru
+8944,Peru
+8945,Peru
+8946,Peru
+8947,Peru
+8948,Peru
+8949,Peru
+8950,Peru
+8951,Peru
+8952,Peru
+8953,Peru
+8954,Peru
+8955,Chile
+8956,Chile
+8957,Chile
+8958,Chile
+8959,Chile
+8960,Chile
+8961,Venezuela
+8962,Venezuela
+8963,Venezuela
+8964,Venezuela
+8965,Venezuela
+8966,Venezuela
+8967,Venezuela
+8968,Venezuela
+8969,Venezuela
+8970,Venezuela
+8971,Venezuela
+8972,Venezuela
+8973,Venezuela
+8974,Venezuela
+8975,Venezuela
+8976,Venezuela
+8977,Venezuela
+8978,Venezuela
+8979,Venezuela
+8980,Venezuela
+8981,Venezuela
+8982,Venezuela
+8983,Venezuela
+8984,Venezuela
+8985,Venezuela
+8986,Venezuela
+8987,Guyana
+8988,Guyana
+8989,Guyana
+8990,Guyana
+8991,Guyana
+8992,Guyana
+8993,Guyana
+8994,Suriname
+8995,Suriname
+8996,Suriname
+8997,Suriname
+8998,France
+8999,Venezuela
+9000,Brazil
+9001,Brazil
+9002,Brazil
+9003,Brazil
+9004,Brazil
+9005,Brazil
+9006,Brazil
+9007,Brazil
+9008,Brazil
+9009,Brazil
+9010,Brazil
+9011,Brazil
+9012,Brazil
+9013,Brazil
+9014,Brazil
+9015,Brazil
+9016,Brazil
+9017,Brazil
+9018,Brazil
+9019,Brazil
+9020,Brazil
+9021,Brazil
+9022,Brazil
+9023,Brazil
+9024,Brazil
+9025,Brazil
+9026,Brazil
+9027,Brazil
+9028,Brazil
+9029,Brazil
+9030,Brazil
+9031,Brazil
+9032,Brazil
+9033,Brazil
+9034,Brazil
+9035,Brazil
+9036,Brazil
+9037,Brazil
+9038,Brazil
+9039,Brazil
+9040,Brazil
+9041,Brazil
+9042,Brazil
+9043,Brazil
+9044,Brazil
+9045,Brazil
+9046,Brazil
+9047,Brazil
+9048,Brazil
+9049,Brazil
+9050,Brazil
+9051,Brazil
+9052,Brazil
+9053,Brazil
+9054,Brazil
+9055,Brazil
+9056,Brazil
+9057,Brazil
+9058,Brazil
+9059,Brazil
+9060,Brazil
+9061,Brazil
+9062,Brazil
+9063,Brazil
+9064,Brazil
+9065,Brazil
+9066,Brazil
+9067,Brazil
+9068,Brazil
+9069,Brazil
+9070,Brazil
+9071,Brazil
+9072,Brazil
+9073,Brazil
+9074,Brazil
+9075,Brazil
+9076,Brazil
+9077,Brazil
+9078,Brazil
+9079,Brazil
+9080,Brazil
+9081,Brazil
+9082,Brazil
+9083,Brazil
+9084,Brazil
+9085,Brazil
+9086,Brazil
+9087,Brazil
+9088,Brazil
+9089,Brazil
+9090,Brazil
+9091,Brazil
+9092,Brazil
+9093,Brazil
+9094,Brazil
+9095,Brazil
+9096,Brazil
+9097,Uruguay
+9098,Uruguay
+9099,Uruguay
+9100,Uruguay
+9101,Uruguay
+9102,Uruguay
+9103,Uruguay
+9104,Uruguay
+9105,Paraguay
+9106,Paraguay
+9107,Paraguay
+9108,Paraguay
+9109,Argentina
+9110,Argentina
+9111,Argentina
+9112,Argentina
+9113,Brazil
+9114,Brazil
+9115,Brazil
+9116,Brazil
+9117,Brazil
+9118,Brazil
+9119,Brazil
+9120,Brazil
+9121,Brazil
+9122,Brazil
+9123,Brazil
+9124,Brazil
+9125,Brazil
+9126,Brazil
+9127,Brazil
+9128,Brazil
+9129,Brazil
+9130,Brazil
+9131,Brazil
+9132,Brazil
+9133,Brazil
+9134,Brazil
+9135,Paraguay
+9136,Paraguay
+9137,Paraguay
+9138,Bolivia
+9139,Bolivia
+9140,Bolivia
+9141,Bolivia
+9142,Bolivia
+9143,Bolivia
+9144,Bolivia
+9145,Bolivia
+9146,Bolivia
+9147,Bolivia
+9148,Bolivia
+9149,Bolivia
+9150,Paraguay
+9151,Paraguay
+9152,Brazil
+9153,Brazil
+9154,Brazil
+9155,Brazil
+9156,Brazil
+9157,Brazil
+9158,Brazil
+9159,Brazil
+9160,Brazil
+9161,Brazil
+9162,Brazil
+9163,Brazil
+9164,Brazil
+9165,Brazil
+9166,Brazil
+9167,Brazil
+9168,Brazil
+9169,Brazil
+9170,Brazil
+9171,Brazil
+9172,Brazil
+9173,Brazil
+9174,Brazil
+9175,Brazil
+9176,Brazil
+9177,Brazil
+9178,Brazil
+9179,Brazil
+9180,Brazil
+9181,Brazil
+9182,Brazil
+9183,Brazil
+9184,Bolivia
+9185,Bolivia
+9186,Bolivia
+9187,Bolivia
+9188,Brazil
+9189,Brazil
+9190,Brazil
+9191,Brazil
+9192,Brazil
+9193,Brazil
+9194,Brazil
+9195,Brazil
+9196,Brazil
+9197,Argentina
+9198,Argentina
+9199,Argentina
+9200,Argentina
+9201,Argentina
+9202,Argentina
+9203,Argentina
+9204,Argentina
+9205,Argentina
+9206,Argentina
+9207,Argentina
+9208,Argentina
+9209,Argentina
+9210,Argentina
+9211,Argentina
+9212,Argentina
+9213,Argentina
+9214,Argentina
+9215,Argentina
+9216,Argentina
+9217,Argentina
+9218,Argentina
+9219,Argentina
+9220,Argentina
+9221,Argentina
+9222,Argentina
+9223,Argentina
+9224,Argentina
+9225,Argentina
+9226,Argentina
+9227,Argentina
+9228,Argentina
+9229,Argentina
+9230,Argentina
+9231,Argentina
+9232,Argentina
+9233,Argentina
+9234,Argentina
+9235,Argentina
+9236,Argentina
+9237,Argentina
+9238,Argentina
+9239,

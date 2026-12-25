@@ -1,0 +1,140 @@
+/* One look for the whole game: dark flat panels, one amber accent, red only for war. */
+:root {
+    --panel: rgba(14, 18, 24, 0.90);
+    --raised: rgba(255, 255, 255, 0.07);
+    --hover: rgba(255, 255, 255, 0.14);
+    --line: rgba(255, 255, 255, 0.10);
+    --text: rgb(236, 239, 242);
+    --muted: rgb(150, 160, 171);
+    --accent: rgb(240, 178, 74);
+    --war: rgb(214, 84, 74);
+    --good: rgb(118, 190, 132);
+}
+
+.root { flex-grow: 1; color: var(--text); font-size: 20px; -unity-font: url("project://database/Assets/TextMesh%20Pro/Fonts/LiberationSans.ttf"); -unity-font-definition: none; }
+.layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.hidden { display: none; }
+Label { margin: 0; padding: 0; }
+
+.panel { background-color: var(--panel); border-radius: 10px; padding: 16px; }
+.row { flex-direction: row; align-items: center; }
+.grow { flex-grow: 1; }
+.muted { color: var(--muted); }
+.small { font-size: 17px; }
+.title { font-size: 27px; -unity-font-style: bold; white-space: normal; }
+.wrap { white-space: normal; }
+.good { color: var(--good); }
+.bad { color: var(--war); }
+.line { height: 1px; background-color: var(--line); margin: 12px 0; }
+
+.swatch { width: 8px; height: 34px; border-radius: 4px; margin-right: 12px; flex-shrink: 0; }
+
+.btn {
+    margin: 0; padding: 0 16px; height: 48px; border-width: 0; border-radius: 8px;
+    background-color: var(--raised); color: var(--text); font-size: 19px; -unity-text-align: middle-center;
+    transition-property: background-color; transition-duration: 0.12s;
+}
+.btn:hover { background-color: var(--hover); }
+.btn:active { background-color: rgba(255, 255, 255, 0.22); }
+.btn:disabled { opacity: 0.4; }
+.btn.on, .btn.primary { background-color: var(--accent); color: rgb(24, 20, 12); -unity-font-style: bold; }
+.btn.primary:hover { background-color: rgb(250, 196, 104); }
+.btn.war { background-color: var(--war); color: white; -unity-font-style: bold; }
+.btn.war:hover { background-color: rgb(230, 106, 96); }
+.btn.stack { margin-top: 8px; }
+.btn.square { width: 52px; padding: 0; margin-left: 6px; }
+
+/* Top bar */
+#topBar { position: absolute; left: 16px; right: 16px; top: 16px; height: 68px; padding: 8px 10px 8px 16px; flex-direction: row; align-items: center; }
+#nationName { font-size: 24px; -unity-font-style: bold; margin-right: 30px; }
+.stat { margin-right: 30px; }
+.stat-name { font-size: 14px; color: var(--muted); }
+.stat-value { font-size: 20px; -unity-font-style: bold; }
+#date { font-size: 21px; -unity-font-style: bold; margin-right: 10px; min-width: 140px; -unity-text-align: middle-right; }
+
+/* Side panels */
+#infoDock { position: absolute; left: 16px; top: 100px; bottom: 16px; width: 400px; justify-content: flex-end; }
+#info { flex-shrink: 1; }
+#info .title { margin-right: 44px; }
+#closeInfo { position: absolute; right: 8px; top: 8px; width: 44px; height: 44px; padding: 0; font-size: 26px; background-color: transparent; color: var(--muted); }
+#closeInfo:hover { background-color: var(--hover); }
+#fps { position: absolute; right: 16px; bottom: 12px; font-size: 15px; padding: 3px 8px; border-radius: 5px; background-color: rgba(14, 18, 24, 0.7); }
+#wars { position: absolute; right: 16px; top: 100px; width: 340px; max-height: 75%; }
+.war-row { background-color: var(--panel); border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; border-left-width: 4px; border-left-color: var(--war); }
+.bar { height: 6px; border-radius: 3px; background-color: rgba(255, 255, 255, 0.12); margin: 8px 0; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 3px; background-color: var(--good); }
+.reason { font-size: 16px; color: var(--muted); white-space: normal; margin-top: 6px; }
+.pair { flex-direction: row; justify-content: space-between; margin-top: 6px; }
+
+/* Messages */
+#toasts { position: absolute; left: 0; right: 0; top: 100px; align-items: center; }
+.toast { background-color: var(--panel); border-radius: 8px; padding: 10px 18px; margin-bottom: 6px; font-size: 18px; max-width: 760px; white-space: normal; }
+
+/* Army badges on the map */
+.badge {
+    position: absolute; left: 0; top: 0; height: 28px; padding: 0 7px 0 4px; border-radius: 6px; font-size: 16px;
+    flex-direction: row; align-items: center; background-color: rgba(14, 18, 24, 0.85);
+    border-width: 2px; border-color: transparent;
+}
+.badge .flag { width: 12px; height: 18px; border-radius: 2px; margin-right: 5px; }
+/* The armies the player can act on are bigger than everyone else's. GameHUD.BadgeHeight is this height. */
+.badge.mine, .badge.enemy { height: 36px; padding: 0 10px 0 6px; font-size: 20px; }
+.badge.mine .flag, .badge.enemy .flag { width: 20px; height: 24px; margin-right: 7px; }
+.badge.mine { border-color: rgba(255, 255, 255, 0.55); }
+.badge.enemy { border-color: var(--war); }
+.badge.selected { background-color: var(--accent); color: rgb(24, 20, 12); -unity-font-style: bold; }
+
+/* Moving an army */
+#quickMove { position: absolute; left: 0; top: 0; height: 44px; padding: 0 14px; }
+#moveBar { position: absolute; left: 430px; right: 16px; bottom: 24px; align-items: center; }
+#moveBar .panel { padding: 10px 10px 10px 20px; border-width: 2px; border-color: var(--accent); }
+#moveCancel { margin-left: 20px; }
+
+/* Start, menu and question cards */
+#shade { background-color: rgba(6, 9, 13, 0.55); align-items: center; justify-content: center; }
+.card { width: 460px; padding: 28px; max-height: 94%; }
+#cardScroll { flex-shrink: 1; }
+#cardButtons .row { width: 100%; justify-content: space-between; }
+#cardButtons .row > .btn { width: 49%; padding: 0 4px; }
+#start { position: absolute; left: 16px; bottom: 16px; width: 440px; padding: 24px; }
+
+/* Thin scroll bars, only there when something does not fit */
+.unity-scroller--vertical { width: 6px; min-width: 6px; border-width: 0; background-color: transparent; }
+.unity-scroller--vertical .unity-scroller__low-button, .unity-scroller--vertical .unity-scroller__high-button { display: none; }
+.unity-scroller--vertical .unity-scroller__slider { margin: 0; min-width: 6px; }
+.unity-scroller--vertical .unity-base-slider__tracker { background-color: transparent; border-width: 0; }
+.unity-scroller--vertical .unity-base-slider__dragger { background-color: rgba(255, 255, 255, 0.25); border-width: 0; border-radius: 3px; width: 6px; left: 0; }
+
+/* Phones: every button is big enough for a finger, and the map keeps as much room as possible */
+.watch { display: none; }
+.observer .watch { display: flex; }
+.observer .own { display: none; }
+.narrow { display: none; }
+.compact .narrow { display: flex; }
+.compact .wide { display: none; }
+.compact .btn { height: 54px; }
+.compact .btn.square { width: 58px; }
+.compact #topBar { left: 8px; right: 8px; top: 8px; height: 66px; padding: 6px 6px 6px 12px; }
+.compact #nationName { font-size: 20px; margin-right: 18px; flex-shrink: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.compact .stat { margin-right: 18px; flex-shrink: 0; }
+.compact .stat-value { font-size: 18px; }
+.compact #date { font-size: 18px; min-width: 104px; flex-shrink: 0; }
+.compact #menuButton { padding: 0 12px; }
+.compact #infoDock { left: 8px; top: 82px; bottom: 8px; width: 330px; }
+.compact #info { padding: 12px; }
+.compact #closeInfo { right: 2px; top: 2px; width: 54px; height: 54px; }
+.compact #wars { right: 8px; top: 82px; width: 250px; max-height: 70%; }
+.compact .war-row { padding: 8px 12px; }
+.compact .line { margin: 8px 0; }
+.compact .pair { margin-top: 3px; }
+.compact .title { font-size: 23px; }
+.compact #toasts { top: 82px; }
+.compact .toast { max-width: 440px; padding: 8px 14px; margin-bottom: 4px; }
+.compact #start { left: 8px; bottom: 8px; width: 360px; padding: 16px; }
+.compact .card { width: 600px; padding: 18px; }
+.compact #cardButtons { flex-direction: row; flex-wrap: wrap; justify-content: space-between; }
+.compact #cardButtons > .btn { width: 49%; }
+.compact #moveBar { left: 346px; right: 8px; bottom: 34px; }
+.compact #moveBar .panel { padding: 6px 6px 6px 14px; }
+.compact #quickMove { height: 50px; }
+.compact #fps { right: 10px; bottom: 6px; }

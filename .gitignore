@@ -136,3 +136,81 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ── SimplyStrategy ─────────────────────────────────────────────────────────
+# Models, images, shaders and everything made from them stay private.
+# Inside Assets only the file types listed here are uploaded, so anything new is hidden until it is added.
+/Assets/**
+!/Assets/**/
+!/Assets/**/*.cs
+!/Assets/**/*.cs.meta
+!/Assets/**/*.asmdef
+!/Assets/**/*.asmdef.meta
+!/Assets/**/*.uxml
+!/Assets/**/*.uxml.meta
+!/Assets/**/*.uss
+!/Assets/**/*.uss.meta
+!/Assets/**/*.tss
+!/Assets/**/*.tss.meta
+!/Assets/**/*.inputactions
+!/Assets/**/*.inputactions.meta
+!/Assets/**/*.unity
+!/Assets/**/*.unity.meta
+!/Assets/!_RTSSample2/Data/**
+!/Assets/!_RTSSample2/UI/**/*.asset
+!/Assets/!_RTSSample2/UI/**/*.asset.meta
+!/Assets/Settings/**
+
+# Raw pixels of the map image
+/Assets/!_RTSSample2/Data/DataHolder/ProvincePixelsCSRHolderSO.asset*
+# Builds the hidden models
+/Assets/!_RTSSample2/Editor/LowPolyModelBuilder.cs*
+# Old scenes and other people's work
+/Assets/!_RTSSample2/Scenes/SampleScene 1.unity*
+/Assets/Map/Scenes/
+/Assets/LowPolySoldiers_demo/
+/Assets/TextMesh Pro/
+/Assets/VAT/
+
+# Never, wherever they are
+*.shader
+*.shader.meta
+*.shadergraph
+*.shadergraph.meta
+*.shadersubgraph
+*.shadersubgraph.meta
+*.hlsl
+*.hlsl.meta
+*.cginc
+*.cginc.meta
+*.compute
+*.compute.meta
+*.mat
+*.mat.meta
+*.[fF][bB][xX]
+*.[fF][bB][xX].meta
+*.obj
+*.blend
+*.png
+*.png.meta
+*.jpg
+*.jpg.meta
+*.jpeg
+*.jpeg.meta
+*.tga
+*.tga.meta
+*.tif
+*.tif.meta
+*.psd
+*.exr
+*.7z
+*.zip
+*.tar.gz
+
+# Local folders
+/.agents/
+/AgentScripts/
+/Backups/
+/Data/
+/ProfilerCaptures/
+/Screenshots/

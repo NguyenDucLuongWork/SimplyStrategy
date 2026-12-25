@@ -1,0 +1,65 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="project://database/Assets/!_RTSSample2/UI/HUD/GameHUD.uss" />
+    <ui:VisualElement name="root" class="root" picking-mode="Ignore">
+        <ui:VisualElement name="badges" class="layer" picking-mode="Ignore" />
+        <ui:Button name="quickMove" text="Move/Attack" class="btn primary hidden" />
+
+        <ui:VisualElement name="safe" class="layer" picking-mode="Ignore">
+        <ui:VisualElement name="topBar" class="panel hidden">
+            <ui:VisualElement name="nationSwatch" class="swatch own" />
+            <ui:Label name="nationName" />
+            <ui:VisualElement class="stat own"><ui:Label text="Gold" class="stat-name" /><ui:Label name="gold" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat own"><ui:Label text="Manpower" class="stat-name" /><ui:Label name="manpower" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat own"><ui:Label text="Army / limit" class="stat-name" /><ui:Label name="army" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat own wide"><ui:Label text="Provinces" class="stat-name" /><ui:Label name="provinces" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat own"><ui:Label name="goalName" class="stat-name" /><ui:Label name="goal" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat watch"><ui:Label text="Countries" class="stat-name" /><ui:Label name="countries" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat watch"><ui:Label text="Wars" class="stat-name" /><ui:Label name="warCount" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="stat watch"><ui:Label text="Largest country" class="stat-name" /><ui:Label name="largest" class="stat-value" /></ui:VisualElement>
+            <ui:VisualElement class="grow" picking-mode="Ignore" />
+            <ui:Label name="date" />
+            <ui:Button name="pause" class="btn square" />
+            <ui:Button name="speed1" text="1x" class="btn square wide" />
+            <ui:Button name="speed2" text="2x" class="btn square wide" />
+            <ui:Button name="speed4" text="4x" class="btn square wide" />
+            <ui:Button name="speed8" text="8x" class="btn square watch wide" />
+            <ui:Button name="speed16" text="16x" class="btn square watch wide" />
+            <ui:Button name="speedCycle" text="1x" class="btn square narrow" />
+            <ui:Button name="menuButton" text="Menu" class="btn" style="margin-left: 14px;" />
+        </ui:VisualElement>
+
+        <ui:ScrollView name="wars" picking-mode="Ignore" horizontal-scroller-visibility="Hidden" />
+        <ui:VisualElement name="toasts" picking-mode="Ignore" />
+        <ui:VisualElement name="infoDock" picking-mode="Ignore">
+            <ui:VisualElement name="info" class="panel hidden">
+                <ui:ScrollView name="infoScroll" horizontal-scroller-visibility="Hidden" />
+                <ui:Button name="closeInfo" text="&#215;" class="btn" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="moveBar" class="hidden" picking-mode="Ignore">
+            <ui:VisualElement class="panel row">
+                <ui:Label name="moveText" />
+                <ui:Button name="moveCancel" text="Cancel" class="btn" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="fps" picking-mode="Ignore" />
+
+        <ui:VisualElement name="start" class="panel hidden">
+            <ui:Label text="Choose a country" class="title" />
+            <ui:Label name="startHint" class="muted wrap" style="margin-top: 6px;" />
+            <ui:VisualElement name="startStats" />
+            <ui:Button name="play" text="Play" class="btn primary stack" style="margin-top: 18px;" />
+            <ui:Button name="observe" text="Watch without playing" class="btn stack" />
+            <ui:Button name="continue" text="Continue saved game" class="btn stack" />
+        </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="shade" class="layer hidden">
+            <ui:VisualElement class="panel card">
+                <ui:Label name="cardTitle" class="title" />
+                <ui:Label name="cardText" class="muted wrap" style="margin-top: 8px; margin-bottom: 14px;" />
+                <ui:ScrollView name="cardScroll" horizontal-scroller-visibility="Hidden"><ui:VisualElement name="cardButtons" /></ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

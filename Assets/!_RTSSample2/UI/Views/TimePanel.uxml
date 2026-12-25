@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/LgTyLib/UIToolkit/UIDocumentBinder/ui-bindings.uss?fileID=7433441132597879392&amp;guid=2c76a7cf9ea7dba45b090c3459f8ded4&amp;type=3#ui-bindings"/>
+    <Style src="project://database/Assets/!_RTSSample2/UI/Views/buttonStyle.uss?fileID=7433441132597879392&amp;guid=9d87fdc1bd1d37a4e9c1e0990fe96fcd&amp;type=3#buttonStyle"/>
+    <DisplayAreaElement name="DisplayAreaElement">
+        <ui:VisualElement data-source="project://database/Assets/!_RTSSample2/UI/DataViews/TimeDataViewSO.asset?fileID=11400000&amp;guid=566504f0fdab11744881e87e2cc2d0d0&amp;type=2#TimeDataViewSO" style="flex-grow: 1; height: 120px; width: 650px; align-items: center; align-self: center; background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/TimePanelBG.png?fileID=2800000&amp;guid=b805f7600e304944a888899308b3e557&amp;type=3#TimePanelBG&quot;); flex-direction: row; padding-top: 20px; padding-left: 20px; padding-bottom: 20px; padding-right: 20px; top: 0; right: 0; position: absolute; align-content: auto; justify-content: flex-start; max-height: 120px;">
+            <ui:VisualElement style="flex-grow: 1; flex-direction: row; font-size: 16px; -unity-text-align: middle-left; align-self: auto; align-items: center; align-content: flex-start; width: 50%; min-width: 50%; max-width: 50%; height: 100%;">
+                <ui:Label text="Label" data-source="project://database/Assets/!_SimpleRTSSample1/ScriptableObjects/Views/TimeSystemViewDataSO.asset?fileID=11400000&amp;guid=9275f23c0675a734a925589f4262f981&amp;type=2#TimeSystemViewDataSO" style="color: rgb(230, 220, 203); justify-content: flex-start; align-content: flex-start; -unity-text-align: middle-left; font-size: 32px; height: 50%; -unity-font-definition: url(&quot;project://database/Assets/UI%20Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&amp;guid=2411c46780e401a429f20581d43fa90c&amp;type=3#NotInter-Regular&quot;); -unity-font-style: normal; text-overflow: clip;">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="timeInString" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+            </ui:VisualElement>
+            <ui:RadioButtonGroup name="RadioButtonGroup" enabled="true" class="binded-element" style="align-self: center; align-items: center; flex-direction: row; width: 50%; height: 100%; align-content: flex-start; justify-content: flex-start; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">
+                <ui:RadioButton label=" " name="SetTimeScale_0" value="false" class="timeButton" style="background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Adobe%20Express%20-%20file.png?fileID=-1773255873&amp;guid=f5eeeceb56211e144b4095dd62e31629&amp;type=3#Adobe Express - file_0&quot;); margin-left: 0;"/>
+                <ui:RadioButton label=" " name="SetTimeScale_1" class="timeButton" style="background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Adobe%20Express%20-%20file.png?fileID=1726096528&amp;guid=f5eeeceb56211e144b4095dd62e31629&amp;type=3#Adobe Express - file_1&quot;); margin-left: 0;"/>
+                <ui:RadioButton label=" " name="SetTimeScale_2" class="timeButton" style="background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Adobe%20Express%20-%20file.png?fileID=-236488920&amp;guid=f5eeeceb56211e144b4095dd62e31629&amp;type=3#Adobe Express - file_2&quot;); margin-left: 0;"/>
+                <ui:RadioButton label=" " name="SetTimeScale_4" class="timeButton" style="background-image: url(&quot;project://database/Assets/!_RTSSample2/Art/UI/UISprites/Adobe%20Express%20-%20file.png?fileID=259763206&amp;guid=f5eeeceb56211e144b4095dd62e31629&amp;type=3#Adobe Express - file_3&quot;); margin-left: 0;"/>
+            </ui:RadioButtonGroup>
+        </ui:VisualElement>
+    </DisplayAreaElement>
+</ui:UXML>
